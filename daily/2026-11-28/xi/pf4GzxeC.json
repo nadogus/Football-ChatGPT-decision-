@@ -1,0 +1,710 @@
+{
+ "event": "POST_XI_EVIDENCE",
+ "watch_version": "XI_WATCH_V1.0",
+ "observed_at": "2026-11-28T17:20:42.420092+00:00",
+ "minutes_before_kickoff": 39.29299846666667,
+ "match": {
+  "match_id": "pf4GzxeC",
+  "home": "Academico Viseu",
+  "away": "Alverca",
+  "kickoff": "2026-11-28T18:00:00Z",
+  "competition": "Liga Portugal",
+  "category": "Portugal"
+ },
+ "xi": {
+  "official": true,
+  "source": "espn",
+  "home": {
+   "formation": "4-2-3-1",
+   "group": "ESPN starters",
+   "starters": [
+    {
+     "id": "espn:286700",
+     "name": "Ewerton",
+     "number": "98",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:278901",
+     "name": "Niklaos Michelis",
+     "number": "2",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:303126",
+     "name": "Anthony Correia",
+     "number": "41",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:286966",
+     "name": "Robinho",
+     "number": "75",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:411414",
+     "name": "Gu Costa",
+     "number": "57",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:297367",
+     "name": "Nils Mortimer",
+     "number": "22",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:321256",
+     "name": "Soufiane Messeguem",
+     "number": "14",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:192419",
+     "name": "Luís Silva",
+     "number": "7",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:233987",
+     "name": "Cihan Kahraman",
+     "number": "8",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:384207",
+     "name": "João Guilherme",
+     "number": "31",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:270648",
+     "name": "André Clóvis",
+     "number": "33",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "other_groups": []
+  },
+  "away": {
+   "formation": "3-4-3",
+   "group": "ESPN starters",
+   "starters": [
+    {
+     "id": "espn:302601",
+     "name": "Matheus Mendes",
+     "number": "31",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:364697",
+     "name": "Steven Baseya",
+     "number": "14",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:120708",
+     "name": "Sergi Gómez",
+     "number": "21",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:373196",
+     "name": "Yahya Bojang",
+     "number": "4",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:380857",
+     "name": "Isaac James",
+     "number": "12",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:381436",
+     "name": "Diogo Spencer",
+     "number": "20",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:304380",
+     "name": "Ian Luccas",
+     "number": "25",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:399003",
+     "name": "Davy Gui",
+     "number": "6",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:321359",
+     "name": "Chiquinho",
+     "number": "10",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:314864",
+     "name": "Lucas Figueiredo",
+     "number": "22",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:329667",
+     "name": "Dawda Camara",
+     "number": "19",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "other_groups": []
+  },
+  "reason": "OFFICIAL_11_PLUS_11_ESPN"
+ },
+ "validation": {
+  "validated": true,
+  "matched_share": 0.955,
+  "espn_count": 22,
+  "reason": "FOTMOB_AGREES"
+ },
+ "previous": {
+  "home": {
+   "match_id": "espn:401885398",
+   "date": "2026-11-08T15:30:00+00:00",
+   "competition": "por.1",
+   "opponent": "C.D. Nacional",
+   "starters": [
+    {
+     "id": "espn:286700",
+     "name": "Ewerton",
+     "number": "98",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:278901",
+     "name": "Niklaos Michelis",
+     "number": "2",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:303126",
+     "name": "Anthony Correia",
+     "number": "41",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:340205",
+     "name": "Miguel Ángel Brau",
+     "number": "3",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:286966",
+     "name": "Robinho",
+     "number": "75",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:192419",
+     "name": "Luís Silva",
+     "number": "7",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:233987",
+     "name": "Cihan Kahraman",
+     "number": "8",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:321256",
+     "name": "Soufiane Messeguem",
+     "number": "14",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:270648",
+     "name": "André Clóvis",
+     "number": "33",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:384207",
+     "name": "João Guilherme",
+     "number": "31",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:297367",
+     "name": "Nils Mortimer",
+     "number": "22",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "formation": "4-3-3"
+  },
+  "away": {
+   "match_id": "espn:401885402",
+   "date": "2026-11-07T18:00:00+00:00",
+   "competition": "por.1",
+   "opponent": "Casa Pia",
+   "starters": [
+    {
+     "id": "espn:302601",
+     "name": "Matheus Mendes",
+     "number": "31",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:120708",
+     "name": "Sergi Gómez",
+     "number": "21",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:380857",
+     "name": "Isaac James",
+     "number": "12",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:373196",
+     "name": "Yahya Bojang",
+     "number": "4",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:399003",
+     "name": "Davy Gui",
+     "number": "6",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:304380",
+     "name": "Ian Luccas",
+     "number": "25",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:379620",
+     "name": "Chissumba",
+     "number": "55",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:381436",
+     "name": "Diogo Spencer",
+     "number": "20",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:329667",
+     "name": "Dawda Camara",
+     "number": "19",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:314864",
+     "name": "Lucas Figueiredo",
+     "number": "22",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:321359",
+     "name": "Chiquinho",
+     "number": "10",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "formation": "3-4-3"
+  }
+ },
+ "changes": {
+  "home": {
+   "count": 1,
+   "out": [
+    "Miguel Ángel Brau"
+   ],
+   "in": [
+    "Gu Costa"
+   ],
+   "goalkeeper_changed": false,
+   "goalkeeper": "Ewerton",
+   "previous_goalkeeper": "Ewerton"
+  },
+  "away": {
+   "count": 1,
+   "out": [
+    "Chissumba"
+   ],
+   "in": [
+    "Steven Baseya"
+   ],
+   "goalkeeper_changed": false,
+   "goalkeeper": "Matheus Mendes",
+   "previous_goalkeeper": "Matheus Mendes"
+  }
+ },
+ "player_impact": {
+  "version": "PLAYER_IMPACT_V1.0",
+  "home": {
+   "status": "OK",
+   "history_matches": 9,
+   "out": [
+    {
+     "name": "Miguel Ángel Brau",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 4,
+       "minutes": 360,
+       "minutes_per_match": 72.0,
+       "per90": {
+        "xg": 0.0,
+        "xa": 0.02,
+        "shots": 0.0,
+        "key_passes": 0.25
+       },
+       "attack_share": 0.012
+      },
+      "10": {
+       "matches_in_data": 9,
+       "appearances": 6,
+       "minutes": 421,
+       "minutes_per_match": 46.8,
+       "per90": {
+        "xg": 0.0,
+        "xa": 0.02,
+        "shots": 0.0,
+        "key_passes": 0.21
+       },
+       "attack_share": 0.005
+      }
+     }
+    }
+   ],
+   "in": [
+    {
+     "name": "Gu Costa",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 1,
+       "minutes": 90,
+       "minutes_per_match": 18.0,
+       "per90": {
+        "xg": 0.0,
+        "xa": 0.15,
+        "shots": 0.0,
+        "key_passes": 1.0
+       },
+       "attack_share": 0.027
+      },
+      "10": {
+       "matches_in_data": 9,
+       "appearances": 5,
+       "minutes": 388,
+       "minutes_per_match": 43.1,
+       "per90": {
+        "xg": 0.0,
+        "xa": 0.04,
+        "shots": 0.0,
+        "key_passes": 0.23
+       },
+       "attack_share": 0.011
+      }
+     }
+    }
+   ],
+   "replacement_gap": [
+    {
+     "out": "Miguel Ángel Brau",
+     "in": "Gu Costa",
+     "delta_per90": {
+      "xg": 0.0,
+      "xa": 0.02,
+      "shots": 0.0,
+      "key_passes": 0.02
+     },
+     "attack_share_delta": 0.006
+    }
+   ]
+  },
+  "away": {
+   "status": "OK",
+   "history_matches": 9,
+   "out": [
+    {
+     "name": "Chissumba",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 5,
+       "minutes": 299,
+       "minutes_per_match": 59.8,
+       "per90": {
+        "xg": 0.03,
+        "xa": 0.03,
+        "shots": 1.2,
+        "key_passes": 0.6
+       },
+       "attack_share": 0.014
+      },
+      "10": {
+       "matches_in_data": 9,
+       "appearances": 8,
+       "minutes": 530,
+       "minutes_per_match": 58.9,
+       "per90": {
+        "xg": 0.04,
+        "xa": 0.04,
+        "shots": 0.85,
+        "key_passes": 1.19
+       },
+       "attack_share": 0.023
+      }
+     }
+    }
+   ],
+   "in": [
+    {
+     "name": "Steven Baseya",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 3,
+       "minutes": 186,
+       "minutes_per_match": 37.2,
+       "per90": {
+        "xg": 0.03,
+        "xa": 0.0,
+        "shots": 0.48,
+        "key_passes": 0.48
+       },
+       "attack_share": 0.006
+      },
+      "10": {
+       "matches_in_data": 9,
+       "appearances": 6,
+       "minutes": 456,
+       "minutes_per_match": 50.7,
+       "per90": {
+        "xg": 0.05,
+        "xa": 0.01,
+        "shots": 0.39,
+        "key_passes": 0.2
+       },
+       "attack_share": 0.014
+      }
+     }
+    }
+   ],
+   "replacement_gap": [
+    {
+     "out": "Chissumba",
+     "in": "Steven Baseya",
+     "delta_per90": {
+      "xg": 0.01,
+      "xa": -0.03,
+      "shots": -0.46,
+      "key_passes": -0.99
+     },
+     "attack_share_delta": -0.009
+    }
+   ]
+  }
+ },
+ "missing_players": {
+  "home": [],
+  "away": [
+   {
+    "player": "Bastien Meupiyou",
+    "reason": "injury",
+    "likelihood": "Day to day",
+    "market_value_eur": 9664377
+   },
+   {
+    "player": "Sabit Abdulai",
+    "reason": "injury",
+    "likelihood": "Day to day",
+    "market_value_eur": 528894
+   }
+  ]
+ },
+ "market": {
+  "quote_count": 386,
+  "phases": [
+   "CURRENT"
+  ],
+  "1x2": {
+   "bookmakers": 20,
+   "consensus_fair": {
+    "HOME": 0.3552,
+    "DRAW": 0.2905,
+    "AWAY": 0.3543
+   },
+   "pinnacle_fair": null,
+   "best_price": {
+    "HOME": {
+     "odds": 2.7,
+     "bookmaker": "Ladbrokes",
+     "fair_odds_consensus": 2.815,
+     "ev_vs_consensus": -0.041
+    },
+    "DRAW": {
+     "odds": 3.3,
+     "bookmaker": "BetUK",
+     "fair_odds_consensus": 3.442,
+     "ev_vs_consensus": -0.0414
+    },
+    "AWAY": {
+     "odds": 2.75,
+     "bookmaker": "10bet",
+     "fair_odds_consensus": 2.822,
+     "ev_vs_consensus": -0.0257
+    }
+   },
+   "median_overround": 0.0709,
+   "devig_method": "power, median across bookmakers",
+   "opening_consensus_fair": null,
+   "movement_pp": null
+  },
+  "main_total_line": "2.5",
+  "totals": {
+   "1.5": {
+    "bookmakers": 20,
+    "consensus_fair": {
+     "OVER": 0.7398,
+     "UNDER": 0.2602
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 1.35,
+      "bookmaker": "Unibetuk",
+      "fair_odds_consensus": 1.352,
+      "ev_vs_consensus": -0.0013
+     },
+     "UNDER": {
+      "odds": 3.6,
+      "bookmaker": "Betway",
+      "fair_odds_consensus": 3.843,
+      "ev_vs_consensus": -0.0633
+     }
+    },
+    "median_overround": 0.0731,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   },
+   "2.5": {
+    "bookmakers": 20,
+    "consensus_fair": {
+     "OVER": 0.4704,
+     "UNDER": 0.5296
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 2.0,
+      "bookmaker": "Ladbrokes",
+      "fair_odds_consensus": 2.126,
+      "ev_vs_consensus": -0.0592
+     },
+     "UNDER": {
+      "odds": 1.83,
+      "bookmaker": "Skybet",
+      "fair_odds_consensus": 1.888,
+      "ev_vs_consensus": -0.0308
+     }
+    },
+    "median_overround": 0.073,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   },
+   "3.5": {
+    "bookmakers": 20,
+    "consensus_fair": {
+     "OVER": 0.2473,
+     "UNDER": 0.7527
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 3.7,
+      "bookmaker": "Betfair",
+      "fair_odds_consensus": 4.044,
+      "ev_vs_consensus": -0.085
+     },
+     "UNDER": {
+      "odds": 1.33,
+      "bookmaker": "Unibetuk",
+      "fair_odds_consensus": 1.329,
+      "ev_vs_consensus": 0.0011
+     }
+    },
+    "median_overround": 0.0724,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   }
+  }
+ },
+ "movement_since_scan_pp": {
+  "HOME": -1.07,
+  "DRAW": -0.54,
+  "AWAY": 1.61
+ },
+ "gaps": [
+  "PLAYER_IMPACT_PARTIAL_HISTORY:home:9/10",
+  "PLAYER_IMPACT_PARTIAL_HISTORY:away:9/10"
+ ],
+ "decision_authority": "AI_REVIEWER_ONLY",
+ "production_decision": null
+}
