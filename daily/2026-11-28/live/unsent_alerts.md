@@ -326,3 +326,19 @@ _Uyarıdır, karar değildir._
 xG 2.12–0.81 · xGOT 2.54–0.72 · ceza sahası topla buluşma 35–11 · isabetli şut 4–2
 Karar için Claude'a yaz: `canlı bak 5749764`
 _Uyarıdır, karar değildir._
+
+---
+21:10 UTC
+⚡ *Canlı uyarı* — Le Havre 0-2 Strasbourg (60‎’‎)
+• Le Havre kırmızı kart gördü (1)
+xG 0.42–2.40 · xGOT 0.21–2.18 · ceza sahası topla buluşma 12–18 · isabetli şut 1–9
+Karar için Claude'a yaz: `canlı bak 5803003`
+_Uyarıdır, karar değildir._
+
+---
+21:10 UTC
+⚡ *Canlı uyarı* — Inter 4-0 Genoa (64‎’‎)
+• Inter son ~15 dk'da +1.20 xG üretti
+xG 2.13–0.81 · xGOT 2.54–0.72 · ceza sahası topla buluşma 35–11 · isabetli şut 4–2
+Karar için Claude'a yaz: `canlı bak 5749764`
+_Uyarıdır, karar değildir._
