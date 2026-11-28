@@ -261,3 +261,11 @@ _Uyarıdır, karar değildir._
 xG 1.20–1.61 · xGOT 0.62–1.37 · ceza sahası topla buluşma 10–9 · isabetli şut 1–3
 Karar için Claude'a yaz: `canlı bak 5887681`
 _Uyarıdır, karar değildir._
+
+---
+20:15 UTC
+⚡ *Canlı uyarı* — Le Havre 0-1 Strasbourg (26‎’‎)
+• Açık maç: toplam xG 2.25, skor 0-1
+xG 0.09–2.16 · xGOT 0.00–2.14 · ceza sahası topla buluşma 9–11 · isabetli şut 1–5
+Karar için Claude'a yaz: `canlı bak 5803003`
+_Uyarıdır, karar değildir._
