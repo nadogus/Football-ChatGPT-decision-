@@ -160,3 +160,13 @@ _Uyarıdır, karar değildir._
 xG 0.36–1.04 · xGOT 0.95–1.69 · ceza sahası topla buluşma 9–26 · isabetli şut 1–6
 Karar için Claude'a yaz: `canlı bak 5836958`
 _Uyarıdır, karar değildir._
+
+---
+16:17 UTC
+⚡ *Canlı uyarı* — Birmingham City 2-2 Bolton Wanderers (57‎’‎)
+• Bolton Wanderers baskın (xG 1.86–0.36) ama önde değil
+• Bolton Wanderers son ~15 dk'da +0.76 xG üretti
+• Birmingham City kırmızı kart gördü (1)
+xG 0.36–1.86 · xGOT 0.95–2.69 · ceza sahası topla buluşma 11–26 · isabetli şut 2–6
+Karar için Claude'a yaz: `canlı bak 5836958`
+_Uyarıdır, karar değildir._
