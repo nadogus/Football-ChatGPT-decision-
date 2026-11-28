@@ -1,0 +1,682 @@
+{
+ "event": "POST_XI_EVIDENCE",
+ "watch_version": "XI_WATCH_V1.0",
+ "observed_at": "2026-11-28T18:54:05.022617+00:00",
+ "minutes_before_kickoff": 50.91628971666667,
+ "match": {
+  "match_id": "OYAIj3Ar",
+  "home": "Nice",
+  "away": "Troyes",
+  "kickoff": "2026-11-28T19:45:00Z",
+  "competition": "Ligue 1",
+  "category": "France"
+ },
+ "xi": {
+  "official": true,
+  "source": "espn",
+  "home": {
+   "formation": "3-4-2-1",
+   "group": "ESPN starters",
+   "starters": [
+    {
+     "id": "espn:241029",
+     "name": "Yehvann Diouf",
+     "number": "23",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:255192",
+     "name": "Youssouf Ndayishimiye",
+     "number": "55",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:236957",
+     "name": "Mohamed Abdelmoneim",
+     "number": "5",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:305669",
+     "name": "Alidu Seidu",
+     "number": "36",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:287078",
+     "name": "Hicham Boudaoui",
+     "number": "6",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:164895",
+     "name": "Axel Witsel",
+     "number": "28",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:298030",
+     "name": "Niels Nkounkou",
+     "number": "27",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:232089",
+     "name": "Jonathan Clauss",
+     "number": "92",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:311118",
+     "name": "Elye Wahi",
+     "number": "11",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:315384",
+     "name": "Mohamed Amoura",
+     "number": "9",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:276995",
+     "name": "Sofiane Diop",
+     "number": "10",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "other_groups": []
+  },
+  "away": {
+   "formation": "4-1-4-1",
+   "group": "ESPN starters",
+   "starters": [
+    {
+     "id": "espn:206835",
+     "name": "Hillel Konaté",
+     "number": "40",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:304898",
+     "name": "Ismael Boura",
+     "number": "14",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:181582",
+     "name": "Adrien Monfray",
+     "number": "6",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:323058",
+     "name": "Dermane Karim",
+     "number": "29",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:408780",
+     "name": "Anis Ouzenadji",
+     "number": "3",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:334281",
+     "name": "Lucas Maronnier",
+     "number": "2",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:346359",
+     "name": "Mouhamed Diop",
+     "number": "8",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:270173",
+     "name": "Antoine Mille",
+     "number": "17",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:298511",
+     "name": "Kandet Diawara",
+     "number": "7",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:386387",
+     "name": "Merwan Ifnaoui",
+     "number": "10",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:305693",
+     "name": "Jeremy Le Douaron",
+     "number": "9",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "other_groups": []
+  },
+  "reason": "OFFICIAL_11_PLUS_11_ESPN"
+ },
+ "validation": {
+  "validated": true,
+  "matched_share": 0.909,
+  "espn_count": 22,
+  "reason": "FOTMOB_AGREES"
+ },
+ "previous": {
+  "home": {
+   "match_id": "espn:401876398",
+   "date": "2026-11-21T16:15:00+00:00",
+   "competition": "fra.1",
+   "opponent": "Paris Saint-Germain",
+   "starters": [
+    {
+     "id": "espn:241029",
+     "name": "Yehvann Diouf",
+     "number": "23",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:255192",
+     "name": "Youssouf Ndayishimiye",
+     "number": "55",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:3117261",
+     "name": "Xavier Junior Mandza Tsiendi",
+     "number": "35",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:305669",
+     "name": "Alidu Seidu",
+     "number": "36",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:287078",
+     "name": "Hicham Boudaoui",
+     "number": "6",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:164895",
+     "name": "Axel Witsel",
+     "number": "28",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:298030",
+     "name": "Niels Nkounkou",
+     "number": "27",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:232089",
+     "name": "Jonathan Clauss",
+     "number": "92",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:311118",
+     "name": "Elye Wahi",
+     "number": "11",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:315384",
+     "name": "Mohamed Amoura",
+     "number": "9",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:276995",
+     "name": "Sofiane Diop",
+     "number": "10",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "formation": "3-4-2-1"
+  },
+  "away": {
+   "match_id": "espn:401876395",
+   "date": "2026-11-20T19:45:00+00:00",
+   "competition": "fra.1",
+   "opponent": "Le Havre AC",
+   "starters": [
+    {
+     "id": "espn:206835",
+     "name": "Hillel Konaté",
+     "number": "40",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:304898",
+     "name": "Ismael Boura",
+     "number": "14",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:181582",
+     "name": "Adrien Monfray",
+     "number": "6",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:323058",
+     "name": "Dermane Karim",
+     "number": "29",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:408780",
+     "name": "Anis Ouzenadji",
+     "number": "3",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:371562",
+     "name": "Yvann Titi",
+     "number": "44",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:346359",
+     "name": "Mouhamed Diop",
+     "number": "8",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:270173",
+     "name": "Antoine Mille",
+     "number": "17",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:298511",
+     "name": "Kandet Diawara",
+     "number": "7",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:386387",
+     "name": "Merwan Ifnaoui",
+     "number": "10",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:305693",
+     "name": "Jeremy Le Douaron",
+     "number": "9",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "formation": "4-1-4-1"
+  }
+ },
+ "changes": {
+  "home": {
+   "count": 1,
+   "out": [
+    "Xavier Junior Mandza Tsiendi"
+   ],
+   "in": [
+    "Mohamed Abdelmoneim"
+   ],
+   "goalkeeper_changed": false,
+   "goalkeeper": "Yehvann Diouf",
+   "previous_goalkeeper": "Yehvann Diouf"
+  },
+  "away": {
+   "count": 1,
+   "out": [
+    "Yvann Titi"
+   ],
+   "in": [
+    "Lucas Maronnier"
+   ],
+   "goalkeeper_changed": false,
+   "goalkeeper": "Hillel Konaté",
+   "previous_goalkeeper": "Hillel Konaté"
+  }
+ },
+ "player_impact": {
+  "version": "PLAYER_IMPACT_V1.0",
+  "home": {
+   "status": "OK",
+   "history_matches": 10,
+   "out": [
+    {
+     "name": "Xavier Junior Mandza Tsiendi",
+     "windows": null,
+     "note": "son maçlarda istatistik yok (yeni transfer / veri boşluğu)"
+    }
+   ],
+   "in": [
+    {
+     "name": "Mohamed Abdelmoneim",
+     "windows": null,
+     "note": "son maçlarda istatistik yok (yeni transfer / veri boşluğu)"
+    }
+   ],
+   "replacement_gap": []
+  },
+  "away": {
+   "status": "OK",
+   "history_matches": 10,
+   "out": [
+    {
+     "name": "Yvann Titi",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 2,
+       "minutes": 62,
+       "minutes_per_match": 12.4,
+       "per90": {
+        "xg": 0.07,
+        "xa": 0.01,
+        "shots": 2.9,
+        "key_passes": 0.0
+       },
+       "attack_share": 0.006
+      },
+      "10": {
+       "matches_in_data": 10,
+       "appearances": 2,
+       "minutes": 62,
+       "minutes_per_match": 6.2,
+       "per90": {
+        "xg": 0.07,
+        "xa": 0.01,
+        "shots": 2.9,
+        "key_passes": 0.0
+       },
+       "attack_share": 0.003
+      }
+     }
+    }
+   ],
+   "in": [
+    {
+     "name": "Lucas Maronnier",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 5,
+       "minutes": 394,
+       "minutes_per_match": 78.8,
+       "per90": {
+        "xg": 0.02,
+        "xa": 0.03,
+        "shots": 0.46,
+        "key_passes": 0.0
+       },
+       "attack_share": 0.023
+      },
+      "10": {
+       "matches_in_data": 10,
+       "appearances": 10,
+       "minutes": 722,
+       "minutes_per_match": 72.2,
+       "per90": {
+        "xg": 0.06,
+        "xa": 0.12,
+        "shots": 0.75,
+        "key_passes": 1.0
+       },
+       "attack_share": 0.064
+      }
+     }
+    }
+   ],
+   "replacement_gap": [
+    {
+     "out": "Yvann Titi",
+     "in": "Lucas Maronnier",
+     "delta_per90": {
+      "xg": -0.01,
+      "xa": 0.11,
+      "shots": -2.15,
+      "key_passes": 1.0
+     },
+     "attack_share_delta": 0.061
+    }
+   ]
+  }
+ },
+ "missing_players": {
+  "home": [
+   {
+    "player": "Antoine Mendy",
+    "reason": "injury",
+    "likelihood": "Late May 2027",
+    "market_value_eur": 12027044
+   },
+   {
+    "player": "Moïse Bombito",
+    "reason": "injury",
+    "likelihood": "Late November 2026",
+    "market_value_eur": 6028018
+   },
+   {
+    "player": "Laurent Abergel",
+    "reason": "injury",
+    "likelihood": "Late April 2027",
+    "market_value_eur": 1359729
+   }
+  ],
+  "away": [
+   {
+    "player": "Paolo Gozzi",
+    "reason": "injury",
+    "likelihood": "Mid December 2026",
+    "market_value_eur": 687290
+   }
+  ]
+ },
+ "market": {
+  "quote_count": 414,
+  "phases": [
+   "CURRENT"
+  ],
+  "1x2": {
+   "bookmakers": 20,
+   "consensus_fair": {
+    "HOME": 0.5611,
+    "DRAW": 0.2397,
+    "AWAY": 0.1993
+   },
+   "pinnacle_fair": null,
+   "best_price": {
+    "HOME": {
+     "odds": 1.75,
+     "bookmaker": "7BetUK",
+     "fair_odds_consensus": 1.782,
+     "ev_vs_consensus": -0.0181
+    },
+    "DRAW": {
+     "odds": 3.95,
+     "bookmaker": "BetUK",
+     "fair_odds_consensus": 4.172,
+     "ev_vs_consensus": -0.0532
+    },
+    "AWAY": {
+     "odds": 4.8,
+     "bookmaker": "10bet",
+     "fair_odds_consensus": 5.018,
+     "ev_vs_consensus": -0.0434
+    }
+   },
+   "median_overround": 0.0717,
+   "devig_method": "power, median across bookmakers",
+   "opening_consensus_fair": null,
+   "movement_pp": null
+  },
+  "main_total_line": "2.75",
+  "totals": {
+   "1.5": {
+    "bookmakers": 20,
+    "consensus_fair": {
+     "OVER": 0.7933,
+     "UNDER": 0.2067
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 1.25,
+      "bookmaker": "Betfred",
+      "fair_odds_consensus": 1.261,
+      "ev_vs_consensus": -0.0084
+     },
+     "UNDER": {
+      "odds": 4.5,
+      "bookmaker": "Skybet",
+      "fair_odds_consensus": 4.838,
+      "ev_vs_consensus": -0.0698
+     }
+    },
+    "median_overround": 0.0697,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   },
+   "2.5": {
+    "bookmakers": 20,
+    "consensus_fair": {
+     "OVER": 0.5455,
+     "UNDER": 0.4545
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 1.8,
+      "bookmaker": "SpreadEX",
+      "fair_odds_consensus": 1.833,
+      "ev_vs_consensus": -0.0181
+     },
+     "UNDER": {
+      "odds": 2.1,
+      "bookmaker": "bet365",
+      "fair_odds_consensus": 2.2,
+      "ev_vs_consensus": -0.0455
+     }
+    },
+    "median_overround": 0.076,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   },
+   "2.75": {
+    "bookmakers": 3,
+    "consensus_fair": {
+     "OVER": 0.4783,
+     "UNDER": 0.5217
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 2.0,
+      "bookmaker": "10bet",
+      "fair_odds_consensus": 2.091,
+      "ev_vs_consensus": -0.0434
+     },
+     "UNDER": {
+      "odds": 1.9,
+      "bookmaker": "bet365",
+      "fair_odds_consensus": 1.917,
+      "ev_vs_consensus": -0.0088
+     }
+    },
+    "median_overround": 0.065,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   },
+   "3.5": {
+    "bookmakers": 20,
+    "consensus_fair": {
+     "OVER": 0.302,
+     "UNDER": 0.698
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 3.0,
+      "bookmaker": "Betfred",
+      "fair_odds_consensus": 3.311,
+      "ev_vs_consensus": -0.094
+     },
+     "UNDER": {
+      "odds": 1.45,
+      "bookmaker": "Unibetuk",
+      "fair_odds_consensus": 1.433,
+      "ev_vs_consensus": 0.0121
+     }
+    },
+    "median_overround": 0.07,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   }
+  }
+ },
+ "movement_since_scan_pp": {
+  "HOME": -1.33,
+  "DRAW": 0.5,
+  "AWAY": 0.84
+ },
+ "gaps": [],
+ "decision_authority": "AI_REVIEWER_ONLY",
+ "production_decision": null
+}

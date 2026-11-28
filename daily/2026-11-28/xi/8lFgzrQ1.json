@@ -1,0 +1,1104 @@
+{
+ "event": "POST_XI_EVIDENCE",
+ "watch_version": "XI_WATCH_V1.0",
+ "observed_at": "2026-11-28T18:54:05.022617+00:00",
+ "minutes_before_kickoff": 50.91628971666667,
+ "match": {
+  "match_id": "8lFgzrQ1",
+  "home": "Le Havre",
+  "away": "Strasbourg",
+  "kickoff": "2026-11-28T19:45:00Z",
+  "competition": "Ligue 1",
+  "category": "France"
+ },
+ "xi": {
+  "official": true,
+  "source": "espn",
+  "home": {
+   "formation": "3-4-2-1",
+   "group": "ESPN starters",
+   "starters": [
+    {
+     "id": "espn:255780",
+     "name": "Arnaud Bodart",
+     "number": "16",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:340583",
+     "name": "Junior Mwanga",
+     "number": "6",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:258270",
+     "name": "Ayumu Seko",
+     "number": "15",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:246847",
+     "name": "Ahmed Touba",
+     "number": "5",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:329755",
+     "name": "Elias Jelert",
+     "number": "12",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:3132216",
+     "name": "Djibril Ouziad",
+     "number": "20",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:319285",
+     "name": "Amir Richardson",
+     "number": "7",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:325043",
+     "name": "Kaito Mizuta",
+     "number": "17",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:231366",
+     "name": "Mbwana Samatta",
+     "number": "25",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:3140852",
+     "name": "Hakim Dongopandji",
+     "number": "33",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:243514",
+     "name": "Josh Maja",
+     "number": "9",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "other_groups": []
+  },
+  "away": {
+   "formation": "4-2-3-1",
+   "group": "ESPN starters",
+   "starters": [
+    {
+     "id": "espn:304256",
+     "name": "Filip Jørgensen",
+     "number": "1",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:305935",
+     "name": "Ismael Doukoure",
+     "number": "6",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:224074",
+     "name": "Karim Coulibaly",
+     "number": "31",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:335877",
+     "name": "Mateo Del Blanco",
+     "number": "15",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:359934",
+     "name": "Lucas Høgsberg",
+     "number": "24",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:379012",
+     "name": "Gessime Yassine",
+     "number": "80",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:303787",
+     "name": "Sebastian Nanasi",
+     "number": "11",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:378491",
+     "name": "Samir El Mourabet",
+     "number": "29",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:348301",
+     "name": "Martial Godo",
+     "number": "20",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:353378",
+     "name": "Pape Diop",
+     "number": "21",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:362794",
+     "name": "Conrad Harder",
+     "number": "40",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "other_groups": []
+  },
+  "reason": "OFFICIAL_11_PLUS_11_ESPN"
+ },
+ "validation": {
+  "validated": true,
+  "matched_share": 0.955,
+  "espn_count": 22,
+  "reason": "FOTMOB_AGREES"
+ },
+ "previous": {
+  "home": {
+   "match_id": "espn:401876395",
+   "date": "2026-11-20T19:45:00+00:00",
+   "competition": "fra.1",
+   "opponent": "Troyes",
+   "starters": [
+    {
+     "id": "espn:255780",
+     "name": "Arnaud Bodart",
+     "number": "16",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:258270",
+     "name": "Ayumu Seko",
+     "number": "15",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:246847",
+     "name": "Ahmed Touba",
+     "number": "5",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:138563",
+     "name": "Vincent Sasso",
+     "number": "23",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:340583",
+     "name": "Junior Mwanga",
+     "number": "6",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:346519",
+     "name": "Simon Ebonog",
+     "number": "26",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:319285",
+     "name": "Amir Richardson",
+     "number": "7",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:411169",
+     "name": "Enzo Koffi",
+     "number": "27",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:325043",
+     "name": "Kaito Mizuta",
+     "number": "17",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:243514",
+     "name": "Josh Maja",
+     "number": "9",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:401045",
+     "name": "Rayan Fofana",
+     "number": "38",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "formation": "3-5-2"
+  },
+  "away": {
+   "match_id": "espn:401876396",
+   "date": "2026-11-21T19:45:00+00:00",
+   "competition": "fra.1",
+   "opponent": "Brest",
+   "starters": [
+    {
+     "id": "espn:304256",
+     "name": "Filip Jørgensen",
+     "number": "1",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:224074",
+     "name": "Karim Coulibaly",
+     "number": "31",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:305935",
+     "name": "Ismael Doukoure",
+     "number": "6",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:359934",
+     "name": "Lucas Høgsberg",
+     "number": "24",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:374221",
+     "name": "Genesis Antwi",
+     "number": "16",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:303787",
+     "name": "Sebastian Nanasi",
+     "number": "11",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:316560",
+     "name": "Dário Essugo",
+     "number": "14",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:378491",
+     "name": "Samir El Mourabet",
+     "number": "29",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:3117410",
+     "name": "Jacobo Ortega Conde",
+     "number": "30",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:348301",
+     "name": "Martial Godo",
+     "number": "20",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:379012",
+     "name": "Gessime Yassine",
+     "number": "80",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "formation": "4-2-3-1"
+  }
+ },
+ "changes": {
+  "home": {
+   "count": 4,
+   "out": [
+    "Vincent Sasso",
+    "Simon Ebonog",
+    "Enzo Koffi",
+    "Rayan Fofana"
+   ],
+   "in": [
+    "Elias Jelert",
+    "Djibril Ouziad",
+    "Mbwana Samatta",
+    "Hakim Dongopandji"
+   ],
+   "goalkeeper_changed": false,
+   "goalkeeper": "Arnaud Bodart",
+   "previous_goalkeeper": "Arnaud Bodart"
+  },
+  "away": {
+   "count": 3,
+   "out": [
+    "Genesis Antwi",
+    "Dário Essugo",
+    "Jacobo Ortega Conde"
+   ],
+   "in": [
+    "Mateo Del Blanco",
+    "Pape Diop",
+    "Conrad Harder"
+   ],
+   "goalkeeper_changed": false,
+   "goalkeeper": "Filip Jørgensen",
+   "previous_goalkeeper": "Filip Jørgensen"
+  }
+ },
+ "player_impact": {
+  "version": "PLAYER_IMPACT_V1.0",
+  "home": {
+   "status": "OK",
+   "history_matches": 10,
+   "out": [
+    {
+     "name": "Vincent Sasso",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 2,
+       "minutes": 177,
+       "minutes_per_match": 35.4,
+       "per90": {
+        "xg": 0.05,
+        "xa": 0.09,
+        "shots": 0.51,
+        "key_passes": 1.53
+       },
+       "attack_share": 0.021
+      },
+      "10": {
+       "matches_in_data": 10,
+       "appearances": 4,
+       "minutes": 248,
+       "minutes_per_match": 24.8,
+       "per90": {
+        "xg": 0.04,
+        "xa": 0.07,
+        "shots": 0.36,
+        "key_passes": 1.09
+       },
+       "attack_share": 0.011
+      }
+     }
+    },
+    {
+     "name": "Simon Ebonog",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 5,
+       "minutes": 432,
+       "minutes_per_match": 86.4,
+       "per90": {
+        "xg": 0.04,
+        "xa": 0.04,
+        "shots": 0.83,
+        "key_passes": 0.62
+       },
+       "attack_share": 0.032
+      },
+      "10": {
+       "matches_in_data": 10,
+       "appearances": 10,
+       "minutes": 868,
+       "minutes_per_match": 86.8,
+       "per90": {
+        "xg": 0.04,
+        "xa": 0.06,
+        "shots": 0.93,
+        "key_passes": 1.04
+       },
+       "attack_share": 0.035
+      }
+     }
+    },
+    {
+     "name": "Enzo Koffi",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 5,
+       "minutes": 299,
+       "minutes_per_match": 59.8,
+       "per90": {
+        "xg": 0.03,
+        "xa": 0.03,
+        "shots": 0.6,
+        "key_passes": 0.6
+       },
+       "attack_share": 0.015
+      },
+      "10": {
+       "matches_in_data": 10,
+       "appearances": 9,
+       "minutes": 372,
+       "minutes_per_match": 37.2,
+       "per90": {
+        "xg": 0.04,
+        "xa": 0.04,
+        "shots": 0.73,
+        "key_passes": 0.97
+       },
+       "attack_share": 0.013
+      }
+     }
+    },
+    {
+     "name": "Rayan Fofana",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 5,
+       "minutes": 341,
+       "minutes_per_match": 68.2,
+       "per90": {
+        "xg": 0.27,
+        "xa": 0.19,
+        "shots": 2.9,
+        "key_passes": 1.06
+       },
+       "attack_share": 0.138
+      },
+      "10": {
+       "matches_in_data": 10,
+       "appearances": 9,
+       "minutes": 486,
+       "minutes_per_match": 48.6,
+       "per90": {
+        "xg": 0.46,
+        "xa": 0.14,
+        "shots": 3.15,
+        "key_passes": 0.74
+       },
+       "attack_share": 0.126
+      }
+     }
+    }
+   ],
+   "in": [
+    {
+     "name": "Elias Jelert",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 0,
+       "minutes": 0,
+       "minutes_per_match": 0.0,
+       "per90": null,
+       "attack_share": 0.0
+      },
+      "10": {
+       "matches_in_data": 10,
+       "appearances": 3,
+       "minutes": 259,
+       "minutes_per_match": 25.9,
+       "per90": {
+        "xg": 0.0,
+        "xa": 0.03,
+        "shots": 0.0,
+        "key_passes": 0.69
+       },
+       "attack_share": 0.004
+      }
+     }
+    },
+    {
+     "name": "Djibril Ouziad",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 5,
+       "minutes": 379,
+       "minutes_per_match": 75.8,
+       "per90": {
+        "xg": 0.08,
+        "xa": 0.18,
+        "shots": 1.42,
+        "key_passes": 3.09
+       },
+       "attack_share": 0.085
+      },
+      "10": {
+       "matches_in_data": 10,
+       "appearances": 10,
+       "minutes": 694,
+       "minutes_per_match": 69.4,
+       "per90": {
+        "xg": 0.08,
+        "xa": 0.15,
+        "shots": 1.56,
+        "key_passes": 2.07
+       },
+       "attack_share": 0.069
+      }
+     }
+    },
+    {
+     "name": "Mbwana Samatta",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 5,
+       "minutes": 224,
+       "minutes_per_match": 44.8,
+       "per90": {
+        "xg": 0.27,
+        "xa": 0.06,
+        "shots": 4.82,
+        "key_passes": 0.8
+       },
+       "attack_share": 0.066
+      },
+      "10": {
+       "matches_in_data": 10,
+       "appearances": 10,
+       "minutes": 672,
+       "minutes_per_match": 67.2,
+       "per90": {
+        "xg": 0.41,
+        "xa": 0.1,
+        "shots": 4.82,
+        "key_passes": 0.4
+       },
+       "attack_share": 0.15
+      }
+     }
+    },
+    {
+     "name": "Hakim Dongopandji",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 4,
+       "minutes": 69,
+       "minutes_per_match": 13.8,
+       "per90": {
+        "xg": 0.04,
+        "xa": 0.17,
+        "shots": 1.3,
+        "key_passes": 1.3
+       },
+       "attack_share": 0.013
+      },
+      "10": {
+       "matches_in_data": 10,
+       "appearances": 5,
+       "minutes": 70,
+       "minutes_per_match": 7.0,
+       "per90": {
+        "xg": 0.04,
+        "xa": 0.17,
+        "shots": 1.29,
+        "key_passes": 1.29
+       },
+       "attack_share": 0.006
+      }
+     }
+    }
+   ],
+   "replacement_gap": [
+    {
+     "out": "Vincent Sasso",
+     "in": "Elias Jelert",
+     "delta_per90": {
+      "xg": -0.04,
+      "xa": -0.04,
+      "shots": -0.36,
+      "key_passes": -0.4
+     },
+     "attack_share_delta": -0.007
+    },
+    {
+     "out": "Simon Ebonog",
+     "in": "Djibril Ouziad",
+     "delta_per90": {
+      "xg": 0.04,
+      "xa": 0.09,
+      "shots": 0.63,
+      "key_passes": 1.03
+     },
+     "attack_share_delta": 0.034
+    },
+    {
+     "out": "Enzo Koffi",
+     "in": "Mbwana Samatta",
+     "delta_per90": {
+      "xg": 0.37,
+      "xa": 0.06,
+      "shots": 4.09,
+      "key_passes": -0.57
+     },
+     "attack_share_delta": 0.137
+    },
+    {
+     "out": "Rayan Fofana",
+     "in": "Hakim Dongopandji",
+     "delta_per90": {
+      "xg": -0.42,
+      "xa": 0.03,
+      "shots": -1.86,
+      "key_passes": 0.55
+     },
+     "attack_share_delta": -0.12
+    }
+   ]
+  },
+  "away": {
+   "status": "OK",
+   "history_matches": 10,
+   "out": [
+    {
+     "name": "Genesis Antwi",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 3,
+       "minutes": 270,
+       "minutes_per_match": 54.0,
+       "per90": {
+        "xg": 0.0,
+        "xa": 0.2,
+        "shots": 0.0,
+        "key_passes": 1.33
+       },
+       "attack_share": 0.048
+      },
+      "10": {
+       "matches_in_data": 10,
+       "appearances": 8,
+       "minutes": 720,
+       "minutes_per_match": 72.0,
+       "per90": {
+        "xg": 0.0,
+        "xa": 0.09,
+        "shots": 0.12,
+        "key_passes": 0.5
+       },
+       "attack_share": 0.029
+      }
+     }
+    },
+    {
+     "name": "Dário Essugo",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 5,
+       "minutes": 350,
+       "minutes_per_match": 70.0,
+       "per90": {
+        "xg": 0.06,
+        "xa": 0.03,
+        "shots": 1.54,
+        "key_passes": 0.51
+       },
+       "attack_share": 0.027
+      },
+      "10": {
+       "matches_in_data": 10,
+       "appearances": 9,
+       "minutes": 518,
+       "minutes_per_match": 51.8,
+       "per90": {
+        "xg": 0.15,
+        "xa": 0.03,
+        "shots": 1.74,
+        "key_passes": 0.87
+       },
+       "attack_share": 0.043
+      }
+     }
+    },
+    {
+     "name": "Jacobo Ortega Conde",
+     "windows": null,
+     "note": "son maçlarda istatistik yok (yeni transfer / veri boşluğu)"
+    }
+   ],
+   "in": [
+    {
+     "name": "Mateo Del Blanco",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 0,
+       "minutes": 0,
+       "minutes_per_match": 0.0,
+       "per90": null,
+       "attack_share": 0.0
+      },
+      "10": {
+       "matches_in_data": 10,
+       "appearances": 1,
+       "minutes": 1,
+       "minutes_per_match": 0.1,
+       "per90": {
+        "xg": 0.0,
+        "xa": 0.0,
+        "shots": 0.0,
+        "key_passes": 0.0
+       },
+       "attack_share": 0.0
+      }
+     }
+    },
+    {
+     "name": "Pape Diop",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 5,
+       "minutes": 220,
+       "minutes_per_match": 44.0,
+       "per90": {
+        "xg": 0.02,
+        "xa": 0.05,
+        "shots": 1.23,
+        "key_passes": 1.64
+       },
+       "attack_share": 0.014
+      },
+      "10": {
+       "matches_in_data": 10,
+       "appearances": 10,
+       "minutes": 603,
+       "minutes_per_match": 60.3,
+       "per90": {
+        "xg": 0.07,
+        "xa": 0.04,
+        "shots": 1.49,
+        "key_passes": 1.34
+       },
+       "attack_share": 0.028
+      }
+     }
+    },
+    {
+     "name": "Conrad Harder",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 5,
+       "minutes": 323,
+       "minutes_per_match": 64.6,
+       "per90": {
+        "xg": 0.32,
+        "xa": 0.03,
+        "shots": 1.95,
+        "key_passes": 2.23
+       },
+       "attack_share": 0.101
+      },
+      "10": {
+       "matches_in_data": 10,
+       "appearances": 9,
+       "minutes": 458,
+       "minutes_per_match": 45.8,
+       "per90": {
+        "xg": 0.3,
+        "xa": 0.02,
+        "shots": 2.16,
+        "key_passes": 1.77
+       },
+       "attack_share": 0.064
+      }
+     }
+    }
+   ],
+   "replacement_gap": [
+    {
+     "out": "Genesis Antwi",
+     "in": "Mateo Del Blanco",
+     "delta_per90": {
+      "xg": 0.0,
+      "xa": -0.09,
+      "shots": -0.12,
+      "key_passes": -0.5
+     },
+     "attack_share_delta": -0.029
+    },
+    {
+     "out": "Dário Essugo",
+     "in": "Pape Diop",
+     "delta_per90": {
+      "xg": -0.08,
+      "xa": 0.01,
+      "shots": -0.25,
+      "key_passes": 0.47
+     },
+     "attack_share_delta": -0.015
+    }
+   ]
+  }
+ },
+ "missing_players": {
+  "home": [
+   {
+    "player": "Enzo Koffi",
+    "reason": "suspension",
+    "likelihood": "Late November 2026",
+    "market_value_eur": null
+   },
+   {
+    "player": "Timothée Pembélé",
+    "reason": "injury",
+    "likelihood": "Early December 2026",
+    "market_value_eur": 1610757
+   },
+   {
+    "player": "Lionel Mpasi-Nzau",
+    "reason": "injury",
+    "likelihood": "Early December 2026",
+    "market_value_eur": 322840
+   },
+   {
+    "player": "Felix Mambimbi",
+    "reason": "injury",
+    "likelihood": "Late November 2026",
+    "market_value_eur": 432600
+   },
+   {
+    "player": "Stephan Zagadou",
+    "reason": "injury",
+    "likelihood": "Early January 2027",
+    "market_value_eur": 5196703
+   }
+  ],
+  "away": [
+   {
+    "player": "Dário Essugo",
+    "reason": "injury",
+    "likelihood": "About 1-2 weeks",
+    "market_value_eur": 18905371
+   },
+   {
+    "player": "Oso",
+    "reason": "injury",
+    "likelihood": "About a week",
+    "market_value_eur": null
+   },
+   {
+    "player": "Fabio Baldé",
+    "reason": "injury",
+    "likelihood": "About 1-2 weeks",
+    "market_value_eur": 6638587
+   },
+   {
+    "player": "Joaquín Panichelli",
+    "reason": "injury",
+    "likelihood": "Early December 2026",
+    "market_value_eur": 39261093
+   }
+  ]
+ },
+ "market": {
+  "quote_count": 410,
+  "phases": [
+   "CURRENT"
+  ],
+  "1x2": {
+   "bookmakers": 20,
+   "consensus_fair": {
+    "HOME": 0.289,
+    "DRAW": 0.2661,
+    "AWAY": 0.4449
+   },
+   "pinnacle_fair": null,
+   "best_price": {
+    "HOME": {
+     "odds": 3.3,
+     "bookmaker": "bet365",
+     "fair_odds_consensus": 3.46,
+     "ev_vs_consensus": -0.0463
+    },
+    "DRAW": {
+     "odds": 3.6,
+     "bookmaker": "10bet",
+     "fair_odds_consensus": 3.758,
+     "ev_vs_consensus": -0.042
+    },
+    "AWAY": {
+     "odds": 2.2,
+     "bookmaker": "7BetUK",
+     "fair_odds_consensus": 2.248,
+     "ev_vs_consensus": -0.0212
+    }
+   },
+   "median_overround": 0.0714,
+   "devig_method": "power, median across bookmakers",
+   "opening_consensus_fair": null,
+   "movement_pp": null
+  },
+  "main_total_line": "2.75",
+  "totals": {
+   "1.5": {
+    "bookmakers": 20,
+    "consensus_fair": {
+     "OVER": 0.7961,
+     "UNDER": 0.2039
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 1.27,
+      "bookmaker": "Unibetuk",
+      "fair_odds_consensus": 1.256,
+      "ev_vs_consensus": 0.011
+     },
+     "UNDER": {
+      "odds": 4.5,
+      "bookmaker": "Skybet",
+      "fair_odds_consensus": 4.904,
+      "ev_vs_consensus": -0.0825
+     }
+    },
+    "median_overround": 0.0697,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   },
+   "2.5": {
+    "bookmakers": 20,
+    "consensus_fair": {
+     "OVER": 0.5466,
+     "UNDER": 0.4534
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 1.75,
+      "bookmaker": "Unibetuk",
+      "fair_odds_consensus": 1.829,
+      "ev_vs_consensus": -0.0434
+     },
+     "UNDER": {
+      "odds": 2.1,
+      "bookmaker": "bet365",
+      "fair_odds_consensus": 2.206,
+      "ev_vs_consensus": -0.0479
+     }
+    },
+    "median_overround": 0.077,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   },
+   "2.75": {
+    "bookmakers": 3,
+    "consensus_fair": {
+     "OVER": 0.4931,
+     "UNDER": 0.5069
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 1.95,
+      "bookmaker": "bet365",
+      "fair_odds_consensus": 2.028,
+      "ev_vs_consensus": -0.0385
+     },
+     "UNDER": {
+      "odds": 1.9,
+      "bookmaker": "bet365",
+      "fair_odds_consensus": 1.973,
+      "ev_vs_consensus": -0.0369
+     }
+    },
+    "median_overround": 0.0695,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   },
+   "3.5": {
+    "bookmakers": 20,
+    "consensus_fair": {
+     "OVER": 0.3173,
+     "UNDER": 0.6827
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 2.9,
+      "bookmaker": "Betano.uk",
+      "fair_odds_consensus": 3.152,
+      "ev_vs_consensus": -0.0798
+     },
+     "UNDER": {
+      "odds": 1.48,
+      "bookmaker": "Unibetuk",
+      "fair_odds_consensus": 1.465,
+      "ev_vs_consensus": 0.0104
+     }
+    },
+    "median_overround": 0.077,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   }
+  }
+ },
+ "movement_since_scan_pp": {
+  "HOME": -0.88,
+  "DRAW": -0.24,
+  "AWAY": 1.12
+ },
+ "gaps": [],
+ "decision_authority": "AI_REVIEWER_ONLY",
+ "production_decision": null
+}
