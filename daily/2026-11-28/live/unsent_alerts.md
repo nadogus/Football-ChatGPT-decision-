@@ -366,3 +366,35 @@ _Uyarıdır, karar değildir._
 xG 1.07–0.26 · xGOT 0.95–0.55 · ceza sahası topla buluşma 38–7 · isabetli şut 4–1
 Karar için Claude'a yaz: `canlı bak 5868148`
 _Uyarıdır, karar değildir._
+
+---
+21:20 UTC
+⚡ *Canlı uyarı* — Le Havre 0-2 Strasbourg (70‎’‎)
+• Le Havre kırmızı kart gördü (1)
+xG 0.42–2.85 · xGOT 0.21–2.97 · ceza sahası topla buluşma 12–19 · isabetli şut 1–10
+Karar için Claude'a yaz: `canlı bak 5803003`
+_Uyarıdır, karar değildir._
+
+---
+21:20 UTC
+⚡ *Canlı uyarı* — Nice 4-1 Troyes (78‎’‎)
+• Nice son ~15 dk'da +1.21 xG üretti
+xG 2.12–0.79 · xGOT 2.70–0.95 · ceza sahası topla buluşma 17–15 · isabetli şut 7–2
+Karar için Claude'a yaz: `canlı bak 5803006`
+_Uyarıdır, karar değildir._
+
+---
+21:20 UTC
+⚡ *Canlı uyarı* — Real Madrid 0-2 Deportivo Alavés (62‎’‎)
+• Deportivo Alavés son ~15 dk'da +0.71 xG üretti
+xG 1.07–0.97 · xGOT 0.95–0.55 · ceza sahası topla buluşma 38–16 · isabetli şut 4–2
+Karar için Claude'a yaz: `canlı bak 5868148`
+_Uyarıdır, karar değildir._
+
+---
+21:20 UTC
+⚡ *Canlı uyarı* — Vitória de Guimarães 1-1 Estrela da Amadora (47‎’‎)
+• Estrela da Amadora son ~15 dk'da +0.89 xG üretti
+xG 0.34–0.91 · xGOT 0.39–0.72 · ceza sahası topla buluşma 7–7 · isabetli şut 3–1
+Karar için Claude'a yaz: `canlı bak 5887689`
+_Uyarıdır, karar değildir._
