@@ -35,20 +35,11 @@
   "OYAIj3Ar": "5803006",
   "jZ5Vvfkd": "5749764",
   "K4Mlw8WO": "5781819",
-  "KvqfbGTO": "5868148"
+  "KvqfbGTO": "5868148",
+  "jBwL3zPb": "5887689"
  },
  "alerts": {},
  "errors": [
-  {
-   "t": "2026-11-28T16:12:11.752453+00:00",
-   "fotmob_id": "5836958",
-   "reason": "ALERT_NOT_SENT"
-  },
-  {
-   "t": "2026-11-28T16:17:12.374418+00:00",
-   "match": "8YrmyZK6",
-   "reason": "LOW_MATCH_SCORE"
-  },
   {
    "t": "2026-11-28T16:17:12.374418+00:00",
    "match": "txvscGsQ",
@@ -286,6 +277,16 @@
   },
   {
    "t": "2026-11-28T20:25:04.280606+00:00",
+   "fotmob_id": "5803003",
+   "reason": "ALERT_NOT_SENT"
+  },
+  {
+   "t": "2026-11-28T20:30:04.758703+00:00",
+   "match": "WbEQlsue",
+   "reason": "LOW_MATCH_SCORE"
+  },
+  {
+   "t": "2026-11-28T20:30:04.758703+00:00",
    "fotmob_id": "5803003",
    "reason": "ALERT_NOT_SENT"
   }
