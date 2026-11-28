@@ -170,3 +170,22 @@ _Uyarıdır, karar değildir._
 xG 0.36–1.86 · xGOT 0.95–2.69 · ceza sahası topla buluşma 11–26 · isabetli şut 2–6
 Karar için Claude'a yaz: `canlı bak 5836958`
 _Uyarıdır, karar değildir._
+
+---
+16:22 UTC
+⚡ *Canlı uyarı* — Birmingham City 2-2 Bolton Wanderers (62‎’‎)
+• Birmingham City son ~15 dk'da +0.94 xG üretti
+• Bolton Wanderers son ~15 dk'da +0.78 xG üretti
+• Birmingham City kırmızı kart gördü (1)
+xG 1.30–1.88 · xGOT 1.95–2.69 · ceza sahası topla buluşma 12–28 · isabetli şut 3–6
+Karar için Claude'a yaz: `canlı bak 5836958`
+_Uyarıdır, karar değildir._
+
+---
+16:22 UTC
+⚡ *Canlı uyarı* — Millwall 0-1 Burnley (66‎’‎)
+• Millwall baskın (xG 1.37–0.23) ama önde değil
+• Millwall son ~15 dk'da +0.77 xG üretti
+xG 1.37–0.23 · xGOT 0.49–0.79 · ceza sahası topla buluşma 30–15 · isabetli şut 4–5
+Karar için Claude'a yaz: `canlı bak 5836962`
+_Uyarıdır, karar değildir._
