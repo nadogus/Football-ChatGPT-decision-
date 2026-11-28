@@ -1,0 +1,960 @@
+{
+ "event": "POST_XI_EVIDENCE",
+ "watch_version": "XI_WATCH_V1.0",
+ "observed_at": "2026-11-28T16:45:43.068287+00:00",
+ "minutes_before_kickoff": 44.282195216666665,
+ "match": {
+  "match_id": "dpxmoKR7",
+  "home": "Stuttgart",
+  "away": "Eintracht Frankfurt",
+  "kickoff": "2026-11-28T17:30:00Z",
+  "competition": "Bundesliga",
+  "category": "Germany"
+ },
+ "xi": {
+  "official": true,
+  "source": "espn",
+  "home": {
+   "formation": "3-4-2-1",
+   "group": "ESPN starters",
+   "starters": [
+    {
+     "id": "espn:362585",
+     "name": "Dennis Seimen",
+     "number": "41",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:258909",
+     "name": "Jeff Chabot",
+     "number": "24",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:332574",
+     "name": "Luca Jaquez",
+     "number": "14",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:289322",
+     "name": "Ramon Hendriks",
+     "number": "3",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:241742",
+     "name": "Atakan Karazor",
+     "number": "16",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:218714",
+     "name": "Grischa Prömel",
+     "number": "21",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:216225",
+     "name": "Maximilian Mittelstädt",
+     "number": "7",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:290811",
+     "name": "Jamie Leweling",
+     "number": "18",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:269136",
+     "name": "Ermedin Demirovic",
+     "number": "9",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:259878",
+     "name": "Nikolas Nartey",
+     "number": "28",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:273300",
+     "name": "Deniz Undav",
+     "number": "26",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "other_groups": []
+  },
+  "away": {
+   "formation": "4-4-2",
+   "group": "ESPN starters",
+   "starters": [
+    {
+     "id": "espn:321064",
+     "name": "Noah Atubolu",
+     "number": "1",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:290141",
+     "name": "Lilian Brassier",
+     "number": "3",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:208285",
+     "name": "Robin Koch",
+     "number": "4",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:372788",
+     "name": "Elias Baum",
+     "number": "2",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:305555",
+     "name": "Ansgar Knauff",
+     "number": "7",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:143020",
+     "name": "Mario Götze",
+     "number": "27",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:320882",
+     "name": "Raphael Onyedika",
+     "number": "25",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:337306",
+     "name": "Farès Chaïbi",
+     "number": "8",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:219627",
+     "name": "Ritsu Doan",
+     "number": "20",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:274887",
+     "name": "Jonathan Burkardt",
+     "number": "9",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:359793",
+     "name": "Younes Ebnoutalib",
+     "number": "11",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "other_groups": []
+  },
+  "reason": "OFFICIAL_11_PLUS_11_ESPN"
+ },
+ "validation": {
+  "validated": false,
+  "reason": "NO_SECOND_SOURCE(fotmob:predicted)"
+ },
+ "previous": {
+  "home": {
+   "match_id": "espn:401884729",
+   "date": "2026-11-21T17:30:00+00:00",
+   "competition": "ger.1",
+   "opponent": "Schalke 04",
+   "starters": [
+    {
+     "id": "espn:362585",
+     "name": "Dennis Seimen",
+     "number": "41",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:258909",
+     "name": "Jeff Chabot",
+     "number": "24",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:289322",
+     "name": "Ramon Hendriks",
+     "number": "3",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:216225",
+     "name": "Maximilian Mittelstädt",
+     "number": "7",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:372026",
+     "name": "Finn Jeltsch",
+     "number": "29",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:273300",
+     "name": "Deniz Undav",
+     "number": "26",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:403741",
+     "name": "Yanik Spalt",
+     "number": "47",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:218714",
+     "name": "Grischa Prömel",
+     "number": "21",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:269136",
+     "name": "Ermedin Demirovic",
+     "number": "9",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:268951",
+     "name": "Chris Führich",
+     "number": "10",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:290811",
+     "name": "Jamie Leweling",
+     "number": "18",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "formation": "4-2-3-1"
+  },
+  "away": {
+   "match_id": "espn:401884734",
+   "date": "2026-11-21T14:30:00+00:00",
+   "competition": "ger.1",
+   "opponent": "TSG Hoffenheim",
+   "starters": [
+    {
+     "id": "espn:321064",
+     "name": "Noah Atubolu",
+     "number": "1",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:290141",
+     "name": "Lilian Brassier",
+     "number": "3",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:208285",
+     "name": "Robin Koch",
+     "number": "4",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:371596",
+     "name": "Keita Kosugi",
+     "number": "26",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:305555",
+     "name": "Ansgar Knauff",
+     "number": "7",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:352179",
+     "name": "Noël Aséko",
+     "number": "15",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:320882",
+     "name": "Raphael Onyedika",
+     "number": "25",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:337306",
+     "name": "Farès Chaïbi",
+     "number": "8",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:219627",
+     "name": "Ritsu Doan",
+     "number": "20",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:274887",
+     "name": "Jonathan Burkardt",
+     "number": "9",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:359793",
+     "name": "Younes Ebnoutalib",
+     "number": "11",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "formation": "4-4-2"
+  }
+ },
+ "changes": {
+  "home": {
+   "count": 3,
+   "out": [
+    "Finn Jeltsch",
+    "Yanik Spalt",
+    "Chris Führich"
+   ],
+   "in": [
+    "Luca Jaquez",
+    "Atakan Karazor",
+    "Nikolas Nartey"
+   ],
+   "goalkeeper_changed": false,
+   "goalkeeper": "Dennis Seimen",
+   "previous_goalkeeper": "Dennis Seimen"
+  },
+  "away": {
+   "count": 2,
+   "out": [
+    "Keita Kosugi",
+    "Noël Aséko"
+   ],
+   "in": [
+    "Elias Baum",
+    "Mario Götze"
+   ],
+   "goalkeeper_changed": false,
+   "goalkeeper": "Noah Atubolu",
+   "previous_goalkeeper": "Noah Atubolu"
+  }
+ },
+ "player_impact": {
+  "version": "PLAYER_IMPACT_V1.0",
+  "home": {
+   "status": "OK",
+   "history_matches": 10,
+   "out": [
+    {
+     "name": "Finn Jeltsch",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 4,
+       "minutes": 211,
+       "minutes_per_match": 42.2,
+       "per90": {
+        "xg": 0.0,
+        "xa": 0.02,
+        "shots": 0.0,
+        "key_passes": 0.43
+       },
+       "attack_share": 0.003
+      },
+      "10": {
+       "matches_in_data": 10,
+       "appearances": 7,
+       "minutes": 480,
+       "minutes_per_match": 48.0,
+       "per90": {
+        "xg": 0.04,
+        "xa": 0.02,
+        "shots": 0.56,
+        "key_passes": 0.38
+       },
+       "attack_share": 0.007
+      }
+     }
+    },
+    {
+     "name": "Yanik Spalt",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 4,
+       "minutes": 316,
+       "minutes_per_match": 63.2,
+       "per90": {
+        "xg": 0.01,
+        "xa": 0.03,
+        "shots": 0.28,
+        "key_passes": 0.57
+       },
+       "attack_share": 0.009
+      },
+      "10": {
+       "matches_in_data": 10,
+       "appearances": 4,
+       "minutes": 316,
+       "minutes_per_match": 31.6,
+       "per90": {
+        "xg": 0.01,
+        "xa": 0.03,
+        "shots": 0.28,
+        "key_passes": 0.57
+       },
+       "attack_share": 0.004
+      }
+     }
+    },
+    {
+     "name": "Chris Führich",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 5,
+       "minutes": 384,
+       "minutes_per_match": 76.8,
+       "per90": {
+        "xg": 0.18,
+        "xa": 0.25,
+        "shots": 1.88,
+        "key_passes": 3.28
+       },
+       "attack_share": 0.118
+      },
+      "10": {
+       "matches_in_data": 10,
+       "appearances": 10,
+       "minutes": 683,
+       "minutes_per_match": 68.3,
+       "per90": {
+        "xg": 0.14,
+        "xa": 0.38,
+        "shots": 1.84,
+        "key_passes": 3.29
+       },
+       "attack_share": 0.1
+      }
+     }
+    }
+   ],
+   "in": [
+    {
+     "name": "Luca Jaquez",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 3,
+       "minutes": 139,
+       "minutes_per_match": 27.8,
+       "per90": {
+        "xg": 0.06,
+        "xa": 0.01,
+        "shots": 0.65,
+        "key_passes": 0.0
+       },
+       "attack_share": 0.007
+      },
+      "10": {
+       "matches_in_data": 10,
+       "appearances": 4,
+       "minutes": 167,
+       "minutes_per_match": 16.7,
+       "per90": {
+        "xg": 0.09,
+        "xa": 0.02,
+        "shots": 1.08,
+        "key_passes": 0.0
+       },
+       "attack_share": 0.005
+      }
+     }
+    },
+    {
+     "name": "Atakan Karazor",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 3,
+       "minutes": 115,
+       "minutes_per_match": 23.0,
+       "per90": {
+        "xg": 0.04,
+        "xa": 0.02,
+        "shots": 0.78,
+        "key_passes": 0.0
+       },
+       "attack_share": 0.004
+      },
+      "10": {
+       "matches_in_data": 10,
+       "appearances": 7,
+       "minutes": 301,
+       "minutes_per_match": 30.1,
+       "per90": {
+        "xg": 0.01,
+        "xa": 0.12,
+        "shots": 0.3,
+        "key_passes": 0.9
+       },
+       "attack_share": 0.012
+      }
+     }
+    },
+    {
+     "name": "Nikolas Nartey",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 5,
+       "minutes": 150,
+       "minutes_per_match": 30.0,
+       "per90": {
+        "xg": 0.29,
+        "xa": 0.14,
+        "shots": 1.8,
+        "key_passes": 0.6
+       },
+       "attack_share": 0.045
+      },
+      "10": {
+       "matches_in_data": 10,
+       "appearances": 5,
+       "minutes": 150,
+       "minutes_per_match": 15.0,
+       "per90": {
+        "xg": 0.29,
+        "xa": 0.14,
+        "shots": 1.8,
+        "key_passes": 0.6
+       },
+       "attack_share": 0.018
+      }
+     }
+    }
+   ],
+   "replacement_gap": [
+    {
+     "out": "Finn Jeltsch",
+     "in": "Luca Jaquez",
+     "delta_per90": {
+      "xg": 0.05,
+      "xa": 0.0,
+      "shots": 0.52,
+      "key_passes": -0.38
+     },
+     "attack_share_delta": -0.002
+    },
+    {
+     "out": "Yanik Spalt",
+     "in": "Atakan Karazor",
+     "delta_per90": {
+      "xg": 0.0,
+      "xa": 0.09,
+      "shots": 0.02,
+      "key_passes": 0.33
+     },
+     "attack_share_delta": 0.008
+    },
+    {
+     "out": "Chris Führich",
+     "in": "Nikolas Nartey",
+     "delta_per90": {
+      "xg": 0.15,
+      "xa": -0.24,
+      "shots": -0.04,
+      "key_passes": -2.69
+     },
+     "attack_share_delta": -0.082
+    }
+   ]
+  },
+  "away": {
+   "status": "OK",
+   "history_matches": 9,
+   "out": [
+    {
+     "name": "Keita Kosugi",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 3,
+       "minutes": 175,
+       "minutes_per_match": 35.0,
+       "per90": {
+        "xg": 0.02,
+        "xa": 0.14,
+        "shots": 1.03,
+        "key_passes": 0.0
+       },
+       "attack_share": 0.022
+      },
+      "10": {
+       "matches_in_data": 9,
+       "appearances": 7,
+       "minutes": 490,
+       "minutes_per_match": 54.4,
+       "per90": {
+        "xg": 0.03,
+        "xa": 0.15,
+        "shots": 0.55,
+        "key_passes": 0.73
+       },
+       "attack_share": 0.036
+      }
+     }
+    },
+    {
+     "name": "Noël Aséko",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 5,
+       "minutes": 300,
+       "minutes_per_match": 60.0,
+       "per90": {
+        "xg": 0.0,
+        "xa": 0.09,
+        "shots": 0.0,
+        "key_passes": 1.2
+       },
+       "attack_share": 0.021
+      },
+      "10": {
+       "matches_in_data": 9,
+       "appearances": 9,
+       "minutes": 496,
+       "minutes_per_match": 55.1,
+       "per90": {
+        "xg": 0.01,
+        "xa": 0.08,
+        "shots": 0.36,
+        "key_passes": 1.09
+       },
+       "attack_share": 0.017
+      }
+     }
+    }
+   ],
+   "in": [
+    {
+     "name": "Elias Baum",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 4,
+       "minutes": 345,
+       "minutes_per_match": 69.0,
+       "per90": {
+        "xg": 0.02,
+        "xa": 0.08,
+        "shots": 1.04,
+        "key_passes": 1.3
+       },
+       "attack_share": 0.027
+      },
+      "10": {
+       "matches_in_data": 9,
+       "appearances": 8,
+       "minutes": 546,
+       "minutes_per_match": 60.7,
+       "per90": {
+        "xg": 0.02,
+        "xa": 0.06,
+        "shots": 0.82,
+        "key_passes": 0.99
+       },
+       "attack_share": 0.016
+      }
+     }
+    },
+    {
+     "name": "Mario Götze",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 4,
+       "minutes": 85,
+       "minutes_per_match": 17.0,
+       "per90": {
+        "xg": 0.0,
+        "xa": 0.19,
+        "shots": 0.0,
+        "key_passes": 1.06
+       },
+       "attack_share": 0.012
+      },
+      "10": {
+       "matches_in_data": 9,
+       "appearances": 7,
+       "minutes": 188,
+       "minutes_per_match": 20.9,
+       "per90": {
+        "xg": 0.0,
+        "xa": 0.39,
+        "shots": 0.0,
+        "key_passes": 0.96
+       },
+       "attack_share": 0.029
+      }
+     }
+    }
+   ],
+   "replacement_gap": [
+    {
+     "out": "Keita Kosugi",
+     "in": "Elias Baum",
+     "delta_per90": {
+      "xg": -0.01,
+      "xa": -0.09,
+      "shots": 0.27,
+      "key_passes": 0.26
+     },
+     "attack_share_delta": -0.02
+    },
+    {
+     "out": "Noël Aséko",
+     "in": "Mario Götze",
+     "delta_per90": {
+      "xg": -0.01,
+      "xa": 0.31,
+      "shots": -0.36,
+      "key_passes": -0.13
+     },
+     "attack_share_delta": 0.012
+    }
+   ]
+  }
+ },
+ "missing_players": {
+  "home": [
+   {
+    "player": "Justin Diehl",
+    "reason": "injury",
+    "likelihood": "Early December 2026",
+    "market_value_eur": 1366998
+   }
+  ],
+  "away": [
+   {
+    "player": "Jessic Ngankam",
+    "reason": "injury",
+    "likelihood": "Early December 2026",
+    "market_value_eur": 657076
+   }
+  ]
+ },
+ "market": {
+  "quote_count": 426,
+  "phases": [
+   "CURRENT"
+  ],
+  "1x2": {
+   "bookmakers": 20,
+   "consensus_fair": {
+    "HOME": 0.5402,
+    "DRAW": 0.2076,
+    "AWAY": 0.2521
+   },
+   "pinnacle_fair": null,
+   "best_price": {
+    "HOME": {
+     "odds": 1.8,
+     "bookmaker": "William Hill",
+     "fair_odds_consensus": 1.851,
+     "ev_vs_consensus": -0.0276
+    },
+    "DRAW": {
+     "odds": 4.5,
+     "bookmaker": "Unibetuk",
+     "fair_odds_consensus": 4.817,
+     "ev_vs_consensus": -0.0658
+    },
+    "AWAY": {
+     "odds": 3.8,
+     "bookmaker": "10bet",
+     "fair_odds_consensus": 3.967,
+     "ev_vs_consensus": -0.042
+    }
+   },
+   "median_overround": 0.0698,
+   "devig_method": "power, median across bookmakers",
+   "opening_consensus_fair": null,
+   "movement_pp": null
+  },
+  "main_total_line": "3.75",
+  "totals": {
+   "1.5": {
+    "bookmakers": 20,
+    "consensus_fair": {
+     "OVER": 0.9287,
+     "UNDER": 0.0713
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 1.08,
+      "bookmaker": "Unibetuk",
+      "fair_odds_consensus": 1.077,
+      "ev_vs_consensus": 0.003
+     },
+     "UNDER": {
+      "odds": 10.0,
+      "bookmaker": "Skybet",
+      "fair_odds_consensus": 14.025,
+      "ev_vs_consensus": -0.287
+     }
+    },
+    "median_overround": 0.0679,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   },
+   "2.5": {
+    "bookmakers": 20,
+    "consensus_fair": {
+     "OVER": 0.7745,
+     "UNDER": 0.2255
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 1.3,
+      "bookmaker": "Unibetuk",
+      "fair_odds_consensus": 1.291,
+      "ev_vs_consensus": 0.0069
+     },
+     "UNDER": {
+      "odds": 3.8,
+      "bookmaker": "Paddy Power",
+      "fair_odds_consensus": 4.435,
+      "ev_vs_consensus": -0.1431
+     }
+    },
+    "median_overround": 0.0667,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   },
+   "3.5": {
+    "bookmakers": 20,
+    "consensus_fair": {
+     "OVER": 0.5578,
+     "UNDER": 0.4422
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 1.73,
+      "bookmaker": "Unibetuk",
+      "fair_odds_consensus": 1.793,
+      "ev_vs_consensus": -0.035
+     },
+     "UNDER": {
+      "odds": 2.2,
+      "bookmaker": "Skybet",
+      "fair_odds_consensus": 2.261,
+      "ev_vs_consensus": -0.0272
+     }
+    },
+    "median_overround": 0.0674,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   },
+   "3.75": {
+    "bookmakers": 3,
+    "consensus_fair": {
+     "OVER": 0.5074,
+     "UNDER": 0.4926
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 1.9,
+      "bookmaker": "bet365",
+      "fair_odds_consensus": 1.971,
+      "ev_vs_consensus": -0.0359
+     },
+     "UNDER": {
+      "odds": 1.95,
+      "bookmaker": "bet365",
+      "fair_odds_consensus": 2.03,
+      "ev_vs_consensus": -0.0394
+     }
+    },
+    "median_overround": 0.0669,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   }
+  }
+ },
+ "movement_since_scan_pp": {
+  "HOME": 0.22,
+  "DRAW": -0.03,
+  "AWAY": -0.2
+ },
+ "gaps": [
+  "XI_SINGLE_SOURCE:ESPN_ONLY",
+  "PLAYER_IMPACT_PARTIAL_HISTORY:away:9/10"
+ ],
+ "decision_authority": "AI_REVIEWER_ONLY",
+ "production_decision": null
+}
