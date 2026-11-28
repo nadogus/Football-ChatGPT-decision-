@@ -221,3 +221,11 @@ _Uyarıdır, karar değildir._
 xG 0.29–0.91 · xGOT 0.24–0.33 · ceza sahası topla buluşma 4–9 · isabetli şut 1–1
 Karar için Claude'a yaz: `canlı bak 5795530`
 _Uyarıdır, karar değildir._
+
+---
+18:19 UTC
+⚡ *Canlı uyarı* — Torino 0-2 Lazio (60‎’‎)
+• Lazio son ~15 dk'da +0.71 xG üretti
+xG 0.89–0.79 · xGOT 1.28–2.13 · ceza sahası topla buluşma 11–21 · isabetli şut 6–3
+Karar için Claude'a yaz: `canlı bak 5749767`
+_Uyarıdır, karar değildir._
