@@ -197,3 +197,27 @@ _Uyarıdır, karar değildir._
 xG 1.40–0.53 · xGOT 0.89–0.28 · ceza sahası topla buluşma 31–10 · isabetli şut 3–2
 Karar için Claude'a yaz: `canlı bak 5781816`
 _Uyarıdır, karar değildir._
+
+---
+17:51 UTC
+⚡ *Canlı uyarı* — Angers 2-4 Lens (77‎’‎)
+• Lens son ~15 dk'da +0.85 xG üretti
+xG 0.80–1.65 · xGOT 2.10–2.46 · ceza sahası topla buluşma 13–30 · isabetli şut 4–6
+Karar için Claude'a yaz: `canlı bak 5803000`
+_Uyarıdır, karar değildir._
+
+---
+17:51 UTC
+⚡ *Canlı uyarı* — VfB Stuttgart 0-0 Eintracht Frankfurt (22‎’‎)
+• Eintracht Frankfurt kırmızı kart gördü (1)
+xG 0.02–0.20 · xGOT 0.00–0.04 · ceza sahası topla buluşma 2–5 · isabetli şut 0–1
+Karar için Claude'a yaz: `canlı bak 5881240`
+_Uyarıdır, karar değildir._
+
+---
+17:51 UTC
+⚡ *Canlı uyarı* — Ipswich Town 1-1 Aston Villa (22‎’‎)
+• Aston Villa son ~15 dk'da +0.88 xG üretti
+xG 0.29–0.91 · xGOT 0.24–0.33 · ceza sahası topla buluşma 4–9 · isabetli şut 1–1
+Karar için Claude'a yaz: `canlı bak 5795530`
+_Uyarıdır, karar değildir._
