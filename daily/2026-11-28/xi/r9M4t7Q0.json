@@ -1,0 +1,1034 @@
+{
+ "event": "POST_XI_EVIDENCE",
+ "watch_version": "XI_WATCH_V1.0",
+ "observed_at": "2026-11-28T16:19:59.420004+00:00",
+ "minutes_before_kickoff": 40.009666599999996,
+ "match": {
+  "match_id": "r9M4t7Q0",
+  "home": "Torino",
+  "away": "Lazio",
+  "kickoff": "2026-11-28T17:00:00Z",
+  "competition": "Serie A",
+  "category": "Italy"
+ },
+ "xi": {
+  "official": true,
+  "source": "espn",
+  "home": {
+   "formation": "4-2-3-1",
+   "group": "ESPN starters",
+   "starters": [
+    {
+     "id": "espn:252406",
+     "name": "Lucas Perri",
+     "number": "20",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:367168",
+     "name": "Pietro Comuzzo",
+     "number": "15",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:274258",
+     "name": "Saúl Coco",
+     "number": "23",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:403148",
+     "name": "Alessio Cacciamani",
+     "number": "77",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:271191",
+     "name": "Nathan Patterson",
+     "number": "2",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:206378",
+     "name": "Nikola Vlasic",
+     "number": "10",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:210392",
+     "name": "Rolando Mandragora",
+     "number": "8",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:336394",
+     "name": "Cesare Casadei",
+     "number": "22",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:189974",
+     "name": "Giovanni Simeone",
+     "number": "18",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:213725",
+     "name": "Ché Adams",
+     "number": "19",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:338266",
+     "name": "Gvidas Gineitis",
+     "number": "66",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "other_groups": []
+  },
+  "away": {
+   "formation": "4-3-3",
+   "group": "ESPN starters",
+   "starters": [
+    {
+     "id": "espn:265140",
+     "name": "Christos Mandas",
+     "number": "35",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:333311",
+     "name": "Oliver Provstgaard",
+     "number": "25",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:233622",
+     "name": "Danilho Doekhi",
+     "number": "5",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:218439",
+     "name": "Alfonso Pedraza",
+     "number": "23",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:330041",
+     "name": "Romano Floriani",
+     "number": "15",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:345323",
+     "name": "Reda Belahyane",
+     "number": "21",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:250850",
+     "name": "Davide Frattesi",
+     "number": "16",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:295515",
+     "name": "Fisayo Dele-Bashiru",
+     "number": "7",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:323113",
+     "name": "Tijjani Noslin",
+     "number": "14",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:204669",
+     "name": "Mattia Zaccagni",
+     "number": "10",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:291550",
+     "name": "Gustav Isaksen",
+     "number": "11",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "other_groups": []
+  },
+  "reason": "OFFICIAL_11_PLUS_11_ESPN"
+ },
+ "validation": {
+  "validated": true,
+  "matched_share": 1.0,
+  "espn_count": 22,
+  "reason": "FOTMOB_AGREES"
+ },
+ "previous": {
+  "home": {
+   "match_id": "espn:401875067",
+   "date": "2026-11-21T19:45:00+00:00",
+   "competition": "ita.1",
+   "opponent": "Napoli",
+   "starters": [
+    {
+     "id": "espn:252406",
+     "name": "Lucas Perri",
+     "number": "20",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:239120",
+     "name": "Adrian Ismajli",
+     "number": "44",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:367168",
+     "name": "Pietro Comuzzo",
+     "number": "15",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:274258",
+     "name": "Saúl Coco",
+     "number": "23",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:338266",
+     "name": "Gvidas Gineitis",
+     "number": "66",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:290592",
+     "name": "Daniel Bragança",
+     "number": "21",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:210392",
+     "name": "Rolando Mandragora",
+     "number": "8",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:403148",
+     "name": "Alessio Cacciamani",
+     "number": "77",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:364590",
+     "name": "Rafik Belghali",
+     "number": "45",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:189974",
+     "name": "Giovanni Simeone",
+     "number": "18",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:213725",
+     "name": "Ché Adams",
+     "number": "19",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "formation": "3-5-2"
+  },
+  "away": {
+   "match_id": "espn:401874981",
+   "date": "2026-11-21T14:00:00+00:00",
+   "competition": "ita.1",
+   "opponent": "Lecce",
+   "starters": [
+    {
+     "id": "espn:265140",
+     "name": "Christos Mandas",
+     "number": "35",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:258910",
+     "name": "Diogo Leite",
+     "number": "2",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:233622",
+     "name": "Danilho Doekhi",
+     "number": "5",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:218439",
+     "name": "Alfonso Pedraza",
+     "number": "23",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:330041",
+     "name": "Romano Floriani",
+     "number": "15",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:345323",
+     "name": "Reda Belahyane",
+     "number": "21",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:282228",
+     "name": "Kenneth Taylor",
+     "number": "24",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:250850",
+     "name": "Davide Frattesi",
+     "number": "16",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:239086",
+     "name": "Andrea Pinamonti",
+     "number": "9",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:323113",
+     "name": "Tijjani Noslin",
+     "number": "14",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:291550",
+     "name": "Gustav Isaksen",
+     "number": "11",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "formation": "4-3-3"
+  }
+ },
+ "changes": {
+  "home": {
+   "count": 3,
+   "out": [
+    "Adrian Ismajli",
+    "Daniel Bragança",
+    "Rafik Belghali"
+   ],
+   "in": [
+    "Nathan Patterson",
+    "Nikola Vlasic",
+    "Cesare Casadei"
+   ],
+   "goalkeeper_changed": false,
+   "goalkeeper": "Lucas Perri",
+   "previous_goalkeeper": "Lucas Perri"
+  },
+  "away": {
+   "count": 3,
+   "out": [
+    "Diogo Leite",
+    "Kenneth Taylor",
+    "Andrea Pinamonti"
+   ],
+   "in": [
+    "Oliver Provstgaard",
+    "Fisayo Dele-Bashiru",
+    "Mattia Zaccagni"
+   ],
+   "goalkeeper_changed": false,
+   "goalkeeper": "Christos Mandas",
+   "previous_goalkeeper": "Christos Mandas"
+  }
+ },
+ "player_impact": {
+  "version": "PLAYER_IMPACT_V1.0",
+  "home": {
+   "status": "OK",
+   "history_matches": 10,
+   "out": [
+    {
+     "name": "Adrian Ismajli",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 5,
+       "minutes": 432,
+       "minutes_per_match": 86.4,
+       "per90": {
+        "xg": 0.02,
+        "xa": 0.0,
+        "shots": 0.42,
+        "key_passes": 0.0
+       },
+       "attack_share": 0.013
+      },
+      "10": {
+       "matches_in_data": 10,
+       "appearances": 9,
+       "minutes": 707,
+       "minutes_per_match": 70.7,
+       "per90": {
+        "xg": 0.01,
+        "xa": 0.0,
+        "shots": 0.25,
+        "key_passes": 0.0
+       },
+       "attack_share": 0.006
+      }
+     }
+    },
+    {
+     "name": "Daniel Bragança",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 5,
+       "minutes": 325,
+       "minutes_per_match": 65.0,
+       "per90": {
+        "xg": 0.01,
+        "xa": 0.08,
+        "shots": 0.55,
+        "key_passes": 1.11
+       },
+       "attack_share": 0.051
+      },
+      "10": {
+       "matches_in_data": 10,
+       "appearances": 10,
+       "minutes": 602,
+       "minutes_per_match": 60.2,
+       "per90": {
+        "xg": 0.16,
+        "xa": 0.1,
+        "shots": 1.05,
+        "key_passes": 0.9
+       },
+       "attack_share": 0.102
+      }
+     }
+    },
+    {
+     "name": "Rafik Belghali",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 5,
+       "minutes": 374,
+       "minutes_per_match": 74.8,
+       "per90": {
+        "xg": 0.07,
+        "xa": 0.06,
+        "shots": 1.2,
+        "key_passes": 0.72
+       },
+       "attack_share": 0.08
+      },
+      "10": {
+       "matches_in_data": 10,
+       "appearances": 10,
+       "minutes": 638,
+       "minutes_per_match": 63.8,
+       "per90": {
+        "xg": 0.04,
+        "xa": 0.05,
+        "shots": 0.71,
+        "key_passes": 1.13
+       },
+       "attack_share": 0.04
+      }
+     }
+    }
+   ],
+   "in": [
+    {
+     "name": "Nathan Patterson",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 3,
+       "minutes": 99,
+       "minutes_per_match": 19.8,
+       "per90": {
+        "xg": 0.13,
+        "xa": 0.01,
+        "shots": 0.91,
+        "key_passes": 0.0
+       },
+       "attack_share": 0.022
+      },
+      "10": {
+       "matches_in_data": 10,
+       "appearances": 5,
+       "minutes": 178,
+       "minutes_per_match": 17.8,
+       "per90": {
+        "xg": 0.07,
+        "xa": 0.03,
+        "shots": 0.51,
+        "key_passes": 0.0
+       },
+       "attack_share": 0.012
+      }
+     }
+    },
+    {
+     "name": "Nikola Vlasic",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 5,
+       "minutes": 397,
+       "minutes_per_match": 79.4,
+       "per90": {
+        "xg": 0.12,
+        "xa": 0.06,
+        "shots": 1.81,
+        "key_passes": 1.59
+       },
+       "attack_share": 0.119
+      },
+      "10": {
+       "matches_in_data": 10,
+       "appearances": 10,
+       "minutes": 754,
+       "minutes_per_match": 75.4,
+       "per90": {
+        "xg": 0.08,
+        "xa": 0.11,
+        "shots": 1.43,
+        "key_passes": 1.19
+       },
+       "attack_share": 0.095
+      }
+     }
+    },
+    {
+     "name": "Cesare Casadei",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 2,
+       "minutes": 30,
+       "minutes_per_match": 6.0,
+       "per90": {
+        "xg": 0.18,
+        "xa": 0.0,
+        "shots": 3.0,
+        "key_passes": 0.0
+       },
+       "attack_share": 0.009
+      },
+      "10": {
+       "matches_in_data": 10,
+       "appearances": 3,
+       "minutes": 47,
+       "minutes_per_match": 4.7,
+       "per90": {
+        "xg": 0.11,
+        "xa": 0.0,
+        "shots": 1.91,
+        "key_passes": 0.0
+       },
+       "attack_share": 0.004
+      }
+     }
+    }
+   ],
+   "replacement_gap": [
+    {
+     "out": "Adrian Ismajli",
+     "in": "Nathan Patterson",
+     "delta_per90": {
+      "xg": 0.06,
+      "xa": 0.03,
+      "shots": 0.26,
+      "key_passes": 0.0
+     },
+     "attack_share_delta": 0.006
+    },
+    {
+     "out": "Daniel Bragança",
+     "in": "Nikola Vlasic",
+     "delta_per90": {
+      "xg": -0.08,
+      "xa": 0.01,
+      "shots": 0.38,
+      "key_passes": 0.29
+     },
+     "attack_share_delta": -0.007
+    },
+    {
+     "out": "Rafik Belghali",
+     "in": "Cesare Casadei",
+     "delta_per90": {
+      "xg": 0.07,
+      "xa": -0.05,
+      "shots": 1.2,
+      "key_passes": -1.13
+     },
+     "attack_share_delta": -0.036
+    }
+   ]
+  },
+  "away": {
+   "status": "OK",
+   "history_matches": 8,
+   "out": [
+    {
+     "name": "Diogo Leite",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 5,
+       "minutes": 296,
+       "minutes_per_match": 59.2,
+       "per90": {
+        "xg": 0.04,
+        "xa": 0.02,
+        "shots": 0.91,
+        "key_passes": 0.0
+       },
+       "attack_share": 0.014
+      },
+      "10": {
+       "matches_in_data": 8,
+       "appearances": 6,
+       "minutes": 333,
+       "minutes_per_match": 41.6,
+       "per90": {
+        "xg": 0.04,
+        "xa": 0.02,
+        "shots": 0.81,
+        "key_passes": 0.0
+       },
+       "attack_share": 0.01
+      }
+     }
+    },
+    {
+     "name": "Kenneth Taylor",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 5,
+       "minutes": 386,
+       "minutes_per_match": 77.2,
+       "per90": {
+        "xg": 0.12,
+        "xa": 0.26,
+        "shots": 1.4,
+        "key_passes": 1.63
+       },
+       "attack_share": 0.117
+      },
+      "10": {
+       "matches_in_data": 8,
+       "appearances": 8,
+       "minutes": 622,
+       "minutes_per_match": 77.8,
+       "per90": {
+        "xg": 0.11,
+        "xa": 0.19,
+        "shots": 1.59,
+        "key_passes": 1.16
+       },
+       "attack_share": 0.1
+      }
+     }
+    },
+    {
+     "name": "Andrea Pinamonti",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 4,
+       "minutes": 203,
+       "minutes_per_match": 40.6,
+       "per90": {
+        "xg": 0.16,
+        "xa": 0.04,
+        "shots": 0.44,
+        "key_passes": 0.89
+       },
+       "attack_share": 0.031
+      },
+      "10": {
+       "matches_in_data": 8,
+       "appearances": 7,
+       "minutes": 252,
+       "minutes_per_match": 31.5,
+       "per90": {
+        "xg": 0.37,
+        "xa": 0.11,
+        "shots": 1.07,
+        "key_passes": 1.43
+       },
+       "attack_share": 0.064
+      }
+     }
+    }
+   ],
+   "in": [
+    {
+     "name": "Oliver Provstgaard",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 3,
+       "minutes": 211,
+       "minutes_per_match": 42.2,
+       "per90": {
+        "xg": 0.08,
+        "xa": 0.03,
+        "shots": 0.85,
+        "key_passes": 0.0
+       },
+       "attack_share": 0.017
+      },
+      "10": {
+       "matches_in_data": 8,
+       "appearances": 6,
+       "minutes": 451,
+       "minutes_per_match": 56.4,
+       "per90": {
+        "xg": 0.08,
+        "xa": 0.02,
+        "shots": 0.8,
+        "key_passes": 0.0
+       },
+       "attack_share": 0.025
+      }
+     }
+    },
+    {
+     "name": "Fisayo Dele-Bashiru",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 5,
+       "minutes": 135,
+       "minutes_per_match": 27.0,
+       "per90": {
+        "xg": 0.08,
+        "xa": 0.1,
+        "shots": 2.0,
+        "key_passes": 2.67
+       },
+       "attack_share": 0.02
+      },
+      "10": {
+       "matches_in_data": 8,
+       "appearances": 7,
+       "minutes": 186,
+       "minutes_per_match": 23.2,
+       "per90": {
+        "xg": 0.13,
+        "xa": 0.07,
+        "shots": 1.94,
+        "key_passes": 2.42
+       },
+       "attack_share": 0.02
+      }
+     }
+    },
+    {
+     "name": "Mattia Zaccagni",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 3,
+       "minutes": 222,
+       "minutes_per_match": 44.4,
+       "per90": {
+        "xg": 0.64,
+        "xa": 0.32,
+        "shots": 3.65,
+        "key_passes": 4.86
+       },
+       "attack_share": 0.171
+      },
+      "10": {
+       "matches_in_data": 8,
+       "appearances": 6,
+       "minutes": 485,
+       "minutes_per_match": 60.6,
+       "per90": {
+        "xg": 0.47,
+        "xa": 0.26,
+        "shots": 2.6,
+        "key_passes": 2.78
+       },
+       "attack_share": 0.189
+      }
+     }
+    }
+   ],
+   "replacement_gap": [
+    {
+     "out": "Diogo Leite",
+     "in": "Oliver Provstgaard",
+     "delta_per90": {
+      "xg": 0.04,
+      "xa": 0.0,
+      "shots": -0.01,
+      "key_passes": 0.0
+     },
+     "attack_share_delta": 0.015
+    },
+    {
+     "out": "Kenneth Taylor",
+     "in": "Fisayo Dele-Bashiru",
+     "delta_per90": {
+      "xg": 0.02,
+      "xa": -0.12,
+      "shots": 0.35,
+      "key_passes": 1.26
+     },
+     "attack_share_delta": -0.08
+    },
+    {
+     "out": "Andrea Pinamonti",
+     "in": "Mattia Zaccagni",
+     "delta_per90": {
+      "xg": 0.1,
+      "xa": 0.15,
+      "shots": 1.53,
+      "key_passes": 1.35
+     },
+     "attack_share_delta": 0.125
+    }
+   ]
+  }
+ },
+ "missing_players": {
+  "home": [
+   {
+    "player": "Rafik Belghali",
+    "reason": "injury",
+    "likelihood": "Early December 2026",
+    "market_value_eur": 9615462
+   },
+   {
+    "player": "Ardian Ismajli",
+    "reason": "injury",
+    "likelihood": "About 1-2 weeks",
+    "market_value_eur": 2264603
+   }
+  ],
+  "away": [
+   {
+    "player": "Adam Marušić",
+    "reason": "injury",
+    "likelihood": "About 1-2 weeks",
+    "market_value_eur": 2045753
+   },
+   {
+    "player": "Josip Šutalo",
+    "reason": "injury",
+    "likelihood": "Early December 2026",
+    "market_value_eur": 12136422
+   },
+   {
+    "player": "Nuno Tavares",
+    "reason": "injury",
+    "likelihood": "Early December 2026",
+    "market_value_eur": 13770908
+   },
+   {
+    "player": "Kenneth Taylor",
+    "reason": "injury",
+    "likelihood": "About 1-2 weeks",
+    "market_value_eur": 25208316
+   }
+  ]
+ },
+ "market": {
+  "quote_count": 399,
+  "phases": [
+   "CURRENT"
+  ],
+  "1x2": {
+   "bookmakers": 20,
+   "consensus_fair": {
+    "HOME": 0.269,
+    "DRAW": 0.2729,
+    "AWAY": 0.4581
+   },
+   "pinnacle_fair": null,
+   "best_price": {
+    "HOME": {
+     "odds": 3.55,
+     "bookmaker": "10bet",
+     "fair_odds_consensus": 3.717,
+     "ev_vs_consensus": -0.0451
+    },
+    "DRAW": {
+     "odds": 3.5,
+     "bookmaker": "Coral",
+     "fair_odds_consensus": 3.664,
+     "ev_vs_consensus": -0.0449
+    },
+    "AWAY": {
+     "odds": 2.12,
+     "bookmaker": "BetUK",
+     "fair_odds_consensus": 2.183,
+     "ev_vs_consensus": -0.0288
+    }
+   },
+   "median_overround": 0.0648,
+   "devig_method": "power, median across bookmakers",
+   "opening_consensus_fair": null,
+   "movement_pp": null
+  },
+  "main_total_line": "2.5",
+  "totals": {
+   "1.5": {
+    "bookmakers": 20,
+    "consensus_fair": {
+     "OVER": 0.7583,
+     "UNDER": 0.2417
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 1.33,
+      "bookmaker": "Unibetuk",
+      "fair_odds_consensus": 1.319,
+      "ev_vs_consensus": 0.0085
+     },
+     "UNDER": {
+      "odds": 3.75,
+      "bookmaker": "bet365",
+      "fair_odds_consensus": 4.137,
+      "ev_vs_consensus": -0.0936
+     }
+    },
+    "median_overround": 0.0612,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   },
+   "2.5": {
+    "bookmakers": 20,
+    "consensus_fair": {
+     "OVER": 0.5,
+     "UNDER": 0.5
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 1.91,
+      "bookmaker": "bet365",
+      "fair_odds_consensus": 2.0,
+      "ev_vs_consensus": -0.045
+     },
+     "UNDER": {
+      "odds": 1.95,
+      "bookmaker": "William Hill",
+      "fair_odds_consensus": 2.0,
+      "ev_vs_consensus": -0.025
+     }
+    },
+    "median_overround": 0.069,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   },
+   "3.5": {
+    "bookmakers": 20,
+    "consensus_fair": {
+     "OVER": 0.2709,
+     "UNDER": 0.7291
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 3.4,
+      "bookmaker": "bet365",
+      "fair_odds_consensus": 3.691,
+      "ev_vs_consensus": -0.0789
+     },
+     "UNDER": {
+      "odds": 1.37,
+      "bookmaker": "Unibetuk",
+      "fair_odds_consensus": 1.372,
+      "ev_vs_consensus": -0.0011
+     }
+    },
+    "median_overround": 0.0638,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   }
+  }
+ },
+ "movement_since_scan_pp": {
+  "HOME": -0.85,
+  "DRAW": -0.32,
+  "AWAY": 1.17
+ },
+ "gaps": [
+  "PLAYER_IMPACT_PARTIAL_HISTORY:away:8/10"
+ ],
+ "decision_authority": "AI_REVIEWER_ONLY",
+ "production_decision": null
+}
