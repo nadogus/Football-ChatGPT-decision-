@@ -446,3 +446,11 @@ _Uyarıdır, karar değildir._
 xG 0.42–0.91 · xGOT 0.42–0.72 · ceza sahası topla buluşma 9–8 · isabetli şut 4–1
 Karar için Claude'a yaz: `canlı bak 5887689`
 _Uyarıdır, karar değildir._
+
+---
+21:51 UTC
+⚡ *Canlı uyarı* — Vitória de Guimarães 1-1 Estrela da Amadora (54‎’‎)
+• Estrela da Amadora son ~15 dk'da +0.83 xG üretti
+xG 0.64–0.96 · xGOT 0.42–0.72 · ceza sahası topla buluşma 15–10 · isabetli şut 4–1
+Karar için Claude'a yaz: `canlı bak 5887689`
+_Uyarıdır, karar değildir._
