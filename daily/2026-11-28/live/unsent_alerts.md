@@ -301,3 +301,28 @@ _Uyarıdır, karar değildir._
 xG 0.42–2.27 · xGOT 0.21–2.21 · ceza sahası topla buluşma 12–13 · isabetli şut 1–6
 Karar için Claude'a yaz: `canlı bak 5803003`
 _Uyarıdır, karar değildir._
+
+---
+21:05 UTC
+⚡ *Canlı uyarı* — Lommel 0-1 Zulte Waregem (64‎’‎)
+• Zulte Waregem son ~15 dk'da +0.82 xG üretti
+xG 0.27–1.07 · xGOT 0.11–1.14 · ceza sahası topla buluşma 22–13 · isabetli şut 2–3
+Karar için Claude'a yaz: `canlı bak 5811822`
+_Uyarıdır, karar değildir._
+
+---
+21:05 UTC
+⚡ *Canlı uyarı* — Le Havre 0-1 Strasbourg (55‎’‎)
+• Açık maç: toplam xG 2.62, skor 0-1
+• Le Havre kırmızı kart gördü (1)
+xG 0.42–2.20 · xGOT 0.21–2.16 · ceza sahası topla buluşma 12–15 · isabetli şut 1–6
+Karar için Claude'a yaz: `canlı bak 5803003`
+_Uyarıdır, karar değildir._
+
+---
+21:05 UTC
+⚡ *Canlı uyarı* — Inter 4-0 Genoa (59‎’‎)
+• Inter son ~15 dk'da +1.27 xG üretti
+xG 2.12–0.81 · xGOT 2.54–0.72 · ceza sahası topla buluşma 35–11 · isabetli şut 4–2
+Karar için Claude'a yaz: `canlı bak 5749764`
+_Uyarıdır, karar değildir._

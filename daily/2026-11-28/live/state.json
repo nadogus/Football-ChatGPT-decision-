@@ -41,26 +41,6 @@
  "alerts": {},
  "errors": [
   {
-   "t": "2026-11-28T16:17:12.374418+00:00",
-   "fotmob_id": "5836958",
-   "reason": "ALERT_NOT_SENT"
-  },
-  {
-   "t": "2026-11-28T16:22:12.358999+00:00",
-   "match": "8YrmyZK6",
-   "reason": "LOW_MATCH_SCORE"
-  },
-  {
-   "t": "2026-11-28T16:22:12.358999+00:00",
-   "match": "txvscGsQ",
-   "reason": "LOW_MATCH_SCORE"
-  },
-  {
-   "t": "2026-11-28T16:22:12.358999+00:00",
-   "match": "nRpn0xaC",
-   "reason": "LOW_MATCH_SCORE"
-  },
-  {
    "t": "2026-11-28T16:22:12.358999+00:00",
    "fotmob_id": "5836958",
    "reason": "ALERT_NOT_SENT"
@@ -288,6 +268,26 @@
   {
    "t": "2026-11-28T20:35:04.753317+00:00",
    "fotmob_id": "5803003",
+   "reason": "ALERT_NOT_SENT"
+  },
+  {
+   "t": "2026-11-28T21:05:54.831479+00:00",
+   "match": "WbEQlsue",
+   "reason": "LOW_MATCH_SCORE"
+  },
+  {
+   "t": "2026-11-28T21:05:54.831479+00:00",
+   "fotmob_id": "5811822",
+   "reason": "ALERT_NOT_SENT"
+  },
+  {
+   "t": "2026-11-28T21:05:54.831479+00:00",
+   "fotmob_id": "5803003",
+   "reason": "ALERT_NOT_SENT"
+  },
+  {
+   "t": "2026-11-28T21:05:54.831479+00:00",
+   "fotmob_id": "5749764",
    "reason": "ALERT_NOT_SENT"
   }
  ]
