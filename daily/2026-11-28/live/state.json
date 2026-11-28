@@ -21,25 +21,11 @@
   "hK7OYFPO": "5887682",
   "MycemFvI": "5887686",
   "ADeF12ac": "5904812",
-  "IyS7qn3F": "5803000"
+  "IyS7qn3F": "5803000",
+  "r9M4t7Q0": "5749767"
  },
  "alerts": {},
  "errors": [
-  {
-   "t": "2026-11-28T15:18:22.474627+00:00",
-   "match": "nRpn0xaC",
-   "reason": "LOW_MATCH_SCORE"
-  },
-  {
-   "t": "2026-11-28T15:18:22.474627+00:00",
-   "fotmob_id": "5881236",
-   "reason": "ALERT_NOT_SENT"
-  },
-  {
-   "t": "2026-11-28T15:23:23.361162+00:00",
-   "match": "8YrmyZK6",
-   "reason": "LOW_MATCH_SCORE"
-  },
   {
    "t": "2026-11-28T15:23:23.361162+00:00",
    "match": "txvscGsQ",
@@ -272,6 +258,21 @@
   },
   {
    "t": "2026-11-28T16:55:53.226706+00:00",
+   "match": "nRpn0xaC",
+   "reason": "LOW_MATCH_SCORE"
+  },
+  {
+   "t": "2026-11-28T17:00:53.021721+00:00",
+   "match": "8YrmyZK6",
+   "reason": "LOW_MATCH_SCORE"
+  },
+  {
+   "t": "2026-11-28T17:00:53.021721+00:00",
+   "match": "txvscGsQ",
+   "reason": "LOW_MATCH_SCORE"
+  },
+  {
+   "t": "2026-11-28T17:00:53.021721+00:00",
    "match": "nRpn0xaC",
    "reason": "LOW_MATCH_SCORE"
   }
