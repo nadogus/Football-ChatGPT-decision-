@@ -1,0 +1,980 @@
+{
+ "event": "POST_XI_EVIDENCE",
+ "watch_version": "XI_WATCH_V1.0",
+ "observed_at": "2026-11-28T19:04:04.634987+00:00",
+ "minutes_before_kickoff": 40.92275021666667,
+ "match": {
+  "match_id": "0rYPwLoI",
+  "home": "Charleroi",
+  "away": "Beveren",
+  "kickoff": "2026-11-28T19:45:00Z",
+  "competition": "Jupiler Pro League",
+  "category": "Belgium"
+ },
+ "xi": {
+  "official": true,
+  "source": "espn",
+  "home": {
+   "formation": "4-2-3-1",
+   "group": "ESPN starters",
+   "starters": [
+    {
+     "id": "espn:291160",
+     "name": "Mardochee Nzita",
+     "number": "24",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:412291",
+     "name": "Mory Kera",
+     "number": "51",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:321999",
+     "name": "Kevin Guiton",
+     "number": "3",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:381685",
+     "name": "Amine Boukamir",
+     "number": "6",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:356916",
+     "name": "Freddy Mbemba",
+     "number": "20",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:359500",
+     "name": "Jakob Romsaas",
+     "number": "8",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:207878",
+     "name": "Cheick Keita",
+     "number": "95",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:346185",
+     "name": "Noah Solheid",
+     "number": "33",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:323997",
+     "name": "Mohamed Koné",
+     "number": "30",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:206569",
+     "name": "Patrick Pflücke",
+     "number": "14",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:269252",
+     "name": "Aurelien Scheidler",
+     "number": "21",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "other_groups": []
+  },
+  "away": {
+   "formation": "4-2-3-1",
+   "group": "ESPN starters",
+   "starters": [
+    {
+     "id": "espn:345741",
+     "name": "Johannes Schenk",
+     "number": "1",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:312560",
+     "name": "Stephane Paul Keller",
+     "number": "77",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:228432",
+     "name": "Christophe Janssens",
+     "number": "4",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:345147",
+     "name": "Viktor Boone",
+     "number": "3",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:164598",
+     "name": "Laurent Jans",
+     "number": "21",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:122779",
+     "name": "Christian Brüls",
+     "number": "22",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:283684",
+     "name": "Sieben Dewaele",
+     "number": "18",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:356111",
+     "name": "Chris Lokesa",
+     "number": "5",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:253691",
+     "name": "Kurt Abrahams",
+     "number": "34",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:301441",
+     "name": "Jearl Margaritha",
+     "number": "17",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:359099",
+     "name": "Elohim Kaboré",
+     "number": "9",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "other_groups": []
+  },
+  "reason": "OFFICIAL_11_PLUS_11_ESPN"
+ },
+ "validation": {
+  "validated": true,
+  "matched_share": 0.955,
+  "espn_count": 22,
+  "reason": "FOTMOB_AGREES"
+ },
+ "previous": {
+  "home": {
+   "match_id": "espn:401878940",
+   "date": "2026-11-21T15:00:00+00:00",
+   "competition": "bel.1",
+   "opponent": "Sint-Truidense",
+   "starters": [
+    {
+     "id": "espn:323997",
+     "name": "Mohamed Koné",
+     "number": "30",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:207878",
+     "name": "Cheick Keita",
+     "number": "95",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:286806",
+     "name": "Aiham Ousou",
+     "number": "4",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:349075",
+     "name": "Triston Rowe",
+     "number": "2",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:321999",
+     "name": "Kevin Guiton",
+     "number": "3",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:359500",
+     "name": "Jakob Romsaas",
+     "number": "8",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:363133",
+     "name": "Yassine Khalifi",
+     "number": "18",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:381685",
+     "name": "Amine Boukamir",
+     "number": "6",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:269252",
+     "name": "Aurelien Scheidler",
+     "number": "21",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:356916",
+     "name": "Freddy Mbemba",
+     "number": "20",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:206569",
+     "name": "Patrick Pflücke",
+     "number": "14",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "formation": "4-2-3-1"
+  },
+  "away": {
+   "match_id": "espn:401878942",
+   "date": "2026-11-22T12:30:00+00:00",
+   "competition": "bel.1",
+   "opponent": "KAA Gent",
+   "starters": [
+    {
+     "id": "espn:345741",
+     "name": "Johannes Schenk",
+     "number": "1",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:312560",
+     "name": "Stephane Paul Keller",
+     "number": "77",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:345147",
+     "name": "Viktor Boone",
+     "number": "3",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:345688",
+     "name": "Yoni Gomis",
+     "number": "35",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:164598",
+     "name": "Laurent Jans",
+     "number": "21",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:283684",
+     "name": "Sieben Dewaele",
+     "number": "18",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:214666",
+     "name": "Arno Verschueren",
+     "number": "24",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:301441",
+     "name": "Jearl Margaritha",
+     "number": "17",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:253691",
+     "name": "Kurt Abrahams",
+     "number": "34",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:122779",
+     "name": "Christian Brüls",
+     "number": "22",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:359099",
+     "name": "Elohim Kaboré",
+     "number": "9",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "formation": "4-4-2"
+  }
+ },
+ "changes": {
+  "home": {
+   "count": 3,
+   "out": [
+    "Aiham Ousou",
+    "Triston Rowe",
+    "Yassine Khalifi"
+   ],
+   "in": [
+    "Mardochee Nzita",
+    "Mory Kera",
+    "Noah Solheid"
+   ],
+   "goalkeeper_changed": false,
+   "goalkeeper": null,
+   "previous_goalkeeper": "Mohamed Koné"
+  },
+  "away": {
+   "count": 2,
+   "out": [
+    "Yoni Gomis",
+    "Arno Verschueren"
+   ],
+   "in": [
+    "Christophe Janssens",
+    "Chris Lokesa"
+   ],
+   "goalkeeper_changed": false,
+   "goalkeeper": "Johannes Schenk",
+   "previous_goalkeeper": "Johannes Schenk"
+  }
+ },
+ "player_impact": {
+  "version": "PLAYER_IMPACT_V1.0",
+  "home": {
+   "status": "OK",
+   "history_matches": 9,
+   "out": [
+    {
+     "name": "Aiham Ousou",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 5,
+       "minutes": 450,
+       "minutes_per_match": 90.0,
+       "per90": {
+        "xg": 0.05,
+        "xa": 0.03,
+        "shots": 0.8,
+        "key_passes": 0.2
+       },
+       "attack_share": 0.026
+      },
+      "10": {
+       "matches_in_data": 9,
+       "appearances": 8,
+       "minutes": 720,
+       "minutes_per_match": 80.0,
+       "per90": {
+        "xg": 0.06,
+        "xa": 0.05,
+        "shots": 0.88,
+        "key_passes": 0.12
+       },
+       "attack_share": 0.031
+      }
+     }
+    },
+    {
+     "name": "Triston Rowe",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 5,
+       "minutes": 309,
+       "minutes_per_match": 61.8,
+       "per90": {
+        "xg": 0.03,
+        "xa": 0.12,
+        "shots": 0.58,
+        "key_passes": 0.87
+       },
+       "attack_share": 0.034
+      },
+      "10": {
+       "matches_in_data": 9,
+       "appearances": 8,
+       "minutes": 370,
+       "minutes_per_match": 41.1,
+       "per90": {
+        "xg": 0.03,
+        "xa": 0.12,
+        "shots": 0.73,
+        "key_passes": 0.97
+       },
+       "attack_share": 0.02
+      }
+     }
+    },
+    {
+     "name": "Yassine Khalifi",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 5,
+       "minutes": 392,
+       "minutes_per_match": 78.4,
+       "per90": {
+        "xg": 0.0,
+        "xa": 0.03,
+        "shots": 0.0,
+        "key_passes": 0.92
+       },
+       "attack_share": 0.007
+      },
+      "10": {
+       "matches_in_data": 9,
+       "appearances": 9,
+       "minutes": 748,
+       "minutes_per_match": 83.1,
+       "per90": {
+        "xg": 0.0,
+        "xa": 0.06,
+        "shots": 0.24,
+        "key_passes": 0.96
+       },
+       "attack_share": 0.019
+      }
+     }
+    }
+   ],
+   "in": [
+    {
+     "name": "Mardochee Nzita",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 4,
+       "minutes": 199,
+       "minutes_per_match": 39.8,
+       "per90": {
+        "xg": 0.03,
+        "xa": 0.05,
+        "shots": 0.9,
+        "key_passes": 0.9
+       },
+       "attack_share": 0.012
+      },
+      "10": {
+       "matches_in_data": 9,
+       "appearances": 8,
+       "minutes": 539,
+       "minutes_per_match": 59.9,
+       "per90": {
+        "xg": 0.04,
+        "xa": 0.11,
+        "shots": 1.34,
+        "key_passes": 1.17
+       },
+       "attack_share": 0.03
+      }
+     }
+    },
+    {
+     "name": "Mory Kera",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 3,
+       "minutes": 95,
+       "minutes_per_match": 19.0,
+       "per90": {
+        "xg": 0.0,
+        "xa": 0.02,
+        "shots": 0.0,
+        "key_passes": 0.95
+       },
+       "attack_share": 0.001
+      },
+      "10": {
+       "matches_in_data": 9,
+       "appearances": 3,
+       "minutes": 95,
+       "minutes_per_match": 10.6,
+       "per90": {
+        "xg": 0.0,
+        "xa": 0.02,
+        "shots": 0.0,
+        "key_passes": 0.95
+       },
+       "attack_share": 0.001
+      }
+     }
+    },
+    {
+     "name": "Noah Solheid",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 2,
+       "minutes": 96,
+       "minutes_per_match": 19.2,
+       "per90": {
+        "xg": 0.0,
+        "xa": 0.0,
+        "shots": 0.0,
+        "key_passes": 0.0
+       },
+       "attack_share": 0.0
+      },
+      "10": {
+       "matches_in_data": 9,
+       "appearances": 3,
+       "minutes": 100,
+       "minutes_per_match": 11.1,
+       "per90": {
+        "xg": 0.0,
+        "xa": 0.0,
+        "shots": 0.0,
+        "key_passes": 0.0
+       },
+       "attack_share": 0.0
+      }
+     }
+    }
+   ],
+   "replacement_gap": [
+    {
+     "out": "Aiham Ousou",
+     "in": "Mardochee Nzita",
+     "delta_per90": {
+      "xg": -0.02,
+      "xa": 0.06,
+      "shots": 0.46,
+      "key_passes": 1.05
+     },
+     "attack_share_delta": -0.001
+    },
+    {
+     "out": "Triston Rowe",
+     "in": "Mory Kera",
+     "delta_per90": {
+      "xg": -0.03,
+      "xa": -0.1,
+      "shots": -0.73,
+      "key_passes": -0.02
+     },
+     "attack_share_delta": -0.019
+    },
+    {
+     "out": "Yassine Khalifi",
+     "in": "Noah Solheid",
+     "delta_per90": {
+      "xg": 0.0,
+      "xa": -0.06,
+      "shots": -0.24,
+      "key_passes": -0.96
+     },
+     "attack_share_delta": -0.019
+    }
+   ]
+  },
+  "away": {
+   "status": "OK",
+   "history_matches": 9,
+   "out": [
+    {
+     "name": "Yoni Gomis",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 5,
+       "minutes": 234,
+       "minutes_per_match": 46.8,
+       "per90": {
+        "xg": 0.03,
+        "xa": 0.03,
+        "shots": 0.38,
+        "key_passes": 0.0
+       },
+       "attack_share": 0.016
+      },
+      "10": {
+       "matches_in_data": 9,
+       "appearances": 8,
+       "minutes": 504,
+       "minutes_per_match": 56.0,
+       "per90": {
+        "xg": 0.01,
+        "xa": 0.02,
+        "shots": 0.18,
+        "key_passes": 0.18
+       },
+       "attack_share": 0.011
+      }
+     }
+    },
+    {
+     "name": "Arno Verschueren",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 5,
+       "minutes": 354,
+       "minutes_per_match": 70.8,
+       "per90": {
+        "xg": 0.1,
+        "xa": 0.26,
+        "shots": 2.03,
+        "key_passes": 1.78
+       },
+       "attack_share": 0.144
+      },
+      "10": {
+       "matches_in_data": 9,
+       "appearances": 8,
+       "minutes": 421,
+       "minutes_per_match": 46.8,
+       "per90": {
+        "xg": 0.08,
+        "xa": 0.28,
+        "shots": 1.71,
+        "key_passes": 2.57
+       },
+       "attack_share": 0.091
+      }
+     }
+    }
+   ],
+   "in": [
+    {
+     "name": "Christophe Janssens",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 4,
+       "minutes": 360,
+       "minutes_per_match": 72.0,
+       "per90": {
+        "xg": 0.03,
+        "xa": 0.09,
+        "shots": 0.5,
+        "key_passes": 0.75
+       },
+       "attack_share": 0.046
+      },
+      "10": {
+       "matches_in_data": 9,
+       "appearances": 8,
+       "minutes": 708,
+       "minutes_per_match": 78.7,
+       "per90": {
+        "xg": 0.04,
+        "xa": 0.09,
+        "shots": 0.76,
+        "key_passes": 0.89
+       },
+       "attack_share": 0.054
+      }
+     }
+    },
+    {
+     "name": "Chris Lokesa",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 5,
+       "minutes": 243,
+       "minutes_per_match": 48.6,
+       "per90": {
+        "xg": 0.16,
+        "xa": 0.1,
+        "shots": 1.48,
+        "key_passes": 0.74
+       },
+       "attack_share": 0.069
+      },
+      "10": {
+       "matches_in_data": 9,
+       "appearances": 9,
+       "minutes": 526,
+       "minutes_per_match": 58.4,
+       "per90": {
+        "xg": 0.4,
+        "xa": 0.17,
+        "shots": 2.4,
+        "key_passes": 0.51
+       },
+       "attack_share": 0.18
+      }
+     }
+    }
+   ],
+   "replacement_gap": [
+    {
+     "out": "Yoni Gomis",
+     "in": "Christophe Janssens",
+     "delta_per90": {
+      "xg": 0.03,
+      "xa": 0.07,
+      "shots": 0.58,
+      "key_passes": 0.71
+     },
+     "attack_share_delta": 0.043
+    },
+    {
+     "out": "Arno Verschueren",
+     "in": "Chris Lokesa",
+     "delta_per90": {
+      "xg": 0.32,
+      "xa": -0.11,
+      "shots": 0.69,
+      "key_passes": -2.06
+     },
+     "attack_share_delta": 0.089
+    }
+   ]
+  }
+ },
+ "missing_players": {
+  "home": [
+   {
+    "player": "Yassine Khalifi",
+    "reason": "suspension",
+    "likelihood": "Late November 2026",
+    "market_value_eur": 4117009
+   },
+   {
+    "player": "Aiham Ousou",
+    "reason": "suspension",
+    "likelihood": "Late November 2026",
+    "market_value_eur": 2156705
+   },
+   {
+    "player": "Antoine Bernier",
+    "reason": "injury",
+    "likelihood": "Day to day",
+    "market_value_eur": 1133239
+   }
+  ],
+  "away": [
+   {
+    "player": "Arno Verschueren",
+    "reason": "suspension",
+    "likelihood": "Late November 2026",
+    "market_value_eur": 526506
+   },
+   {
+    "player": "Léandre Kuavita",
+    "reason": "injury",
+    "likelihood": "Day to day",
+    "market_value_eur": 856433
+   }
+  ]
+ },
+ "market": {
+  "quote_count": 380,
+  "phases": [
+   "CURRENT"
+  ],
+  "1x2": {
+   "bookmakers": 19,
+   "consensus_fair": {
+    "HOME": 0.5753,
+    "DRAW": 0.2323,
+    "AWAY": 0.1924
+   },
+   "pinnacle_fair": null,
+   "best_price": {
+    "HOME": {
+     "odds": 1.7,
+     "bookmaker": "bet365",
+     "fair_odds_consensus": 1.738,
+     "ev_vs_consensus": -0.022
+    },
+    "DRAW": {
+     "odds": 4.0,
+     "bookmaker": "7BetUK",
+     "fair_odds_consensus": 4.305,
+     "ev_vs_consensus": -0.0708
+    },
+    "AWAY": {
+     "odds": 5.0,
+     "bookmaker": "7BetUK",
+     "fair_odds_consensus": 5.198,
+     "ev_vs_consensus": -0.038
+    }
+   },
+   "median_overround": 0.0794,
+   "devig_method": "power, median across bookmakers",
+   "opening_consensus_fair": null,
+   "movement_pp": null
+  },
+  "main_total_line": "2.75",
+  "totals": {
+   "1.5": {
+    "bookmakers": 19,
+    "consensus_fair": {
+     "OVER": 0.808,
+     "UNDER": 0.192
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 1.23,
+      "bookmaker": "Unibetuk",
+      "fair_odds_consensus": 1.238,
+      "ev_vs_consensus": -0.0062
+     },
+     "UNDER": {
+      "odds": 4.5,
+      "bookmaker": "Skybet",
+      "fair_odds_consensus": 5.208,
+      "ev_vs_consensus": -0.136
+     }
+    },
+    "median_overround": 0.0772,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   },
+   "2.5": {
+    "bookmakers": 19,
+    "consensus_fair": {
+     "OVER": 0.5637,
+     "UNDER": 0.4363
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 1.7,
+      "bookmaker": "Coral",
+      "fair_odds_consensus": 1.774,
+      "ev_vs_consensus": -0.0417
+     },
+     "UNDER": {
+      "odds": 2.2,
+      "bookmaker": "10bet",
+      "fair_odds_consensus": 2.292,
+      "ev_vs_consensus": -0.0401
+     }
+    },
+    "median_overround": 0.075,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   },
+   "2.75": {
+    "bookmakers": 3,
+    "consensus_fair": {
+     "OVER": 0.5,
+     "UNDER": 0.5
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 1.9,
+      "bookmaker": "bet365",
+      "fair_odds_consensus": 2.0,
+      "ev_vs_consensus": -0.05
+     },
+     "UNDER": {
+      "odds": 1.95,
+      "bookmaker": "10bet",
+      "fair_odds_consensus": 2.0,
+      "ev_vs_consensus": -0.025
+     }
+    },
+    "median_overround": 0.0684,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   },
+   "3.5": {
+    "bookmakers": 19,
+    "consensus_fair": {
+     "OVER": 0.3265,
+     "UNDER": 0.6735
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 2.75,
+      "bookmaker": "Coral",
+      "fair_odds_consensus": 3.063,
+      "ev_vs_consensus": -0.1021
+     },
+     "UNDER": {
+      "odds": 1.48,
+      "bookmaker": "10bet",
+      "fair_odds_consensus": 1.485,
+      "ev_vs_consensus": -0.0032
+     }
+    },
+    "median_overround": 0.0779,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   }
+  }
+ },
+ "movement_since_scan_pp": {
+  "HOME": -4.03,
+  "DRAW": 1.67,
+  "AWAY": 2.36
+ },
+ "gaps": [
+  "PLAYER_IMPACT_PARTIAL_HISTORY:home:9/10",
+  "PLAYER_IMPACT_PARTIAL_HISTORY:away:9/10"
+ ],
+ "decision_authority": "AI_REVIEWER_ONLY",
+ "production_decision": null
+}
