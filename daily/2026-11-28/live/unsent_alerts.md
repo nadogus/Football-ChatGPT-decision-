@@ -253,3 +253,11 @@ _Uyarıdır, karar değildir._
 xG 0.80–0.57 · xGOT 0.62–0.31 · ceza sahası topla buluşma 6–3 · isabetli şut 1–1
 Karar için Claude'a yaz: `canlı bak 5887681`
 _Uyarıdır, karar değildir._
+
+---
+19:21 UTC
+⚡ *Canlı uyarı* — Académico Viseu 0-1 Alverca (56‎’‎)
+• Açık maç: toplam xG 2.81, skor 0-1
+xG 1.20–1.61 · xGOT 0.62–1.37 · ceza sahası topla buluşma 10–9 · isabetli şut 1–3
+Karar için Claude'a yaz: `canlı bak 5887681`
+_Uyarıdır, karar değildir._
