@@ -342,3 +342,27 @@ _Uyarıdır, karar değildir._
 xG 2.13–0.81 · xGOT 2.54–0.72 · ceza sahası topla buluşma 35–11 · isabetli şut 4–2
 Karar için Claude'a yaz: `canlı bak 5749764`
 _Uyarıdır, karar değildir._
+
+---
+21:15 UTC
+⚡ *Canlı uyarı* — Lommel 0-1 Zulte Waregem (74‎’‎)
+• Açık maç: toplam xG 2.01, skor 0-1
+xG 0.77–1.24 · xGOT 0.11–1.22 · ceza sahası topla buluşma 25–17 · isabetli şut 2–4
+Karar için Claude'a yaz: `canlı bak 5811822`
+_Uyarıdır, karar değildir._
+
+---
+21:15 UTC
+⚡ *Canlı uyarı* — Le Havre 0-2 Strasbourg (65‎’‎)
+• Le Havre kırmızı kart gördü (1)
+xG 0.42–2.70 · xGOT 0.21–2.95 · ceza sahası topla buluşma 12–18 · isabetli şut 1–9
+Karar için Claude'a yaz: `canlı bak 5803003`
+_Uyarıdır, karar değildir._
+
+---
+21:15 UTC
+⚡ *Canlı uyarı* — Real Madrid 0-1 Deportivo Alavés (57‎’‎)
+• Real Madrid baskın (xG 1.07–0.26) ama önde değil
+xG 1.07–0.26 · xGOT 0.95–0.55 · ceza sahası topla buluşma 38–7 · isabetli şut 4–1
+Karar için Claude'a yaz: `canlı bak 5868148`
+_Uyarıdır, karar değildir._
