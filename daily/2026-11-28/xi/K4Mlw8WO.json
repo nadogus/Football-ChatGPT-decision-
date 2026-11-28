@@ -1,0 +1,836 @@
+{
+ "event": "POST_XI_EVIDENCE",
+ "watch_version": "XI_WATCH_V1.0",
+ "observed_at": "2026-11-28T19:14:05.105239+00:00",
+ "minutes_before_kickoff": 45.914912683333334,
+ "match": {
+  "match_id": "K4Mlw8WO",
+  "home": "Cambuur",
+  "away": "Sparta Rotterdam",
+  "kickoff": "2026-11-28T20:00:00Z",
+  "competition": "Eredivisie",
+  "category": "Netherlands"
+ },
+ "xi": {
+  "official": true,
+  "source": "espn",
+  "home": {
+   "formation": "4-2-3-1",
+   "group": "ESPN starters",
+   "starters": [
+    {
+     "id": "espn:298565",
+     "name": "Thijs Jansen",
+     "number": "1",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:340532",
+     "name": "Billy Van Duijl",
+     "number": "14",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:364402",
+     "name": "Ismaël Baouf",
+     "number": "4",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:394751",
+     "name": "Morgan Costarelli",
+     "number": "28",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:270887",
+     "name": "Devid Eugene Bouah",
+     "number": "2",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:337056",
+     "name": "Rafik El Arguioui",
+     "number": "10",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:259186",
+     "name": "Nicky Souren",
+     "number": "8",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:214655",
+     "name": "Mathieu Maertens",
+     "number": "33",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:338919",
+     "name": "Nicolas Binder",
+     "number": "13",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:323989",
+     "name": "Ilyes Hamache",
+     "number": "11",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:290512",
+     "name": "Jason Ceka",
+     "number": "30",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "other_groups": []
+  },
+  "away": {
+   "formation": "4-2-3-1",
+   "group": "ESPN starters",
+   "starters": [
+    {
+     "id": "espn:167731",
+     "name": "Filip Bednarek",
+     "number": "1",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:388712",
+     "name": "Marvin Young",
+     "number": "3",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:188458",
+     "name": "Bas Kuipers",
+     "number": "5",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:368324",
+     "name": "Nick Verschuren",
+     "number": "4",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:272032",
+     "name": "Boyd Reith",
+     "number": "2",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:304485",
+     "name": "Julian Baas",
+     "number": "6",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:408790",
+     "name": "Giannino Vianello",
+     "number": "11",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:297252",
+     "name": "Shunsuke Mito",
+     "number": "10",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:231832",
+     "name": "Mitchell van Bergen",
+     "number": "7",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:379191",
+     "name": "Cedric Hatenboer",
+     "number": "8",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:324585",
+     "name": "Milan Zonneveld",
+     "number": "9",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "other_groups": []
+  },
+  "reason": "OFFICIAL_11_PLUS_11_ESPN"
+ },
+ "validation": {
+  "validated": true,
+  "matched_share": 1.0,
+  "espn_count": 22,
+  "reason": "FOTMOB_AGREES"
+ },
+ "previous": {
+  "home": {
+   "match_id": "espn:401875544",
+   "date": "2026-11-21T17:45:00+00:00",
+   "competition": "ned.1",
+   "opponent": "FC Utrecht",
+   "starters": [
+    {
+     "id": "espn:298565",
+     "name": "Thijs Jansen",
+     "number": "1",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:340532",
+     "name": "Billy Van Duijl",
+     "number": "14",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:364402",
+     "name": "Ismaël Baouf",
+     "number": "4",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:394751",
+     "name": "Morgan Costarelli",
+     "number": "28",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:270887",
+     "name": "Devid Eugene Bouah",
+     "number": "2",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:337056",
+     "name": "Rafik El Arguioui",
+     "number": "10",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:214655",
+     "name": "Mathieu Maertens",
+     "number": "33",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:259186",
+     "name": "Nicky Souren",
+     "number": "8",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:338919",
+     "name": "Nicolas Binder",
+     "number": "13",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:323989",
+     "name": "Ilyes Hamache",
+     "number": "11",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:290512",
+     "name": "Jason Ceka",
+     "number": "30",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "formation": "4-2-3-1"
+  },
+  "away": {
+   "match_id": "espn:401875540",
+   "date": "2026-11-22T13:30:00+00:00",
+   "competition": "ned.1",
+   "opponent": "AZ Alkmaar",
+   "starters": [
+    {
+     "id": "espn:167731",
+     "name": "Filip Bednarek",
+     "number": "1",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:149301",
+     "name": "Bruno Martins Indi",
+     "number": "4",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:388712",
+     "name": "Marvin Young",
+     "number": "3",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:188458",
+     "name": "Bas Kuipers",
+     "number": "5",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:415046",
+     "name": "Lushendry Martes",
+     "number": "2",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:297252",
+     "name": "Shunsuke Mito",
+     "number": "10",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:379191",
+     "name": "Cedric Hatenboer",
+     "number": "8",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:304485",
+     "name": "Julian Baas",
+     "number": "6",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:324585",
+     "name": "Milan Zonneveld",
+     "number": "9",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:231832",
+     "name": "Mitchell van Bergen",
+     "number": "7",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:318782",
+     "name": "Isaac Babadi",
+     "number": "11",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "formation": "4-2-3-1"
+  }
+ },
+ "changes": {
+  "home": {
+   "count": 0,
+   "out": [],
+   "in": [],
+   "goalkeeper_changed": false,
+   "goalkeeper": "Thijs Jansen",
+   "previous_goalkeeper": "Thijs Jansen"
+  },
+  "away": {
+   "count": 3,
+   "out": [
+    "Bruno Martins Indi",
+    "Lushendry Martes",
+    "Isaac Babadi"
+   ],
+   "in": [
+    "Nick Verschuren",
+    "Boyd Reith",
+    "Giannino Vianello"
+   ],
+   "goalkeeper_changed": false,
+   "goalkeeper": "Filip Bednarek",
+   "previous_goalkeeper": "Filip Bednarek"
+  }
+ },
+ "player_impact": {
+  "version": "PLAYER_IMPACT_V1.0",
+  "home": {
+   "status": "KADRO_FARKI_YOK"
+  },
+  "away": {
+   "status": "OK",
+   "history_matches": 10,
+   "out": [
+    {
+     "name": "Bruno Martins Indi",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 4,
+       "minutes": 338,
+       "minutes_per_match": 67.6,
+       "per90": {
+        "xg": 0.01,
+        "xa": 0.05,
+        "shots": 0.27,
+        "key_passes": 0.27
+       },
+       "attack_share": 0.018
+      },
+      "10": {
+       "matches_in_data": 10,
+       "appearances": 9,
+       "minutes": 737,
+       "minutes_per_match": 73.7,
+       "per90": {
+        "xg": 0.04,
+        "xa": 0.03,
+        "shots": 0.37,
+        "key_passes": 0.37
+       },
+       "attack_share": 0.017
+      }
+     }
+    },
+    {
+     "name": "Lushendry Martes",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 5,
+       "minutes": 405,
+       "minutes_per_match": 81.0,
+       "per90": {
+        "xg": 0.04,
+        "xa": 0.17,
+        "shots": 0.67,
+        "key_passes": 0.44
+       },
+       "attack_share": 0.085
+      },
+      "10": {
+       "matches_in_data": 10,
+       "appearances": 10,
+       "minutes": 837,
+       "minutes_per_match": 83.7,
+       "per90": {
+        "xg": 0.14,
+        "xa": 0.14,
+        "shots": 1.08,
+        "key_passes": 0.54
+       },
+       "attack_share": 0.086
+      }
+     }
+    },
+    {
+     "name": "Isaac Babadi",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 5,
+       "minutes": 395,
+       "minutes_per_match": 79.0,
+       "per90": {
+        "xg": 0.03,
+        "xa": 0.19,
+        "shots": 0.46,
+        "key_passes": 2.28
+       },
+       "attack_share": 0.089
+      },
+      "10": {
+       "matches_in_data": 10,
+       "appearances": 10,
+       "minutes": 686,
+       "minutes_per_match": 68.6,
+       "per90": {
+        "xg": 0.1,
+        "xa": 0.25,
+        "shots": 1.18,
+        "key_passes": 2.49
+       },
+       "attack_share": 0.087
+      }
+     }
+    }
+   ],
+   "in": [
+    {
+     "name": "Nick Verschuren",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 3,
+       "minutes": 255,
+       "minutes_per_match": 51.0,
+       "per90": {
+        "xg": 0.0,
+        "xa": 0.0,
+        "shots": 0.0,
+        "key_passes": 0.0
+       },
+       "attack_share": 0.0
+      },
+      "10": {
+       "matches_in_data": 10,
+       "appearances": 8,
+       "minutes": 557,
+       "minutes_per_match": 55.7,
+       "per90": {
+        "xg": 0.05,
+        "xa": 0.0,
+        "shots": 0.48,
+        "key_passes": 0.0
+       },
+       "attack_share": 0.012
+      }
+     }
+    },
+    {
+     "name": "Boyd Reith",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 1,
+       "minutes": 75,
+       "minutes_per_match": 15.0,
+       "per90": {
+        "xg": 0.0,
+        "xa": 0.0,
+        "shots": 0.0,
+        "key_passes": 2.4
+       },
+       "attack_share": 0.0
+      },
+      "10": {
+       "matches_in_data": 10,
+       "appearances": 2,
+       "minutes": 93,
+       "minutes_per_match": 9.3,
+       "per90": {
+        "xg": 0.0,
+        "xa": 0.0,
+        "shots": 0.0,
+        "key_passes": 1.94
+       },
+       "attack_share": 0.0
+      }
+     }
+    },
+    {
+     "name": "Giannino Vianello",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 2,
+       "minutes": 26,
+       "minutes_per_match": 5.2,
+       "per90": {
+        "xg": 0.0,
+        "xa": 0.0,
+        "shots": 0.0,
+        "key_passes": 0.0
+       },
+       "attack_share": 0.0
+      },
+      "10": {
+       "matches_in_data": 10,
+       "appearances": 2,
+       "minutes": 26,
+       "minutes_per_match": 2.6,
+       "per90": {
+        "xg": 0.0,
+        "xa": 0.0,
+        "shots": 0.0,
+        "key_passes": 0.0
+       },
+       "attack_share": 0.0
+      }
+     }
+    }
+   ],
+   "replacement_gap": [
+    {
+     "out": "Bruno Martins Indi",
+     "in": "Nick Verschuren",
+     "delta_per90": {
+      "xg": 0.01,
+      "xa": -0.03,
+      "shots": 0.11,
+      "key_passes": -0.37
+     },
+     "attack_share_delta": -0.005
+    },
+    {
+     "out": "Lushendry Martes",
+     "in": "Boyd Reith",
+     "delta_per90": {
+      "xg": -0.14,
+      "xa": -0.14,
+      "shots": -1.08,
+      "key_passes": 1.4
+     },
+     "attack_share_delta": -0.086
+    },
+    {
+     "out": "Isaac Babadi",
+     "in": "Giannino Vianello",
+     "delta_per90": {
+      "xg": -0.1,
+      "xa": -0.25,
+      "shots": -1.18,
+      "key_passes": -2.49
+     },
+     "attack_share_delta": -0.087
+    }
+   ]
+  }
+ },
+ "missing_players": {
+  "home": [
+   {
+    "player": "Skye Vink",
+    "reason": "injury",
+    "likelihood": "Mid December 2026",
+    "market_value_eur": 867062
+   },
+   {
+    "player": "Jorn Berkhout",
+    "reason": "injury",
+    "likelihood": "Mid December 2026",
+    "market_value_eur": 537590
+   },
+   {
+    "player": "Jasper Meijster",
+    "reason": "injury",
+    "likelihood": "Day to day",
+    "market_value_eur": null
+   },
+   {
+    "player": "Jamal Amofa",
+    "reason": "injury",
+    "likelihood": "Early July 2027",
+    "market_value_eur": 274441
+   },
+   {
+    "player": "Damian Westerhof",
+    "reason": "injury",
+    "likelihood": "Day to day",
+    "market_value_eur": null
+   }
+  ],
+  "away": [
+   {
+    "player": "Michael Brouwer",
+    "reason": "injury",
+    "likelihood": "Early January 2027",
+    "market_value_eur": 428336
+   },
+   {
+    "player": "Bruno Martins Indi",
+    "reason": "suspension",
+    "likelihood": "Late November 2026",
+    "market_value_eur": 259319
+   },
+   {
+    "player": "Teo Quintero",
+    "reason": "injury",
+    "likelihood": "Early January 2027",
+    "market_value_eur": 666495
+   }
+  ]
+ },
+ "market": {
+  "quote_count": 410,
+  "phases": [
+   "CURRENT"
+  ],
+  "1x2": {
+   "bookmakers": 20,
+   "consensus_fair": {
+    "HOME": 0.5237,
+    "DRAW": 0.2216,
+    "AWAY": 0.2547
+   },
+   "pinnacle_fair": null,
+   "best_price": {
+    "HOME": {
+     "odds": 1.91,
+     "bookmaker": "Coral",
+     "fair_odds_consensus": 1.909,
+     "ev_vs_consensus": 0.0003
+    },
+    "DRAW": {
+     "odds": 4.2,
+     "bookmaker": "7BetUK",
+     "fair_odds_consensus": 4.513,
+     "ev_vs_consensus": -0.0693
+    },
+    "AWAY": {
+     "odds": 3.9,
+     "bookmaker": "bet365",
+     "fair_odds_consensus": 3.926,
+     "ev_vs_consensus": -0.0067
+    }
+   },
+   "median_overround": 0.0704,
+   "devig_method": "power, median across bookmakers",
+   "opening_consensus_fair": null,
+   "movement_pp": null
+  },
+  "main_total_line": "3.25",
+  "totals": {
+   "1.5": {
+    "bookmakers": 20,
+    "consensus_fair": {
+     "OVER": 0.8895,
+     "UNDER": 0.1105
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 1.13,
+      "bookmaker": "10bet",
+      "fair_odds_consensus": 1.124,
+      "ev_vs_consensus": 0.0051
+     },
+     "UNDER": {
+      "odds": 8.0,
+      "bookmaker": "Skybet",
+      "fair_odds_consensus": 9.05,
+      "ev_vs_consensus": -0.116
+     }
+    },
+    "median_overround": 0.0736,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   },
+   "2.5": {
+    "bookmakers": 20,
+    "consensus_fair": {
+     "OVER": 0.7028,
+     "UNDER": 0.2972
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 1.44,
+      "bookmaker": "bet365",
+      "fair_odds_consensus": 1.423,
+      "ev_vs_consensus": 0.012
+     },
+     "UNDER": {
+      "odds": 3.25,
+      "bookmaker": "Skybet",
+      "fair_odds_consensus": 3.365,
+      "ev_vs_consensus": -0.0341
+     }
+    },
+    "median_overround": 0.0762,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   },
+   "3.25": {
+    "bookmakers": 3,
+    "consensus_fair": {
+     "OVER": 0.5221,
+     "UNDER": 0.4779
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 1.88,
+      "bookmaker": "bet365",
+      "fair_odds_consensus": 1.915,
+      "ev_vs_consensus": -0.0185
+     },
+     "UNDER": {
+      "odds": 2.0,
+      "bookmaker": "7BetUK",
+      "fair_odds_consensus": 2.092,
+      "ev_vs_consensus": -0.0442
+     }
+    },
+    "median_overround": 0.0684,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   },
+   "3.5": {
+    "bookmakers": 20,
+    "consensus_fair": {
+     "OVER": 0.463,
+     "UNDER": 0.537
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 2.02,
+      "bookmaker": "BetMGM.uk",
+      "fair_odds_consensus": 2.16,
+      "ev_vs_consensus": -0.0647
+     },
+     "UNDER": {
+      "odds": 1.91,
+      "bookmaker": "Skybet",
+      "fair_odds_consensus": 1.862,
+      "ev_vs_consensus": 0.0257
+     }
+    },
+    "median_overround": 0.0756,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   }
+  }
+ },
+ "movement_since_scan_pp": {
+  "HOME": 6.61,
+  "DRAW": -1.24,
+  "AWAY": -5.37
+ },
+ "gaps": [],
+ "decision_authority": "AI_REVIEWER_ONLY",
+ "production_decision": null
+}
