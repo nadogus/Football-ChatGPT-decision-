@@ -33,16 +33,6 @@
  "errors": [
   {
    "t": "2026-11-28T16:02:12.414602+00:00",
-   "match": "txvscGsQ",
-   "reason": "LOW_MATCH_SCORE"
-  },
-  {
-   "t": "2026-11-28T16:02:12.414602+00:00",
-   "match": "nRpn0xaC",
-   "reason": "LOW_MATCH_SCORE"
-  },
-  {
-   "t": "2026-11-28T16:02:12.414602+00:00",
    "fotmob_id": "5881236",
    "reason": "ALERT_NOT_SENT"
   },
@@ -280,6 +270,16 @@
    "t": "2026-11-28T18:29:15.208325+00:00",
    "match": "YmOtuU1C",
    "reason": "LOW_MATCH_SCORE"
+  },
+  {
+   "t": "2026-11-28T18:34:15.262728+00:00",
+   "match": "YmOtuU1C",
+   "reason": "LOW_MATCH_SCORE"
+  },
+  {
+   "t": "2026-11-28T18:34:15.262728+00:00",
+   "fotmob_id": "5887681",
+   "reason": "ALERT_NOT_SENT"
   }
  ]
 }
