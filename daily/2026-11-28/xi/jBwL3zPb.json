@@ -1,0 +1,922 @@
+{
+ "event": "POST_XI_EVIDENCE",
+ "watch_version": "XI_WATCH_V1.0",
+ "observed_at": "2026-11-28T19:39:04.835143+00:00",
+ "minutes_before_kickoff": 50.91941428333334,
+ "match": {
+  "match_id": "jBwL3zPb",
+  "home": "Vitoria Guimaraes",
+  "away": "Estrela",
+  "kickoff": "2026-11-28T20:30:00Z",
+  "competition": "Liga Portugal",
+  "category": "Portugal"
+ },
+ "xi": {
+  "official": true,
+  "source": "espn",
+  "home": {
+   "formation": "4-2-3-1",
+   "group": "ESPN starters",
+   "starters": [
+    {
+     "id": "espn:312523",
+     "name": "Oliwier Zych",
+     "number": "48",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:327899",
+     "name": "Ahmed Sidibé",
+     "number": "5",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:361500",
+     "name": "Thiago Balieiro",
+     "number": "28",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:3113930",
+     "name": "Tomás Ferreira Rodrigues",
+     "number": "72",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:362062",
+     "name": "Tony Strata",
+     "number": "23",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:206714",
+     "name": "Samu",
+     "number": "20",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:345751",
+     "name": "Gonçalo Nogueira",
+     "number": "8",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:297037",
+     "name": "Beni Mukendi",
+     "number": "16",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:238907",
+     "name": "Arnel Jakupovic",
+     "number": "9",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:252095",
+     "name": "Oumar Camara",
+     "number": "7",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:351586",
+     "name": "Gustavo da Silva",
+     "number": "11",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "other_groups": []
+  },
+  "away": {
+   "formation": "4-2-3-1",
+   "group": "ESPN starters",
+   "starters": [
+    {
+     "id": "espn:310822",
+     "name": "Leo Linck",
+     "number": "24",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:303631",
+     "name": "Bernardo Schappo",
+     "number": "4",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:297764",
+     "name": "Luan Patrick",
+     "number": "30",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:367924",
+     "name": "Lucas Mincarelli",
+     "number": "3",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:352178",
+     "name": "Max Scholze",
+     "number": "21",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:346760",
+     "name": "Lovro Zvonarek",
+     "number": "14",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:364988",
+     "name": "Kevin Höög Jansson",
+     "number": "6",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:208850",
+     "name": "Joan Jordán",
+     "number": "19",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:332252",
+     "name": "Leandro Antonetti",
+     "number": "37",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:267578",
+     "name": "Ianis Stoica",
+     "number": "10",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:319827",
+     "name": "Abraham Marcus",
+     "number": "99",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "other_groups": []
+  },
+  "reason": "OFFICIAL_11_PLUS_11_ESPN"
+ },
+ "validation": {
+  "validated": true,
+  "matched_share": 0.909,
+  "espn_count": 22,
+  "reason": "FOTMOB_AGREES"
+ },
+ "previous": {
+  "home": {
+   "match_id": "espn:401885394",
+   "date": "2026-11-08T18:00:00+00:00",
+   "competition": "por.1",
+   "opponent": "FC Porto",
+   "starters": [
+    {
+     "id": "espn:358241",
+     "name": "Lucas Furtado",
+     "number": "98",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:327899",
+     "name": "Ahmed Sidibé",
+     "number": "5",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:275239",
+     "name": "Toni Borevkovic",
+     "number": "21",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:332686",
+     "name": "João Mendes",
+     "number": "13",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:362062",
+     "name": "Tony Strata",
+     "number": "23",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:206714",
+     "name": "Samu",
+     "number": "20",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:297037",
+     "name": "Beni Mukendi",
+     "number": "16",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:345751",
+     "name": "Gonçalo Nogueira",
+     "number": "8",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:238907",
+     "name": "Arnel Jakupovic",
+     "number": "9",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:351586",
+     "name": "Gustavo da Silva",
+     "number": "11",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:252095",
+     "name": "Oumar Camara",
+     "number": "7",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "formation": "4-2-3-1"
+  },
+  "away": {
+   "match_id": "espn:401885401",
+   "date": "2026-11-08T20:30:00+00:00",
+   "competition": "por.1",
+   "opponent": "Benfica",
+   "starters": [
+    {
+     "id": "espn:310822",
+     "name": "Leo Linck",
+     "number": "24",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:303631",
+     "name": "Bernardo Schappo",
+     "number": "4",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:297764",
+     "name": "Luan Patrick",
+     "number": "30",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:219663",
+     "name": "Rafa Soares",
+     "number": "55",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:352178",
+     "name": "Max Scholze",
+     "number": "21",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:346760",
+     "name": "Lovro Zvonarek",
+     "number": "14",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:403376",
+     "name": "Santiago Serra",
+     "number": "78",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:364988",
+     "name": "Kevin Höög Jansson",
+     "number": "6",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:332252",
+     "name": "Leandro Antonetti",
+     "number": "37",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:267578",
+     "name": "Ianis Stoica",
+     "number": "10",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:319827",
+     "name": "Abraham Marcus",
+     "number": "99",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "formation": "4-2-3-1"
+  }
+ },
+ "changes": {
+  "home": {
+   "count": 3,
+   "out": [
+    "Lucas Furtado",
+    "Toni Borevkovic",
+    "João Mendes"
+   ],
+   "in": [
+    "Oliwier Zych",
+    "Thiago Balieiro",
+    "Tomás Ferreira Rodrigues"
+   ],
+   "goalkeeper_changed": true,
+   "goalkeeper": "Oliwier Zych",
+   "previous_goalkeeper": "Lucas Furtado"
+  },
+  "away": {
+   "count": 2,
+   "out": [
+    "Rafa Soares",
+    "Santiago Serra"
+   ],
+   "in": [
+    "Lucas Mincarelli",
+    "Joan Jordán"
+   ],
+   "goalkeeper_changed": false,
+   "goalkeeper": "Leo Linck",
+   "previous_goalkeeper": "Leo Linck"
+  }
+ },
+ "player_impact": {
+  "version": "PLAYER_IMPACT_V1.0",
+  "home": {
+   "status": "OK",
+   "history_matches": 8,
+   "out": [
+    {
+     "name": "Lucas Furtado",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 3,
+       "minutes": 270,
+       "minutes_per_match": 54.0,
+       "per90": {
+        "xg": 0.0,
+        "xa": 0.01,
+        "shots": 0.0,
+        "key_passes": 0.67
+       },
+       "attack_share": 0.004
+      },
+      "10": {
+       "matches_in_data": 8,
+       "appearances": 3,
+       "minutes": 270,
+       "minutes_per_match": 33.8,
+       "per90": {
+        "xg": 0.0,
+        "xa": 0.01,
+        "shots": 0.0,
+        "key_passes": 0.67
+       },
+       "attack_share": 0.002
+      }
+     }
+    },
+    {
+     "name": "Toni Borevkovic",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 5,
+       "minutes": 449,
+       "minutes_per_match": 89.8,
+       "per90": {
+        "xg": 0.12,
+        "xa": 0.01,
+        "shots": 1.0,
+        "key_passes": 0.0
+       },
+       "attack_share": 0.077
+      },
+      "10": {
+       "matches_in_data": 8,
+       "appearances": 6,
+       "minutes": 455,
+       "minutes_per_match": 56.9,
+       "per90": {
+        "xg": 0.12,
+        "xa": 0.01,
+        "shots": 0.99,
+        "key_passes": 0.0
+       },
+       "attack_share": 0.037
+      }
+     }
+    },
+    {
+     "name": "João Mendes",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 5,
+       "minutes": 450,
+       "minutes_per_match": 90.0,
+       "per90": {
+        "xg": 0.02,
+        "xa": 0.08,
+        "shots": 0.8,
+        "key_passes": 0.8
+       },
+       "attack_share": 0.056
+      },
+      "10": {
+       "matches_in_data": 8,
+       "appearances": 8,
+       "minutes": 720,
+       "minutes_per_match": 90.0,
+       "per90": {
+        "xg": 0.03,
+        "xa": 0.1,
+        "shots": 1.25,
+        "key_passes": 1.12
+       },
+       "attack_share": 0.059
+      }
+     }
+    }
+   ],
+   "in": [
+    {
+     "name": "Oliwier Zych",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 2,
+       "minutes": 180,
+       "minutes_per_match": 36.0,
+       "per90": {
+        "xg": 0.0,
+        "xa": 0.0,
+        "shots": 0.0,
+        "key_passes": 0.0
+       },
+       "attack_share": 0.0
+      },
+      "10": {
+       "matches_in_data": 8,
+       "appearances": 5,
+       "minutes": 450,
+       "minutes_per_match": 56.2,
+       "per90": {
+        "xg": 0.0,
+        "xa": 0.0,
+        "shots": 0.0,
+        "key_passes": 0.0
+       },
+       "attack_share": 0.0
+      }
+     }
+    },
+    {
+     "name": "Thiago Balieiro",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 3,
+       "minutes": 190,
+       "minutes_per_match": 38.0,
+       "per90": {
+        "xg": 0.04,
+        "xa": 0.01,
+        "shots": 0.95,
+        "key_passes": 0.0
+       },
+       "attack_share": 0.012
+      },
+      "10": {
+       "matches_in_data": 8,
+       "appearances": 6,
+       "minutes": 460,
+       "minutes_per_match": 57.5,
+       "per90": {
+        "xg": 0.03,
+        "xa": 0.02,
+        "shots": 1.17,
+        "key_passes": 0.2
+       },
+       "attack_share": 0.016
+      }
+     }
+    },
+    {
+     "name": "Tomás Ferreira Rodrigues",
+     "windows": null,
+     "note": "son maçlarda istatistik yok (yeni transfer / veri boşluğu)"
+    }
+   ],
+   "replacement_gap": [
+    {
+     "out": "Lucas Furtado",
+     "in": "Oliwier Zych",
+     "delta_per90": {
+      "xg": 0.0,
+      "xa": -0.01,
+      "shots": 0.0,
+      "key_passes": -0.67
+     },
+     "attack_share_delta": -0.002
+    },
+    {
+     "out": "Toni Borevkovic",
+     "in": "Thiago Balieiro",
+     "delta_per90": {
+      "xg": -0.09,
+      "xa": 0.01,
+      "shots": 0.18,
+      "key_passes": 0.2
+     },
+     "attack_share_delta": -0.021
+    }
+   ],
+   "goalkeeper": {
+    "now": {
+     "name": "Oliwier Zych",
+     "games": 5,
+     "goals_prevented": 0.51,
+     "saves": 13,
+     "note": "küçük örneklem, tek başına sinyal değil"
+    },
+    "previous": {
+     "name": "Lucas Furtado",
+     "games": 3,
+     "goals_prevented": -0.09,
+     "saves": 5,
+     "note": "küçük örneklem, tek başına sinyal değil"
+    }
+   }
+  },
+  "away": {
+   "status": "OK",
+   "history_matches": 8,
+   "out": [
+    {
+     "name": "Rafa Soares",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 5,
+       "minutes": 338,
+       "minutes_per_match": 67.6,
+       "per90": {
+        "xg": 0.02,
+        "xa": 0.31,
+        "shots": 0.27,
+        "key_passes": 1.6
+       },
+       "attack_share": 0.106
+      },
+      "10": {
+       "matches_in_data": 8,
+       "appearances": 8,
+       "minutes": 608,
+       "minutes_per_match": 76.0,
+       "per90": {
+        "xg": 0.02,
+        "xa": 0.3,
+        "shots": 0.3,
+        "key_passes": 2.22
+       },
+       "attack_share": 0.121
+      }
+     }
+    },
+    {
+     "name": "Santiago Serra",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 5,
+       "minutes": 400,
+       "minutes_per_match": 80.0,
+       "per90": {
+        "xg": 0.11,
+        "xa": 0.16,
+        "shots": 1.35,
+        "key_passes": 0.9
+       },
+       "attack_share": 0.1
+      },
+      "10": {
+       "matches_in_data": 8,
+       "appearances": 7,
+       "minutes": 547,
+       "minutes_per_match": 68.4,
+       "per90": {
+        "xg": 0.08,
+        "xa": 0.12,
+        "shots": 0.99,
+        "key_passes": 0.82
+       },
+       "attack_share": 0.067
+      }
+     }
+    }
+   ],
+   "in": [
+    {
+     "name": "Lucas Mincarelli",
+     "windows": null,
+     "note": "son maçlarda istatistik yok (yeni transfer / veri boşluğu)"
+    },
+    {
+     "name": "Joan Jordán",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 2,
+       "minutes": 68,
+       "minutes_per_match": 13.6,
+       "per90": {
+        "xg": 0.07,
+        "xa": 0.52,
+        "shots": 1.32,
+        "key_passes": 2.65
+       },
+       "attack_share": 0.038
+      },
+      "10": {
+       "matches_in_data": 8,
+       "appearances": 5,
+       "minutes": 111,
+       "minutes_per_match": 13.9,
+       "per90": {
+        "xg": 0.04,
+        "xa": 0.36,
+        "shots": 0.81,
+        "key_passes": 2.43
+       },
+       "attack_share": 0.027
+      }
+     }
+    }
+   ],
+   "replacement_gap": [
+    {
+     "out": "Santiago Serra",
+     "in": "Joan Jordán",
+     "delta_per90": {
+      "xg": -0.04,
+      "xa": 0.24,
+      "shots": -0.18,
+      "key_passes": 1.61
+     },
+     "attack_share_delta": -0.04
+    }
+   ]
+  }
+ },
+ "missing_players": {
+  "home": [
+   {
+    "player": "Gui",
+    "reason": "injury",
+    "likelihood": "Day to day",
+    "market_value_eur": null
+   },
+   {
+    "player": "Francisco Dias",
+    "reason": "injury",
+    "likelihood": "Day to day",
+    "market_value_eur": null
+   },
+   {
+    "player": "João Mendes",
+    "reason": "injury",
+    "likelihood": "Out for season",
+    "market_value_eur": 1724304
+   },
+   {
+    "player": "Toni Borevković",
+    "reason": "suspension",
+    "likelihood": "Late November 2026",
+    "market_value_eur": 1902172
+   }
+  ],
+  "away": [
+   {
+    "player": "Jeremy Arévalo",
+    "reason": "injury",
+    "likelihood": "Day to day",
+    "market_value_eur": 9252446
+   }
+  ]
+ },
+ "market": {
+  "quote_count": 369,
+  "phases": [
+   "CURRENT"
+  ],
+  "1x2": {
+   "bookmakers": 19,
+   "consensus_fair": {
+    "HOME": 0.5084,
+    "DRAW": 0.254,
+    "AWAY": 0.2376
+   },
+   "pinnacle_fair": null,
+   "best_price": {
+    "HOME": {
+     "odds": 1.92,
+     "bookmaker": "BetMGM.uk",
+     "fair_odds_consensus": 1.967,
+     "ev_vs_consensus": -0.0239
+    },
+    "DRAW": {
+     "odds": 3.7,
+     "bookmaker": "BetUK",
+     "fair_odds_consensus": 3.937,
+     "ev_vs_consensus": -0.0602
+    },
+    "AWAY": {
+     "odds": 4.1,
+     "bookmaker": "10bet",
+     "fair_odds_consensus": 4.209,
+     "ev_vs_consensus": -0.0258
+    }
+   },
+   "median_overround": 0.0708,
+   "devig_method": "power, median across bookmakers",
+   "opening_consensus_fair": null,
+   "movement_pp": null
+  },
+  "main_total_line": "2.75",
+  "totals": {
+   "1.5": {
+    "bookmakers": 19,
+    "consensus_fair": {
+     "OVER": 0.7961,
+     "UNDER": 0.2039
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 1.25,
+      "bookmaker": "Unibetuk",
+      "fair_odds_consensus": 1.256,
+      "ev_vs_consensus": -0.0049
+     },
+     "UNDER": {
+      "odds": 4.2,
+      "bookmaker": "Skybet",
+      "fair_odds_consensus": 4.904,
+      "ev_vs_consensus": -0.1436
+     }
+    },
+    "median_overround": 0.0697,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   },
+   "2.5": {
+    "bookmakers": 19,
+    "consensus_fair": {
+     "OVER": 0.5466,
+     "UNDER": 0.4534
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 1.75,
+      "bookmaker": "bet365",
+      "fair_odds_consensus": 1.829,
+      "ev_vs_consensus": -0.0434
+     },
+     "UNDER": {
+      "odds": 2.1,
+      "bookmaker": "Betfred",
+      "fair_odds_consensus": 2.206,
+      "ev_vs_consensus": -0.0479
+     }
+    },
+    "median_overround": 0.076,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   },
+   "2.75": {
+    "bookmakers": 2,
+    "consensus_fair": {
+     "OVER": 0.4897,
+     "UNDER": 0.5103
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 2.0,
+      "bookmaker": "bet365",
+      "fair_odds_consensus": 2.042,
+      "ev_vs_consensus": -0.0206
+     },
+     "UNDER": {
+      "odds": 1.87,
+      "bookmaker": "10bet",
+      "fair_odds_consensus": 1.96,
+      "ev_vs_consensus": -0.0457
+     }
+    },
+    "median_overround": 0.055,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   },
+   "3.5": {
+    "bookmakers": 19,
+    "consensus_fair": {
+     "OVER": 0.3173,
+     "UNDER": 0.6827
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 3.0,
+      "bookmaker": "Betfair",
+      "fair_odds_consensus": 3.152,
+      "ev_vs_consensus": -0.0481
+     },
+     "UNDER": {
+      "odds": 1.45,
+      "bookmaker": "Unibetuk",
+      "fair_odds_consensus": 1.465,
+      "ev_vs_consensus": -0.0101
+     }
+    },
+    "median_overround": 0.0779,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   }
+  }
+ },
+ "movement_since_scan_pp": {
+  "HOME": -4.93,
+  "DRAW": 1.29,
+  "AWAY": 3.64
+ },
+ "gaps": [
+  "PLAYER_IMPACT_PARTIAL_HISTORY:home:8/10",
+  "PLAYER_IMPACT_PARTIAL_HISTORY:away:8/10"
+ ],
+ "decision_authority": "AI_REVIEWER_ONLY",
+ "production_decision": null
+}
