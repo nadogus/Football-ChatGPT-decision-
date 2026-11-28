@@ -28,16 +28,6 @@
  "errors": [
   {
    "t": "2026-11-28T15:28:23.201502+00:00",
-   "match": "8YrmyZK6",
-   "reason": "LOW_MATCH_SCORE"
-  },
-  {
-   "t": "2026-11-28T15:28:23.201502+00:00",
-   "match": "txvscGsQ",
-   "reason": "LOW_MATCH_SCORE"
-  },
-  {
-   "t": "2026-11-28T15:28:23.201502+00:00",
    "match": "nRpn0xaC",
    "reason": "LOW_MATCH_SCORE"
   },
@@ -275,6 +265,16 @@
    "t": "2026-11-28T17:05:53.087351+00:00",
    "match": "nRpn0xaC",
    "reason": "LOW_MATCH_SCORE"
+  },
+  {
+   "t": "2026-11-28T17:10:52.900386+00:00",
+   "match": "nRpn0xaC",
+   "reason": "LOW_MATCH_SCORE"
+  },
+  {
+   "t": "2026-11-28T17:10:52.900386+00:00",
+   "fotmob_id": "5781816",
+   "reason": "ALERT_NOT_SENT"
   }
  ]
 }

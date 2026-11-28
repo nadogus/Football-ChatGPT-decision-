@@ -189,3 +189,11 @@ _Uyarıdır, karar değildir._
 xG 1.37–0.23 · xGOT 0.49–0.79 · ceza sahası topla buluşma 30–15 · isabetli şut 4–5
 Karar için Claude'a yaz: `canlı bak 5836962`
 _Uyarıdır, karar değildir._
+
+---
+17:10 UTC
+⚡ *Canlı uyarı* — Excelsior 1-0 Telstar (81‎’‎)
+• Excelsior son ~15 dk'da +0.99 xG üretti
+xG 1.40–0.53 · xGOT 0.89–0.28 · ceza sahası topla buluşma 31–10 · isabetli şut 3–2
+Karar için Claude'a yaz: `canlı bak 5781816`
+_Uyarıdır, karar değildir._
