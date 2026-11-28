@@ -1,0 +1,595 @@
+{
+ "event": "POST_XI_EVIDENCE",
+ "watch_version": "XI_WATCH_V1.0",
+ "observed_at": "2026-11-28T16:35:00.242611+00:00",
+ "minutes_before_kickoff": 54.99595648333333,
+ "match": {
+  "match_id": "z5h09txQ",
+  "home": "Elche",
+  "away": "Atl. Madrid",
+  "kickoff": "2026-11-28T17:30:00Z",
+  "competition": "LaLiga",
+  "category": "Spain"
+ },
+ "xi": {
+  "official": true,
+  "source": "espn",
+  "home": {
+   "formation": "4-3-3",
+   "group": "ESPN starters",
+   "starters": [
+    {
+     "id": "espn:173749",
+     "name": "Matías Dituro",
+     "number": "1",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:323286",
+     "name": "Roy Revivo",
+     "number": "3",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:265995",
+     "name": "Víctor Chust",
+     "number": "23",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:318181",
+     "name": "Federico Redondo",
+     "number": "5",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:371608",
+     "name": "Buba Sangaré",
+     "number": "2",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:273424",
+     "name": "Gonzalo Villar",
+     "number": "12",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:340677",
+     "name": "Martim Neto",
+     "number": "16",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:421310",
+     "name": "Javier Morcillo",
+     "number": "47",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:301684",
+     "name": "Fer Niño",
+     "number": "14",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:320648",
+     "name": "Lucas Cepeda",
+     "number": "21",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:297358",
+     "name": "Germán Valera",
+     "number": "11",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "other_groups": []
+  },
+  "away": {
+   "formation": "4-4-2",
+   "group": "ESPN starters",
+   "starters": [
+    {
+     "id": "espn:149622",
+     "name": "Jan Oblak",
+     "number": "13",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:166396",
+     "name": "Alejandro Grimaldo",
+     "number": "22",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:257786",
+     "name": "Dávid Hancko",
+     "number": "17",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:332613",
+     "name": "Marc Pubill",
+     "number": "18",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:206474",
+     "name": "Marcos Llorente",
+     "number": "14",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:323838",
+     "name": "Giuliano Simeone",
+     "number": "20",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:297373",
+     "name": "Álex Baena",
+     "number": "10",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:274911",
+     "name": "Morten Hjulmand",
+     "number": "23",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:336634",
+     "name": "Pablo Barrios",
+     "number": "8",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:277206",
+     "name": "Julián Álvarez",
+     "number": "19",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:274197",
+     "name": "Lee Kang-In",
+     "number": "7",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "other_groups": []
+  },
+  "reason": "OFFICIAL_11_PLUS_11_ESPN"
+ },
+ "validation": {
+  "validated": false,
+  "reason": "NO_SECOND_SOURCE(fotmob:predicted)"
+ },
+ "previous": {
+  "home": {
+   "match_id": "espn:401882802",
+   "date": "2026-11-23T20:00:00+00:00",
+   "competition": "esp.1",
+   "opponent": "Levante",
+   "starters": [
+    {
+     "id": "espn:173749",
+     "name": "Matías Dituro",
+     "number": "1",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:265995",
+     "name": "Víctor Chust",
+     "number": "23",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:318181",
+     "name": "Federico Redondo",
+     "number": "5",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:323286",
+     "name": "Roy Revivo",
+     "number": "3",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:371608",
+     "name": "Buba Sangaré",
+     "number": "2",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:273424",
+     "name": "Gonzalo Villar",
+     "number": "12",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:421310",
+     "name": "Javier Morcillo",
+     "number": "47",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:297358",
+     "name": "Germán Valera",
+     "number": "11",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:320648",
+     "name": "Lucas Cepeda",
+     "number": "21",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:301684",
+     "name": "Fer Niño",
+     "number": "14",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:336840",
+     "name": "Abiel Osorio",
+     "number": "24",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "formation": "4-4-2"
+  },
+  "away": null
+ },
+ "changes": {
+  "home": {
+   "count": 1,
+   "out": [
+    "Abiel Osorio"
+   ],
+   "in": [
+    "Martim Neto"
+   ],
+   "goalkeeper_changed": false,
+   "goalkeeper": "Matías Dituro",
+   "previous_goalkeeper": "Matías Dituro"
+  },
+  "away": null
+ },
+ "player_impact": {
+  "version": "PLAYER_IMPACT_V1.0",
+  "home": {
+   "status": "OK",
+   "history_matches": 10,
+   "out": [
+    {
+     "name": "Abiel Osorio",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 5,
+       "minutes": 137,
+       "minutes_per_match": 27.4,
+       "per90": {
+        "xg": 0.0,
+        "xa": 0.01,
+        "shots": 0.0,
+        "key_passes": 0.66
+       },
+       "attack_share": 0.001
+      },
+      "10": {
+       "matches_in_data": 10,
+       "appearances": 10,
+       "minutes": 373,
+       "minutes_per_match": 37.3,
+       "per90": {
+        "xg": 0.15,
+        "xa": 0.0,
+        "shots": 1.69,
+        "key_passes": 0.24
+       },
+       "attack_share": 0.03
+      }
+     }
+    }
+   ],
+   "in": [
+    {
+     "name": "Martim Neto",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 4,
+       "minutes": 222,
+       "minutes_per_match": 44.4,
+       "per90": {
+        "xg": 0.17,
+        "xa": 0.15,
+        "shots": 2.84,
+        "key_passes": 1.22
+       },
+       "attack_share": 0.058
+      },
+      "10": {
+       "matches_in_data": 10,
+       "appearances": 8,
+       "minutes": 341,
+       "minutes_per_match": 34.1,
+       "per90": {
+        "xg": 0.17,
+        "xa": 0.12,
+        "shots": 2.64,
+        "key_passes": 1.32
+       },
+       "attack_share": 0.053
+      }
+     }
+    }
+   ],
+   "replacement_gap": [
+    {
+     "out": "Abiel Osorio",
+     "in": "Martim Neto",
+     "delta_per90": {
+      "xg": 0.02,
+      "xa": 0.12,
+      "shots": 0.95,
+      "key_passes": 1.08
+     },
+     "attack_share_delta": 0.023
+    }
+   ]
+  },
+  "away": {
+   "status": "ONCEKI_KADRO_YOK"
+  }
+ },
+ "missing_players": {
+  "home": [
+   {
+    "player": "Adam Boayar",
+    "reason": "injury",
+    "likelihood": "Doubtful",
+    "market_value_eur": 782449
+   },
+   {
+    "player": "Yago Santiago",
+    "reason": "injury",
+    "likelihood": "Doubtful",
+    "market_value_eur": 934119
+   },
+   {
+    "player": "Rubén Sánchez",
+    "reason": "injury",
+    "likelihood": "Mid December 2026",
+    "market_value_eur": 1368194
+   },
+   {
+    "player": "Thomas Lemar",
+    "reason": "injury",
+    "likelihood": "Mid December 2026",
+    "market_value_eur": 1294438
+   }
+  ],
+  "away": [
+   {
+    "player": "Jorge Domínguez",
+    "reason": "internationalDuty",
+    "likelihood": "Mid December 2026",
+    "market_value_eur": 9145335
+   },
+   {
+    "player": "Cristian Romero",
+    "reason": "injury",
+    "likelihood": "Back in training",
+    "market_value_eur": 40445981
+   },
+   {
+    "player": "Ademola Lookman",
+    "reason": "injury",
+    "likelihood": "Early January 2027",
+    "market_value_eur": 40237819
+   },
+   {
+    "player": "Alexander Sørloth",
+    "reason": "injury",
+    "likelihood": "About 1-2 weeks",
+    "market_value_eur": 11685177
+   }
+  ]
+ },
+ "market": {
+  "quote_count": 408,
+  "phases": [
+   "CURRENT"
+  ],
+  "1x2": {
+   "bookmakers": 20,
+   "consensus_fair": {
+    "HOME": 0.1362,
+    "DRAW": 0.2023,
+    "AWAY": 0.6615
+   },
+   "pinnacle_fair": null,
+   "best_price": {
+    "HOME": {
+     "odds": 7.0,
+     "bookmaker": "10bet",
+     "fair_odds_consensus": 7.342,
+     "ev_vs_consensus": -0.0466
+    },
+    "DRAW": {
+     "odds": 4.75,
+     "bookmaker": "bet365",
+     "fair_odds_consensus": 4.943,
+     "ev_vs_consensus": -0.0391
+    },
+    "AWAY": {
+     "odds": 1.53,
+     "bookmaker": "Ladbrokes",
+     "fair_odds_consensus": 1.512,
+     "ev_vs_consensus": 0.0121
+    }
+   },
+   "median_overround": 0.062,
+   "devig_method": "power, median across bookmakers",
+   "opening_consensus_fair": null,
+   "movement_pp": null
+  },
+  "main_total_line": "2.75",
+  "totals": {
+   "1.5": {
+    "bookmakers": 20,
+    "consensus_fair": {
+     "OVER": 0.8089,
+     "UNDER": 0.1911
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 1.23,
+      "bookmaker": "Unibetuk",
+      "fair_odds_consensus": 1.236,
+      "ev_vs_consensus": -0.0051
+     },
+     "UNDER": {
+      "odds": 4.5,
+      "bookmaker": "Paddy Power",
+      "fair_odds_consensus": 5.233,
+      "ev_vs_consensus": -0.1401
+     }
+    },
+    "median_overround": 0.0697,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   },
+   "2.5": {
+    "bookmakers": 20,
+    "consensus_fair": {
+     "OVER": 0.5637,
+     "UNDER": 0.4363
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 1.73,
+      "bookmaker": "SpreadEX",
+      "fair_odds_consensus": 1.774,
+      "ev_vs_consensus": -0.0248
+     },
+     "UNDER": {
+      "odds": 2.2,
+      "bookmaker": "William Hill",
+      "fair_odds_consensus": 2.292,
+      "ev_vs_consensus": -0.0401
+     }
+    },
+    "median_overround": 0.075,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   },
+   "2.75": {
+    "bookmakers": 3,
+    "consensus_fair": {
+     "OVER": 0.5,
+     "UNDER": 0.5
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 1.93,
+      "bookmaker": "bet365",
+      "fair_odds_consensus": 2.0,
+      "ev_vs_consensus": -0.035
+     },
+     "UNDER": {
+      "odds": 1.95,
+      "bookmaker": "10bet",
+      "fair_odds_consensus": 2.0,
+      "ev_vs_consensus": -0.025
+     }
+    },
+    "median_overround": 0.0684,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   },
+   "3.5": {
+    "bookmakers": 20,
+    "consensus_fair": {
+     "OVER": 0.3297,
+     "UNDER": 0.6703
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 2.8,
+      "bookmaker": "Unibetuk",
+      "fair_odds_consensus": 3.033,
+      "ev_vs_consensus": -0.0768
+     },
+     "UNDER": {
+      "odds": 1.48,
+      "bookmaker": "10bet",
+      "fair_odds_consensus": 1.492,
+      "ev_vs_consensus": -0.008
+     }
+    },
+    "median_overround": 0.0754,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   }
+  }
+ },
+ "movement_since_scan_pp": {
+  "HOME": -0.01,
+  "DRAW": 1.08,
+  "AWAY": -1.08
+ },
+ "gaps": [
+  "XI_SINGLE_SOURCE:ESPN_ONLY",
+  "PREVIOUS_XI_UNAVAILABLE:away"
+ ],
+ "decision_authority": "AI_REVIEWER_ONLY",
+ "production_decision": null
+}
