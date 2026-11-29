@@ -353,3 +353,19 @@ _Uyarıdır, karar değildir._
 xG 1.75–0.07 · xGOT 1.72–0.00 · ceza sahası topla buluşma 29–2 · isabetli şut 4–0
 Karar için Claude'a yaz: `canlı bak 5904818`
 _Uyarıdır, karar değildir._
+
+---
+16:51 UTC
+⚡ *Canlı uyarı* — Fenerbahçe 0-0 Erzurumspor FK (HT)
+• Fenerbahçe baskın (xG 1.75–0.07) ama önde değil
+xG 1.75–0.07 · xGOT 1.72–0.00 · ceza sahası topla buluşma 31–2 · isabetli şut 5–0
+Karar için Claude'a yaz: `canlı bak 5904818`
+_Uyarıdır, karar değildir._
+
+---
+16:51 UTC
+⚡ *Canlı uyarı* — Hoffenheim 0-1 Augsburg (22‎’‎)
+• Hoffenheim kırmızı kart gördü (1)
+xG 0.61–0.07 · xGOT 0.66–0.10 · ceza sahası topla buluşma 7–6 · isabetli şut 3–2
+Karar için Claude'a yaz: `canlı bak 5881237`
+_Uyarıdır, karar değildir._
