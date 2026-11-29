@@ -1,0 +1,8 @@
+
+---
+11:24 UTC
+⚡ *Canlı uyarı* — Çorum FK 0-1 Kocaelispor (HT)
+• Açık maç: toplam xG 2.31, skor 0-1
+xG 0.06–2.25 · xGOT 0.00–1.28 · ceza sahası topla buluşma 4–18 · isabetli şut 0–2
+Karar için Claude'a yaz: `canlı bak 5904817`
+_Uyarıdır, karar değildir._
