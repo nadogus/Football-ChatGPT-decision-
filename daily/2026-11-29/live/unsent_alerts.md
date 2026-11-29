@@ -477,3 +477,11 @@ _Uyarıdır, karar değildir._
 xG 2.27–0.42 · xGOT 2.06–0.03 · ceza sahası topla buluşma 16–8 · isabetli şut 5–1
 Karar için Claude'a yaz: `canlı bak 5749760`
 _Uyarıdır, karar değildir._
+
+---
+18:23 UTC
+⚡ *Canlı uyarı* — Roma 3-0 Monza (62‎’‎)
+• Roma son ~15 dk'da +0.95 xG üretti
+xG 2.27–0.42 · xGOT 2.06–0.03 · ceza sahası topla buluşma 16–9 · isabetli şut 5–1
+Karar için Claude'a yaz: `canlı bak 5749760`
+_Uyarıdır, karar değildir._
