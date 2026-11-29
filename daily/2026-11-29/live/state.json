@@ -28,25 +28,13 @@
   "Gjr7maF6": "5868142",
   "tbeuicug": "5887684",
   "OWwumtce": "5881233",
-  "hAMQrC2m": "5781818"
+  "hAMQrC2m": "5781818",
+  "S2PndPnL": "5803005",
+  "nwHinxcM": "5749762",
+  "lfJ3IJEt": "5868149"
  },
  "alerts": {},
  "errors": [
-  {
-   "t": "2026-11-29T15:27:19.223480+00:00",
-   "fotmob_id": "5795534",
-   "reason": "ALERT_NOT_SENT"
-  },
-  {
-   "t": "2026-11-29T15:32:18.725744+00:00",
-   "match": "YZSa8McK",
-   "reason": "LOW_MATCH_SCORE"
-  },
-  {
-   "t": "2026-11-29T15:32:18.725744+00:00",
-   "fotmob_id": "5803001",
-   "reason": "ALERT_NOT_SENT"
-  },
   {
    "t": "2026-11-29T15:32:18.725744+00:00",
    "fotmob_id": "5749766",
@@ -280,6 +268,21 @@
   {
    "t": "2026-11-29T19:41:58.844540+00:00",
    "fotmob_id": "5881233",
+   "reason": "ALERT_NOT_SENT"
+  },
+  {
+   "t": "2026-11-29T20:16:01.337899+00:00",
+   "match": "WpFkftWb",
+   "reason": "LOW_MATCH_SCORE"
+  },
+  {
+   "t": "2026-11-29T20:16:01.337899+00:00",
+   "fotmob_id": "5781818",
+   "reason": "ALERT_NOT_SENT"
+  },
+  {
+   "t": "2026-11-29T20:16:01.337899+00:00",
+   "fotmob_id": "5749762",
    "reason": "ALERT_NOT_SENT"
   }
  ]
