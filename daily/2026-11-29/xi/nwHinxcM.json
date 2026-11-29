@@ -1,0 +1,1301 @@
+{
+ "event": "POST_XI_EVIDENCE",
+ "watch_version": "XI_WATCH_V1.0",
+ "observed_at": "2026-11-29T19:01:47.784199+00:00",
+ "minutes_before_kickoff": 43.20359668333333,
+ "match": {
+  "match_id": "nwHinxcM",
+  "home": "Como",
+  "away": "Juventus",
+  "kickoff": "2026-11-29T19:45:00Z",
+  "competition": "Serie A",
+  "category": "Italy"
+ },
+ "xi": {
+  "official": true,
+  "source": "espn",
+  "home": {
+   "formation": "4-2-3-1",
+   "group": "ESPN starters",
+   "starters": [
+    {
+     "id": "espn:214740",
+     "name": "Jean Butez",
+     "number": "1",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:227784",
+     "name": "Trevoh Chalobah",
+     "number": "99",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:380318",
+     "name": "Jacobo Ramón",
+     "number": "4",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:192146",
+     "name": "Álex Valle",
+     "number": "3",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:297084",
+     "name": "Yan Couto",
+     "number": "27",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:337970",
+     "name": "Nico Paz",
+     "number": "10",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:309241",
+     "name": "Máximo Perrone",
+     "number": "5",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:264211",
+     "name": "Luis Milla",
+     "number": "6",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:262071",
+     "name": "Tasos Douvikas",
+     "number": "9",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:311475",
+     "name": "Martin Baturina",
+     "number": "20",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:291285",
+     "name": "Lucas Da Cunha",
+     "number": "7",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "other_groups": []
+  },
+  "away": {
+   "formation": "3-4-1-2",
+   "group": "ESPN starters",
+   "starters": [
+    {
+     "id": "espn:204082",
+     "name": "Guglielmo Vicario",
+     "number": "25",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:258307",
+     "name": "Bremer",
+     "number": "3",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:227697",
+     "name": "Jhon Lucumí",
+     "number": "26",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:290129",
+     "name": "Pierre Kalulu",
+     "number": "15",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:258968",
+     "name": "Teun Koopmeiners",
+     "number": "8",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:297337",
+     "name": "Pape Matar Sarr",
+     "number": "29",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:256715",
+     "name": "Weston McKennie",
+     "number": "22",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:308029",
+     "name": "Andrea Cambiaso",
+     "number": "20",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:271873",
+     "name": "Zeki Çelik",
+     "number": "2",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:298349",
+     "name": "Nick Woltemade",
+     "number": "27",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:252971",
+     "name": "Randal Kolo Muani",
+     "number": "9",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "other_groups": []
+  },
+  "reason": "OFFICIAL_11_PLUS_11_ESPN"
+ },
+ "validation": {
+  "validated": true,
+  "matched_share": 1.0,
+  "espn_count": 22,
+  "reason": "FOTMOB_AGREES"
+ },
+ "previous": {
+  "home": {
+   "match_id": "espn:401875056",
+   "date": "2026-11-21T14:00:00+00:00",
+   "competition": "ita.1",
+   "opponent": "Cagliari",
+   "starters": [
+    {
+     "id": "espn:214740",
+     "name": "Jean Butez",
+     "number": "1",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:175887",
+     "name": "Marc-Oliver Kempf",
+     "number": "2",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:380318",
+     "name": "Jacobo Ramón",
+     "number": "4",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:317233",
+     "name": "Kaiki",
+     "number": "16",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:297084",
+     "name": "Yan Couto",
+     "number": "27",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:291285",
+     "name": "Lucas Da Cunha",
+     "number": "7",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:264211",
+     "name": "Luis Milla",
+     "number": "6",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:276822",
+     "name": "Samuele Ricci",
+     "number": "21",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:262071",
+     "name": "Tasos Douvikas",
+     "number": "9",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:311475",
+     "name": "Martin Baturina",
+     "number": "20",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:387723",
+     "name": "Mattia Liberali",
+     "number": "30",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "formation": "4-2-3-1"
+  },
+  "away": {
+   "match_id": "espn:401875008",
+   "date": "2026-11-22T11:30:00+00:00",
+   "competition": "ita.1",
+   "opponent": "Venezia",
+   "starters": [
+    {
+     "id": "espn:204082",
+     "name": "Guglielmo Vicario",
+     "number": "25",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:243787",
+     "name": "Lloyd Kelly",
+     "number": "6",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:258307",
+     "name": "Bremer",
+     "number": "3",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:24412",
+     "name": "Juan Cabal",
+     "number": "32",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:271873",
+     "name": "Zeki Çelik",
+     "number": "2",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:256715",
+     "name": "Weston McKennie",
+     "number": "22",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:258968",
+     "name": "Teun Koopmeiners",
+     "number": "8",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:320074",
+     "name": "Douglas Luiz",
+     "number": "12",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:252971",
+     "name": "Randal Kolo Muani",
+     "number": "9",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:391034",
+     "name": "Kerim Alajbegovic",
+     "number": "17",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:260300",
+     "name": "Edon Zhegrova",
+     "number": "11",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "formation": "4-2-3-1"
+  }
+ },
+ "changes": {
+  "home": {
+   "count": 4,
+   "out": [
+    "Marc-Oliver Kempf",
+    "Kaiki",
+    "Samuele Ricci",
+    "Mattia Liberali"
+   ],
+   "in": [
+    "Trevoh Chalobah",
+    "Álex Valle",
+    "Nico Paz",
+    "Máximo Perrone"
+   ],
+   "goalkeeper_changed": false,
+   "goalkeeper": "Jean Butez",
+   "previous_goalkeeper": "Jean Butez"
+  },
+  "away": {
+   "count": 5,
+   "out": [
+    "Lloyd Kelly",
+    "Juan Cabal",
+    "Douglas Luiz",
+    "Kerim Alajbegovic",
+    "Edon Zhegrova"
+   ],
+   "in": [
+    "Jhon Lucumí",
+    "Pierre Kalulu",
+    "Pape Matar Sarr",
+    "Andrea Cambiaso",
+    "Nick Woltemade"
+   ],
+   "goalkeeper_changed": false,
+   "goalkeeper": "Guglielmo Vicario",
+   "previous_goalkeeper": "Guglielmo Vicario"
+  }
+ },
+ "player_impact": {
+  "version": "PLAYER_IMPACT_V1.0",
+  "home": {
+   "status": "OK",
+   "history_matches": 10,
+   "out": [
+    {
+     "name": "Marc-Oliver Kempf",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 5,
+       "minutes": 351,
+       "minutes_per_match": 70.2,
+       "per90": {
+        "xg": 0.07,
+        "xa": 0.02,
+        "shots": 0.77,
+        "key_passes": 0.51
+       },
+       "attack_share": 0.024
+      },
+      "10": {
+       "matches_in_data": 10,
+       "appearances": 9,
+       "minutes": 711,
+       "minutes_per_match": 71.1,
+       "per90": {
+        "xg": 0.04,
+        "xa": 0.01,
+        "shots": 0.38,
+        "key_passes": 0.38
+       },
+       "attack_share": 0.013
+      }
+     }
+    },
+    {
+     "name": "Kaiki",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 4,
+       "minutes": 206,
+       "minutes_per_match": 41.2,
+       "per90": {
+        "xg": 0.12,
+        "xa": 0.18,
+        "shots": 1.31,
+        "key_passes": 1.75
+       },
+       "attack_share": 0.047
+      },
+      "10": {
+       "matches_in_data": 10,
+       "appearances": 9,
+       "minutes": 442,
+       "minutes_per_match": 44.2,
+       "per90": {
+        "xg": 0.09,
+        "xa": 0.25,
+        "shots": 0.81,
+        "key_passes": 1.63
+       },
+       "attack_share": 0.055
+      }
+     }
+    },
+    {
+     "name": "Samuele Ricci",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 5,
+       "minutes": 226,
+       "minutes_per_match": 45.2,
+       "per90": {
+        "xg": 0.02,
+        "xa": 0.11,
+        "shots": 0.8,
+        "key_passes": 1.59
+       },
+       "attack_share": 0.022
+      },
+      "10": {
+       "matches_in_data": 10,
+       "appearances": 9,
+       "minutes": 300,
+       "minutes_per_match": 30.0,
+       "per90": {
+        "xg": 0.02,
+        "xa": 0.09,
+        "shots": 0.6,
+        "key_passes": 1.2
+       },
+       "attack_share": 0.012
+      }
+     }
+    },
+    {
+     "name": "Mattia Liberali",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 4,
+       "minutes": 122,
+       "minutes_per_match": 24.4,
+       "per90": {
+        "xg": 0.09,
+        "xa": 0.19,
+        "shots": 0.74,
+        "key_passes": 2.21
+       },
+       "attack_share": 0.025
+      },
+      "10": {
+       "matches_in_data": 10,
+       "appearances": 6,
+       "minutes": 216,
+       "minutes_per_match": 21.6,
+       "per90": {
+        "xg": 0.3,
+        "xa": 0.11,
+        "shots": 2.5,
+        "key_passes": 1.25
+       },
+       "attack_share": 0.032
+      }
+     }
+    }
+   ],
+   "in": [
+    {
+     "name": "Trevoh Chalobah",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 1,
+       "minutes": 81,
+       "minutes_per_match": 16.2,
+       "per90": {
+        "xg": 0.0,
+        "xa": 0.01,
+        "shots": 0.0,
+        "key_passes": 0.0
+       },
+       "attack_share": 0.001
+      },
+      "10": {
+       "matches_in_data": 10,
+       "appearances": 3,
+       "minutes": 185,
+       "minutes_per_match": 18.5,
+       "per90": {
+        "xg": 0.0,
+        "xa": 0.0,
+        "shots": 0.0,
+        "key_passes": 0.0
+       },
+       "attack_share": 0.0
+      }
+     }
+    },
+    {
+     "name": "Álex Valle",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 5,
+       "minutes": 262,
+       "minutes_per_match": 52.4,
+       "per90": {
+        "xg": 0.03,
+        "xa": 0.26,
+        "shots": 1.03,
+        "key_passes": 1.03
+       },
+       "attack_share": 0.057
+      },
+      "10": {
+       "matches_in_data": 10,
+       "appearances": 9,
+       "minutes": 557,
+       "minutes_per_match": 55.7,
+       "per90": {
+        "xg": 0.01,
+        "xa": 0.19,
+        "shots": 0.48,
+        "key_passes": 0.81
+       },
+       "attack_share": 0.041
+      }
+     }
+    },
+    {
+     "name": "Nico Paz",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 5,
+       "minutes": 344,
+       "minutes_per_match": 68.8,
+       "per90": {
+        "xg": 0.27,
+        "xa": 0.28,
+        "shots": 4.71,
+        "key_passes": 1.83
+       },
+       "attack_share": 0.14
+      },
+      "10": {
+       "matches_in_data": 10,
+       "appearances": 9,
+       "minutes": 665,
+       "minutes_per_match": 66.5,
+       "per90": {
+        "xg": 0.31,
+        "xa": 0.27,
+        "shots": 4.74,
+        "key_passes": 1.89
+       },
+       "attack_share": 0.141
+      }
+     }
+    },
+    {
+     "name": "Máximo Perrone",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 5,
+       "minutes": 274,
+       "minutes_per_match": 54.8,
+       "per90": {
+        "xg": 0.14,
+        "xa": 0.06,
+        "shots": 0.99,
+        "key_passes": 0.99
+       },
+       "attack_share": 0.039
+      },
+      "10": {
+       "matches_in_data": 10,
+       "appearances": 10,
+       "minutes": 621,
+       "minutes_per_match": 62.1,
+       "per90": {
+        "xg": 0.06,
+        "xa": 0.05,
+        "shots": 0.43,
+        "key_passes": 0.72
+       },
+       "attack_share": 0.025
+      }
+     }
+    }
+   ],
+   "replacement_gap": [
+    {
+     "out": "Marc-Oliver Kempf",
+     "in": "Trevoh Chalobah",
+     "delta_per90": {
+      "xg": -0.04,
+      "xa": -0.01,
+      "shots": -0.38,
+      "key_passes": -0.38
+     },
+     "attack_share_delta": -0.013
+    },
+    {
+     "out": "Kaiki",
+     "in": "Álex Valle",
+     "delta_per90": {
+      "xg": -0.08,
+      "xa": -0.06,
+      "shots": -0.33,
+      "key_passes": -0.82
+     },
+     "attack_share_delta": -0.014
+    },
+    {
+     "out": "Samuele Ricci",
+     "in": "Nico Paz",
+     "delta_per90": {
+      "xg": 0.29,
+      "xa": 0.18,
+      "shots": 4.14,
+      "key_passes": 0.69
+     },
+     "attack_share_delta": 0.129
+    },
+    {
+     "out": "Mattia Liberali",
+     "in": "Máximo Perrone",
+     "delta_per90": {
+      "xg": -0.24,
+      "xa": -0.06,
+      "shots": -2.07,
+      "key_passes": -0.53
+     },
+     "attack_share_delta": -0.007
+    }
+   ]
+  },
+  "away": {
+   "status": "OK",
+   "history_matches": 10,
+   "out": [
+    {
+     "name": "Lloyd Kelly",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 4,
+       "minutes": 288,
+       "minutes_per_match": 57.6,
+       "per90": {
+        "xg": 0.01,
+        "xa": 0.01,
+        "shots": 0.31,
+        "key_passes": 0.31
+       },
+       "attack_share": 0.005
+      },
+      "10": {
+       "matches_in_data": 10,
+       "appearances": 6,
+       "minutes": 438,
+       "minutes_per_match": 43.8,
+       "per90": {
+        "xg": 0.01,
+        "xa": 0.02,
+        "shots": 0.41,
+        "key_passes": 0.21
+       },
+       "attack_share": 0.006
+      }
+     }
+    },
+    {
+     "name": "Juan Cabal",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 5,
+       "minutes": 287,
+       "minutes_per_match": 57.4,
+       "per90": {
+        "xg": 0.1,
+        "xa": 0.05,
+        "shots": 1.57,
+        "key_passes": 0.94
+       },
+       "attack_share": 0.035
+      },
+      "10": {
+       "matches_in_data": 10,
+       "appearances": 7,
+       "minutes": 340,
+       "minutes_per_match": 34.0,
+       "per90": {
+        "xg": 0.1,
+        "xa": 0.05,
+        "shots": 1.59,
+        "key_passes": 0.79
+       },
+       "attack_share": 0.019
+      }
+     }
+    },
+    {
+     "name": "Douglas Luiz",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 5,
+       "minutes": 296,
+       "minutes_per_match": 59.2,
+       "per90": {
+        "xg": 0.14,
+        "xa": 0.23,
+        "shots": 1.52,
+        "key_passes": 2.13
+       },
+       "attack_share": 0.088
+      },
+      "10": {
+       "matches_in_data": 10,
+       "appearances": 10,
+       "minutes": 621,
+       "minutes_per_match": 62.1,
+       "per90": {
+        "xg": 0.09,
+        "xa": 0.19,
+        "shots": 1.3,
+        "key_passes": 1.74
+       },
+       "attack_share": 0.067
+      }
+     }
+    },
+    {
+     "name": "Kerim Alajbegovic",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 4,
+       "minutes": 210,
+       "minutes_per_match": 42.0,
+       "per90": {
+        "xg": 0.15,
+        "xa": 0.09,
+        "shots": 3.43,
+        "key_passes": 0.86
+       },
+       "attack_share": 0.041
+      },
+      "10": {
+       "matches_in_data": 10,
+       "appearances": 9,
+       "minutes": 366,
+       "minutes_per_match": 36.6,
+       "per90": {
+        "xg": 0.14,
+        "xa": 0.18,
+        "shots": 3.69,
+        "key_passes": 0.74
+       },
+       "attack_share": 0.044
+      }
+     }
+    },
+    {
+     "name": "Edon Zhegrova",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 3,
+       "minutes": 154,
+       "minutes_per_match": 30.8,
+       "per90": {
+        "xg": 0.06,
+        "xa": 0.41,
+        "shots": 2.92,
+        "key_passes": 1.75
+       },
+       "attack_share": 0.059
+      },
+      "10": {
+       "matches_in_data": 10,
+       "appearances": 5,
+       "minutes": 222,
+       "minutes_per_match": 22.2,
+       "per90": {
+        "xg": 0.08,
+        "xa": 0.43,
+        "shots": 3.24,
+        "key_passes": 3.24
+       },
+       "attack_share": 0.042
+      }
+     }
+    }
+   ],
+   "in": [
+    {
+     "name": "Jhon Lucumí",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 4,
+       "minutes": 317,
+       "minutes_per_match": 63.4,
+       "per90": {
+        "xg": 0.05,
+        "xa": 0.01,
+        "shots": 0.57,
+        "key_passes": 0.0
+       },
+       "attack_share": 0.017
+      },
+      "10": {
+       "matches_in_data": 10,
+       "appearances": 9,
+       "minutes": 617,
+       "minutes_per_match": 61.7,
+       "per90": {
+        "xg": 0.03,
+        "xa": 0.02,
+        "shots": 0.44,
+        "key_passes": 0.15
+       },
+       "attack_share": 0.011
+      }
+     }
+    },
+    {
+     "name": "Pierre Kalulu",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 3,
+       "minutes": 270,
+       "minutes_per_match": 54.0,
+       "per90": {
+        "xg": 0.0,
+        "xa": 0.05,
+        "shots": 0.33,
+        "key_passes": 0.33
+       },
+       "attack_share": 0.011
+      },
+      "10": {
+       "matches_in_data": 10,
+       "appearances": 8,
+       "minutes": 675,
+       "minutes_per_match": 67.5,
+       "per90": {
+        "xg": 0.03,
+        "xa": 0.08,
+        "shots": 0.4,
+        "key_passes": 0.93
+       },
+       "attack_share": 0.029
+      }
+     }
+    },
+    {
+     "name": "Pape Matar Sarr",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 3,
+       "minutes": 225,
+       "minutes_per_match": 45.0,
+       "per90": {
+        "xg": 0.05,
+        "xa": 0.04,
+        "shots": 0.8,
+        "key_passes": 1.2
+       },
+       "attack_share": 0.015
+      },
+      "10": {
+       "matches_in_data": 10,
+       "appearances": 7,
+       "minutes": 468,
+       "minutes_per_match": 46.8,
+       "per90": {
+        "xg": 0.04,
+        "xa": 0.03,
+        "shots": 0.96,
+        "key_passes": 0.77
+       },
+       "attack_share": 0.012
+      }
+     }
+    },
+    {
+     "name": "Andrea Cambiaso",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 4,
+       "minutes": 174,
+       "minutes_per_match": 34.8,
+       "per90": {
+        "xg": 0.1,
+        "xa": 0.05,
+        "shots": 2.07,
+        "key_passes": 2.59
+       },
+       "attack_share": 0.02
+      },
+      "10": {
+       "matches_in_data": 10,
+       "appearances": 9,
+       "minutes": 496,
+       "minutes_per_match": 49.6,
+       "per90": {
+        "xg": 0.04,
+        "xa": 0.16,
+        "shots": 1.09,
+        "key_passes": 2.18
+       },
+       "attack_share": 0.038
+      }
+     }
+    },
+    {
+     "name": "Nick Woltemade",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 5,
+       "minutes": 294,
+       "minutes_per_match": 58.8,
+       "per90": {
+        "xg": 0.29,
+        "xa": 0.11,
+        "shots": 1.22,
+        "key_passes": 2.14
+       },
+       "attack_share": 0.094
+      },
+      "10": {
+       "matches_in_data": 10,
+       "appearances": 10,
+       "minutes": 654,
+       "minutes_per_match": 65.4,
+       "per90": {
+        "xg": 0.52,
+        "xa": 0.29,
+        "shots": 2.75,
+        "key_passes": 2.34
+       },
+       "attack_share": 0.201
+      }
+     }
+    }
+   ],
+   "replacement_gap": [
+    {
+     "out": "Lloyd Kelly",
+     "in": "Jhon Lucumí",
+     "delta_per90": {
+      "xg": 0.02,
+      "xa": 0.0,
+      "shots": 0.03,
+      "key_passes": -0.06
+     },
+     "attack_share_delta": 0.005
+    },
+    {
+     "out": "Juan Cabal",
+     "in": "Pierre Kalulu",
+     "delta_per90": {
+      "xg": -0.07,
+      "xa": 0.03,
+      "shots": -1.19,
+      "key_passes": 0.14
+     },
+     "attack_share_delta": 0.01
+    },
+    {
+     "out": "Douglas Luiz",
+     "in": "Pape Matar Sarr",
+     "delta_per90": {
+      "xg": -0.05,
+      "xa": -0.16,
+      "shots": -0.34,
+      "key_passes": -0.97
+     },
+     "attack_share_delta": -0.055
+    },
+    {
+     "out": "Kerim Alajbegovic",
+     "in": "Andrea Cambiaso",
+     "delta_per90": {
+      "xg": -0.1,
+      "xa": -0.02,
+      "shots": -2.6,
+      "key_passes": 1.44
+     },
+     "attack_share_delta": -0.006
+    },
+    {
+     "out": "Edon Zhegrova",
+     "in": "Nick Woltemade",
+     "delta_per90": {
+      "xg": 0.44,
+      "xa": -0.14,
+      "shots": -0.49,
+      "key_passes": -0.9
+     },
+     "attack_share_delta": 0.159
+    }
+   ]
+  }
+ },
+ "missing_players": {
+  "home": [
+   {
+    "player": "Riccardo Cassano",
+    "reason": "internationalDuty",
+    "likelihood": "Mid December 2026",
+    "market_value_eur": null
+   },
+   {
+    "player": "Willy Kambwala",
+    "reason": "injury",
+    "likelihood": "Doubtful",
+    "market_value_eur": 4355176
+   },
+   {
+    "player": "Jesús Rodríguez",
+    "reason": "injury",
+    "likelihood": "Early December 2026",
+    "market_value_eur": 38026168
+   },
+   {
+    "player": "Moise Kean",
+    "reason": "injury",
+    "likelihood": "Early January 2027",
+    "market_value_eur": 36095131
+   }
+  ],
+  "away": [
+   {
+    "player": "Kamil Grabara",
+    "reason": "injury",
+    "likelihood": "Out for season",
+    "market_value_eur": 11631902
+   },
+   {
+    "player": "Khéphren Thuram-Ulien",
+    "reason": "injury",
+    "likelihood": "Mid January 2027",
+    "market_value_eur": 39965969
+   },
+   {
+    "player": "Manuel Locatelli",
+    "reason": "injury",
+    "likelihood": "Late March 2027",
+    "market_value_eur": 23378696
+   },
+   {
+    "player": "Nicolás González",
+    "reason": "injury",
+    "likelihood": "Doubtful",
+    "market_value_eur": 22712118
+   },
+   {
+    "player": "Kenan Yıldız",
+    "reason": "injury",
+    "likelihood": "Late December 2026",
+    "market_value_eur": 76995516
+   }
+  ]
+ },
+ "market": {
+  "quote_count": 412,
+  "phases": [
+   "CURRENT"
+  ],
+  "1x2": {
+   "bookmakers": 20,
+   "consensus_fair": {
+    "HOME": 0.5063,
+    "DRAW": 0.258,
+    "AWAY": 0.2356
+   },
+   "pinnacle_fair": null,
+   "best_price": {
+    "HOME": {
+     "odds": 1.94,
+     "bookmaker": "10bet",
+     "fair_odds_consensus": 1.975,
+     "ev_vs_consensus": -0.0178
+    },
+    "DRAW": {
+     "odds": 3.7,
+     "bookmaker": "10bet",
+     "fair_odds_consensus": 3.876,
+     "ev_vs_consensus": -0.0454
+    },
+    "AWAY": {
+     "odds": 4.1,
+     "bookmaker": "Betfair",
+     "fair_odds_consensus": 4.244,
+     "ev_vs_consensus": -0.034
+    }
+   },
+   "median_overround": 0.0667,
+   "devig_method": "power, median across bookmakers",
+   "opening_consensus_fair": null,
+   "movement_pp": null
+  },
+  "main_total_line": "2.75",
+  "totals": {
+   "1.5": {
+    "bookmakers": 20,
+    "consensus_fair": {
+     "OVER": 0.7909,
+     "UNDER": 0.2091
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 1.29,
+      "bookmaker": "Unibetuk",
+      "fair_odds_consensus": 1.264,
+      "ev_vs_consensus": 0.0203
+     },
+     "UNDER": {
+      "odds": 4.33,
+      "bookmaker": "William Hill",
+      "fair_odds_consensus": 4.782,
+      "ev_vs_consensus": -0.0946
+     }
+    },
+    "median_overround": 0.0667,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   },
+   "2.5": {
+    "bookmakers": 20,
+    "consensus_fair": {
+     "OVER": 0.537,
+     "UNDER": 0.463
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 1.8,
+      "bookmaker": "bet365",
+      "fair_odds_consensus": 1.862,
+      "ev_vs_consensus": -0.0334
+     },
+     "UNDER": {
+      "odds": 2.05,
+      "bookmaker": "BetUK",
+      "fair_odds_consensus": 2.16,
+      "ev_vs_consensus": -0.0509
+     }
+    },
+    "median_overround": 0.0714,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   },
+   "2.75": {
+    "bookmakers": 3,
+    "consensus_fair": {
+     "OVER": 0.4783,
+     "UNDER": 0.5217
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 2.0,
+      "bookmaker": "bet365",
+      "fair_odds_consensus": 2.091,
+      "ev_vs_consensus": -0.0434
+     },
+     "UNDER": {
+      "odds": 1.85,
+      "bookmaker": "bet365",
+      "fair_odds_consensus": 1.917,
+      "ev_vs_consensus": -0.0349
+     }
+    },
+    "median_overround": 0.065,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   },
+   "3.5": {
+    "bookmakers": 20,
+    "consensus_fair": {
+     "OVER": 0.2967,
+     "UNDER": 0.7033
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 3.1,
+      "bookmaker": "Betano.uk",
+      "fair_odds_consensus": 3.37,
+      "ev_vs_consensus": -0.0802
+     },
+     "UNDER": {
+      "odds": 1.45,
+      "bookmaker": "Unibetuk",
+      "fair_odds_consensus": 1.422,
+      "ev_vs_consensus": 0.0198
+     }
+    },
+    "median_overround": 0.0686,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   }
+  }
+ },
+ "movement_since_scan_pp": {
+  "HOME": 0.47,
+  "DRAW": -0.33,
+  "AWAY": -0.15
+ },
+ "gaps": [],
+ "decision_authority": "AI_REVIEWER_ONLY",
+ "production_decision": null
+}

@@ -1,0 +1,830 @@
+{
+ "event": "POST_XI_EVIDENCE",
+ "watch_version": "XI_WATCH_V1.0",
+ "observed_at": "2026-11-29T19:01:47.784199+00:00",
+ "minutes_before_kickoff": 58.20359668333333,
+ "match": {
+  "match_id": "lfJ3IJEt",
+  "home": "Real Sociedad",
+  "away": "Sevilla",
+  "kickoff": "2026-11-29T20:00:00Z",
+  "competition": "LaLiga",
+  "category": "Spain"
+ },
+ "xi": {
+  "official": true,
+  "source": "espn",
+  "home": {
+   "formation": "4-4-2",
+   "group": "ESPN starters",
+   "starters": [
+    {
+     "id": "espn:217319",
+     "name": "Álex Remiro",
+     "number": "1",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:355433",
+     "name": "Mamadou Sarr",
+     "number": "19",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:265993",
+     "name": "Sergio Gómez",
+     "number": "17",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:318063",
+     "name": "Jon Aramburu",
+     "number": "2",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:366885",
+     "name": "Jon Martín",
+     "number": "6",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:256587",
+     "name": "Takefusa Kubo",
+     "number": "14",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:213141",
+     "name": "Gonçalo Guedes",
+     "number": "11",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:388601",
+     "name": "Jon Gorrotxategi",
+     "number": "4",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:235072",
+     "name": "Carlos Soler",
+     "number": "18",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:341367",
+     "name": "Orri Óskarsson",
+     "number": "9",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:306263",
+     "name": "Luka Sucic",
+     "number": "24",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "other_groups": []
+  },
+  "away": {
+   "formation": "4-2-3-1",
+   "group": "ESPN starters",
+   "starters": [
+    {
+     "id": "espn:159135",
+     "name": "Odisseas Vlachodimos",
+     "number": "1",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:279738",
+     "name": "Juan Iglesias",
+     "number": "2",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:222037",
+     "name": "Gabriel Suazo",
+     "number": "17",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:334163",
+     "name": "Enrique Salas",
+     "number": "4",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:332246",
+     "name": "Andrés Castrín",
+     "number": "5",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:282289",
+     "name": "Lucien Agoumé",
+     "number": "6",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:277307",
+     "name": "Youssouf Fofana",
+     "number": "24",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:259513",
+     "name": "Rubén Vargas",
+     "number": "11",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:254320",
+     "name": "Jon Guridi",
+     "number": "18",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:288900",
+     "name": "Felix Correia",
+     "number": "20",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:323033",
+     "name": "Lucas Stassin",
+     "number": "19",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "other_groups": []
+  },
+  "reason": "OFFICIAL_11_PLUS_11_ESPN"
+ },
+ "validation": {
+  "validated": false,
+  "reason": "NO_SECOND_SOURCE(fotmob:predicted)"
+ },
+ "previous": {
+  "home": {
+   "match_id": "espn:401882800",
+   "date": "2026-11-22T15:15:00+00:00",
+   "competition": "esp.1",
+   "opponent": "Racing Santander",
+   "starters": [
+    {
+     "id": "espn:217319",
+     "name": "Álex Remiro",
+     "number": "1",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:355433",
+     "name": "Mamadou Sarr",
+     "number": "19",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:235693",
+     "name": "Igor Zubeldia",
+     "number": "5",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:265993",
+     "name": "Sergio Gómez",
+     "number": "17",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:363039",
+     "name": "Héctor Fort",
+     "number": "22",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:235072",
+     "name": "Carlos Soler",
+     "number": "18",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:388601",
+     "name": "Jon Gorrotxategi",
+     "number": "4",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:213141",
+     "name": "Gonçalo Guedes",
+     "number": "11",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:306263",
+     "name": "Luka Sucic",
+     "number": "24",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:341367",
+     "name": "Orri Óskarsson",
+     "number": "9",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:229018",
+     "name": "Mikel Oyarzabal",
+     "number": "10",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "formation": "4-4-2"
+  },
+  "away": {
+   "match_id": "espn:401882797",
+   "date": "2026-11-21T17:30:00+00:00",
+   "competition": "esp.1",
+   "opponent": "Real Betis",
+   "starters": [
+    {
+     "id": "espn:159135",
+     "name": "Odisseas Vlachodimos",
+     "number": "1",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:334163",
+     "name": "Enrique Salas",
+     "number": "4",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:332246",
+     "name": "Andrés Castrín",
+     "number": "5",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:222037",
+     "name": "Gabriel Suazo",
+     "number": "17",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:279738",
+     "name": "Juan Iglesias",
+     "number": "2",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:277307",
+     "name": "Youssouf Fofana",
+     "number": "24",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:254320",
+     "name": "Jon Guridi",
+     "number": "18",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:282289",
+     "name": "Lucien Agoumé",
+     "number": "6",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:323033",
+     "name": "Lucas Stassin",
+     "number": "19",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:288900",
+     "name": "Felix Correia",
+     "number": "20",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:259513",
+     "name": "Rubén Vargas",
+     "number": "11",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "formation": "4-2-3-1"
+  }
+ },
+ "changes": {
+  "home": {
+   "count": 3,
+   "out": [
+    "Igor Zubeldia",
+    "Héctor Fort",
+    "Mikel Oyarzabal"
+   ],
+   "in": [
+    "Jon Aramburu",
+    "Jon Martín",
+    "Takefusa Kubo"
+   ],
+   "goalkeeper_changed": false,
+   "goalkeeper": "Álex Remiro",
+   "previous_goalkeeper": "Álex Remiro"
+  },
+  "away": {
+   "count": 0,
+   "out": [],
+   "in": [],
+   "goalkeeper_changed": false,
+   "goalkeeper": "Odisseas Vlachodimos",
+   "previous_goalkeeper": "Odisseas Vlachodimos"
+  }
+ },
+ "player_impact": {
+  "version": "PLAYER_IMPACT_V1.0",
+  "home": {
+   "status": "OK",
+   "history_matches": 10,
+   "out": [
+    {
+     "name": "Igor Zubeldia",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 4,
+       "minutes": 284,
+       "minutes_per_match": 56.8,
+       "per90": {
+        "xg": 0.08,
+        "xa": 0.01,
+        "shots": 0.63,
+        "key_passes": 0.32
+       },
+       "attack_share": 0.015
+      },
+      "10": {
+       "matches_in_data": 10,
+       "appearances": 8,
+       "minutes": 514,
+       "minutes_per_match": 51.4,
+       "per90": {
+        "xg": 0.05,
+        "xa": 0.01,
+        "shots": 0.7,
+        "key_passes": 0.18
+       },
+       "attack_share": 0.011
+      }
+     }
+    },
+    {
+     "name": "Héctor Fort",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 4,
+       "minutes": 174,
+       "minutes_per_match": 34.8,
+       "per90": {
+        "xg": 0.04,
+        "xa": 0.04,
+        "shots": 1.55,
+        "key_passes": 0.0
+       },
+       "attack_share": 0.008
+      },
+      "10": {
+       "matches_in_data": 10,
+       "appearances": 7,
+       "minutes": 299,
+       "minutes_per_match": 29.9,
+       "per90": {
+        "xg": 0.04,
+        "xa": 0.13,
+        "shots": 1.2,
+        "key_passes": 0.9
+       },
+       "attack_share": 0.016
+      }
+     }
+    },
+    {
+     "name": "Mikel Oyarzabal",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 4,
+       "minutes": 360,
+       "minutes_per_match": 72.0,
+       "per90": {
+        "xg": 0.61,
+        "xa": 0.27,
+        "shots": 3.25,
+        "key_passes": 1.75
+       },
+       "attack_share": 0.183
+      },
+      "10": {
+       "matches_in_data": 10,
+       "appearances": 9,
+       "minutes": 721,
+       "minutes_per_match": 72.1,
+       "per90": {
+        "xg": 0.48,
+        "xa": 0.24,
+        "shots": 3.0,
+        "key_passes": 1.5
+       },
+       "attack_share": 0.17
+      }
+     }
+    }
+   ],
+   "in": [
+    {
+     "name": "Jon Aramburu",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 4,
+       "minutes": 262,
+       "minutes_per_match": 52.4,
+       "per90": {
+        "xg": 0.01,
+        "xa": 0.07,
+        "shots": 0.34,
+        "key_passes": 0.34
+       },
+       "attack_share": 0.011
+      },
+      "10": {
+       "matches_in_data": 10,
+       "appearances": 5,
+       "minutes": 290,
+       "minutes_per_match": 29.0,
+       "per90": {
+        "xg": 0.04,
+        "xa": 0.06,
+        "shots": 0.62,
+        "key_passes": 0.31
+       },
+       "attack_share": 0.009
+      }
+     }
+    },
+    {
+     "name": "Jon Martín",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 4,
+       "minutes": 296,
+       "minutes_per_match": 59.2,
+       "per90": {
+        "xg": 0.04,
+        "xa": 0.01,
+        "shots": 0.61,
+        "key_passes": 0.0
+       },
+       "attack_share": 0.008
+      },
+      "10": {
+       "matches_in_data": 10,
+       "appearances": 9,
+       "minutes": 746,
+       "minutes_per_match": 74.6,
+       "per90": {
+        "xg": 0.05,
+        "xa": 0.01,
+        "shots": 0.6,
+        "key_passes": 0.12
+       },
+       "attack_share": 0.014
+      }
+     }
+    },
+    {
+     "name": "Takefusa Kubo",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 3,
+       "minutes": 99,
+       "minutes_per_match": 19.8,
+       "per90": {
+        "xg": 0.09,
+        "xa": 0.15,
+        "shots": 1.82,
+        "key_passes": 4.55
+       },
+       "attack_share": 0.013
+      },
+      "10": {
+       "matches_in_data": 10,
+       "appearances": 6,
+       "minutes": 250,
+       "minutes_per_match": 25.0,
+       "per90": {
+        "xg": 0.04,
+        "xa": 0.18,
+        "shots": 1.08,
+        "key_passes": 2.88
+       },
+       "attack_share": 0.018
+      }
+     }
+    }
+   ],
+   "replacement_gap": [
+    {
+     "out": "Igor Zubeldia",
+     "in": "Jon Aramburu",
+     "delta_per90": {
+      "xg": -0.01,
+      "xa": 0.05,
+      "shots": -0.08,
+      "key_passes": 0.13
+     },
+     "attack_share_delta": -0.002
+    },
+    {
+     "out": "Héctor Fort",
+     "in": "Jon Martín",
+     "delta_per90": {
+      "xg": 0.01,
+      "xa": -0.12,
+      "shots": -0.6,
+      "key_passes": -0.78
+     },
+     "attack_share_delta": -0.002
+    },
+    {
+     "out": "Mikel Oyarzabal",
+     "in": "Takefusa Kubo",
+     "delta_per90": {
+      "xg": -0.44,
+      "xa": -0.06,
+      "shots": -1.92,
+      "key_passes": 1.38
+     },
+     "attack_share_delta": -0.152
+    }
+   ]
+  },
+  "away": {
+   "status": "KADRO_FARKI_YOK"
+  }
+ },
+ "missing_players": {
+  "home": [
+   {
+    "player": "Álvaro Odriozola",
+    "reason": "injury",
+    "likelihood": "Early December 2026",
+    "market_value_eur": 706883
+   },
+   {
+    "player": "Yangel Herrera",
+    "reason": "injury",
+    "likelihood": "Early December 2026",
+    "market_value_eur": 5068086
+   },
+   {
+    "player": "Ander Barrenetxea",
+    "reason": "injury",
+    "likelihood": "Out for season",
+    "market_value_eur": 19247675
+   }
+  ],
+  "away": [
+   {
+    "player": "José Ángel Carmona",
+    "reason": "injury",
+    "likelihood": "Out for season",
+    "market_value_eur": 10808281
+   },
+   {
+    "player": "Marcão",
+    "reason": "injury",
+    "likelihood": "Back in training",
+    "market_value_eur": 1668032
+   },
+   {
+    "player": "Alfon González",
+    "reason": "injury",
+    "likelihood": "Out for season",
+    "market_value_eur": 2008865
+   },
+   {
+    "player": "Miguel Sierra",
+    "reason": "injury",
+    "likelihood": "Back in training",
+    "market_value_eur": 9028669
+   }
+  ]
+ },
+ "market": {
+  "quote_count": 420,
+  "phases": [
+   "CURRENT"
+  ],
+  "1x2": {
+   "bookmakers": 20,
+   "consensus_fair": {
+    "HOME": 0.4552,
+    "DRAW": 0.2601,
+    "AWAY": 0.2847
+   },
+   "pinnacle_fair": null,
+   "best_price": {
+    "HOME": {
+     "odds": 2.16,
+     "bookmaker": "10bet",
+     "fair_odds_consensus": 2.197,
+     "ev_vs_consensus": -0.0168
+    },
+    "DRAW": {
+     "odds": 3.6,
+     "bookmaker": "10bet",
+     "fair_odds_consensus": 3.845,
+     "ev_vs_consensus": -0.0636
+    },
+    "AWAY": {
+     "odds": 3.4,
+     "bookmaker": "Skybet",
+     "fair_odds_consensus": 3.512,
+     "ev_vs_consensus": -0.032
+    }
+   },
+   "median_overround": 0.0673,
+   "devig_method": "power, median across bookmakers",
+   "opening_consensus_fair": null,
+   "movement_pp": null
+  },
+  "main_total_line": "2.75",
+  "totals": {
+   "1.5": {
+    "bookmakers": 20,
+    "consensus_fair": {
+     "OVER": 0.8099,
+     "UNDER": 0.1901
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 1.25,
+      "bookmaker": "Unibetuk",
+      "fair_odds_consensus": 1.235,
+      "ev_vs_consensus": 0.0124
+     },
+     "UNDER": {
+      "odds": 4.5,
+      "bookmaker": "Skybet",
+      "fair_odds_consensus": 5.26,
+      "ev_vs_consensus": -0.1446
+     }
+    },
+    "median_overround": 0.0714,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   },
+   "2.5": {
+    "bookmakers": 20,
+    "consensus_fair": {
+     "OVER": 0.5637,
+     "UNDER": 0.4363
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 1.73,
+      "bookmaker": "bet365",
+      "fair_odds_consensus": 1.774,
+      "ev_vs_consensus": -0.0248
+     },
+     "UNDER": {
+      "odds": 2.2,
+      "bookmaker": "10bet",
+      "fair_odds_consensus": 2.292,
+      "ev_vs_consensus": -0.0401
+     }
+    },
+    "median_overround": 0.075,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   },
+   "2.75": {
+    "bookmakers": 3,
+    "consensus_fair": {
+     "OVER": 0.5109,
+     "UNDER": 0.4891
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 1.93,
+      "bookmaker": "bet365",
+      "fair_odds_consensus": 1.957,
+      "ev_vs_consensus": -0.014
+     },
+     "UNDER": {
+      "odds": 1.95,
+      "bookmaker": "10bet",
+      "fair_odds_consensus": 2.045,
+      "ev_vs_consensus": -0.0463
+     }
+    },
+    "median_overround": 0.0684,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   },
+   "3.5": {
+    "bookmakers": 20,
+    "consensus_fair": {
+     "OVER": 0.3311,
+     "UNDER": 0.6689
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 2.75,
+      "bookmaker": "Parimatch.uk",
+      "fair_odds_consensus": 3.02,
+      "ev_vs_consensus": -0.0895
+     },
+     "UNDER": {
+      "odds": 1.48,
+      "bookmaker": "10bet",
+      "fair_odds_consensus": 1.495,
+      "ev_vs_consensus": -0.01
+     }
+    },
+    "median_overround": 0.0747,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   }
+  }
+ },
+ "movement_since_scan_pp": {
+  "HOME": -0.32,
+  "DRAW": 0.2,
+  "AWAY": 0.12
+ },
+ "gaps": [
+  "XI_SINGLE_SOURCE:ESPN_ONLY"
+ ],
+ "decision_authority": "AI_REVIEWER_ONLY",
+ "production_decision": null
+}
