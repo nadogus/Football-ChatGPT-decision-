@@ -254,3 +254,44 @@ _Uyarıdır, karar değildir._
 xG 0.50–1.38 · xGOT 0.38–1.62 · ceza sahası topla buluşma 6–25 · isabetli şut 1–2
 Karar için Claude'a yaz: `canlı bak 5795534`
 _Uyarıdır, karar değildir._
+
+---
+15:27 UTC
+⚡ *Canlı uyarı* — Feyenoord 1-1 Ajax (85‎’‎)
+• Feyenoord baskın (xG 1.45–0.56) ama önde değil
+xG 1.45–0.56 · xGOT 1.32–1.03 · ceza sahası topla buluşma 20–9 · isabetli şut 4–5
+Karar için Claude'a yaz: `canlı bak 5781817`
+_Uyarıdır, karar değildir._
+
+---
+15:27 UTC
+⚡ *Canlı uyarı* — Auxerre 0-2 Marseille (65‎’‎)
+• Auxerre kırmızı kart gördü (1)
+xG 0.85–1.18 · xGOT 0.14–1.32 · ceza sahası topla buluşma 17–17 · isabetli şut 2–3
+Karar için Claude'a yaz: `canlı bak 5803001`
+_Uyarıdır, karar değildir._
+
+---
+15:27 UTC
+⚡ *Canlı uyarı* — Sassuolo 0-0 Napoli (72‎’‎)
+• Napoli son ~15 dk'da +0.71 xG üretti
+xG 0.45–1.02 · xGOT 0.00–1.16 · ceza sahası topla buluşma 8–17 · isabetli şut 0–5
+Karar için Claude'a yaz: `canlı bak 5749766`
+_Uyarıdır, karar değildir._
+
+---
+15:27 UTC
+⚡ *Canlı uyarı* — Brighton & Hove Albion 0-1 Newcastle United (63‎’‎)
+• Açık maç: toplam xG 2.21, skor 0-1
+xG 1.26–0.95 · xGOT 1.60–0.81 · ceza sahası topla buluşma 22–16 · isabetli şut 4–2
+Karar için Claude'a yaz: `canlı bak 5795526`
+_Uyarıdır, karar değildir._
+
+---
+15:27 UTC
+⚡ *Canlı uyarı* — Sunderland 0-1 Tottenham Hotspur (63‎’‎)
+• Tottenham Hotspur son ~15 dk'da +0.83 xG üretti
+• Sunderland kırmızı kart gördü (1)
+xG 0.50–1.38 · xGOT 0.38–1.62 · ceza sahası topla buluşma 6–28 · isabetli şut 1–2
+Karar için Claude'a yaz: `canlı bak 5795534`
+_Uyarıdır, karar değildir._
