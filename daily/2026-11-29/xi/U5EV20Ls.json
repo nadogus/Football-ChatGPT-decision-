@@ -1,0 +1,983 @@
+{
+ "event": "POST_XI_EVIDENCE",
+ "watch_version": "XI_WATCH_V1.0",
+ "observed_at": "2026-11-29T11:04:23.286002+00:00",
+ "minutes_before_kickoff": 55.61189996666667,
+ "match": {
+  "match_id": "U5EV20Ls",
+  "home": "Everton",
+  "away": "Liverpool",
+  "kickoff": "2026-11-29T12:00:00Z",
+  "competition": "Premier League",
+  "category": "England"
+ },
+ "xi": {
+  "official": true,
+  "source": "espn",
+  "home": {
+   "formation": "4-2-3-1",
+   "group": "ESPN starters",
+   "starters": [
+    {
+     "id": "espn:159443",
+     "name": "Jordan Pickford",
+     "number": "1",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:4946",
+     "name": "Michael Keane",
+     "number": "5",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:286965",
+     "name": "Jarrad Branthwaite",
+     "number": "4",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:262594",
+     "name": "Vitaliy Mykolenko",
+     "number": "16",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:283586",
+     "name": "Jake O'Brien",
+     "number": "15",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:282978",
+     "name": "Hayden Hackney",
+     "number": "30",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:276220",
+     "name": "James Garner",
+     "number": "37",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:172850",
+     "name": "Jack Grealish",
+     "number": "10",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:340640",
+     "name": "Tyler Dibling",
+     "number": "20",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:252389",
+     "name": "Kiernan Dewsbury-Hall",
+     "number": "8",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:301166",
+     "name": "Thierno Barry",
+     "number": "11",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "other_groups": []
+  },
+  "away": {
+   "formation": "4-2-3-1",
+   "group": "ESPN starters",
+   "starters": [
+    {
+     "id": "espn:196876",
+     "name": "Alisson Becker",
+     "number": "1",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:281119",
+     "name": "Jeremie Frimpong",
+     "number": "30",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:355980",
+     "name": "Jérémy Jacquet",
+     "number": "5",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:157892",
+     "name": "Virgil van Dijk",
+     "number": "4",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:323110",
+     "name": "Milos Kerkez",
+     "number": "6",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:249299",
+     "name": "Alexis Mac Allister",
+     "number": "10",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:257206",
+     "name": "Dominik Szoboszlai",
+     "number": "8",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:328238",
+     "name": "Bradley Barcola",
+     "number": "29",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:303748",
+     "name": "Florian Wirtz",
+     "number": "7",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:379588",
+     "name": "Rio Ngumoha",
+     "number": "73",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:235662",
+     "name": "Alexander Isak",
+     "number": "9",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "other_groups": []
+  },
+  "reason": "OFFICIAL_11_PLUS_11_ESPN"
+ },
+ "validation": {
+  "validated": true,
+  "matched_share": 1.0,
+  "espn_count": 22,
+  "reason": "FOTMOB_AGREES"
+ },
+ "previous": {
+  "home": {
+   "match_id": "espn:401879237",
+   "date": "2026-11-23T20:00:00+00:00",
+   "competition": "eng.1",
+   "opponent": "Brentford",
+   "starters": [
+    {
+     "id": "espn:159443",
+     "name": "Jordan Pickford",
+     "number": "1",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:286965",
+     "name": "Jarrad Branthwaite",
+     "number": "4",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:155226",
+     "name": "James Tarkowski",
+     "number": "6",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:262594",
+     "name": "Vitaliy Mykolenko",
+     "number": "16",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:283586",
+     "name": "Jake O'Brien",
+     "number": "15",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:252389",
+     "name": "Kiernan Dewsbury-Hall",
+     "number": "8",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:276220",
+     "name": "James Garner",
+     "number": "37",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:378458",
+     "name": "Harrison Armstrong",
+     "number": "45",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:301166",
+     "name": "Thierno Barry",
+     "number": "11",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:368864",
+     "name": "Tyrique George",
+     "number": "19",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:311963",
+     "name": "Merlin Röhl",
+     "number": "34",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "formation": "4-2-3-1"
+  },
+  "away": {
+   "match_id": "espn:401878755",
+   "date": "2026-11-22T16:30:00+00:00",
+   "competition": "eng.1",
+   "opponent": "Manchester United",
+   "starters": [
+    {
+     "id": "espn:196876",
+     "name": "Alisson Becker",
+     "number": "1",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:157892",
+     "name": "Virgil van Dijk",
+     "number": "4",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:355980",
+     "name": "Jérémy Jacquet",
+     "number": "5",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:323110",
+     "name": "Milos Kerkez",
+     "number": "6",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:270821",
+     "name": "Ronald Araujo",
+     "number": "33",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:303748",
+     "name": "Florian Wirtz",
+     "number": "7",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:249299",
+     "name": "Alexis Mac Allister",
+     "number": "10",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:257206",
+     "name": "Dominik Szoboszlai",
+     "number": "8",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:235662",
+     "name": "Alexander Isak",
+     "number": "9",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:379588",
+     "name": "Rio Ngumoha",
+     "number": "73",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:328238",
+     "name": "Bradley Barcola",
+     "number": "29",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "formation": "4-2-3-1"
+  }
+ },
+ "changes": {
+  "home": {
+   "count": 4,
+   "out": [
+    "James Tarkowski",
+    "Harrison Armstrong",
+    "Tyrique George",
+    "Merlin Röhl"
+   ],
+   "in": [
+    "Michael Keane",
+    "Hayden Hackney",
+    "Jack Grealish",
+    "Tyler Dibling"
+   ],
+   "goalkeeper_changed": false,
+   "goalkeeper": "Jordan Pickford",
+   "previous_goalkeeper": "Jordan Pickford"
+  },
+  "away": {
+   "count": 1,
+   "out": [
+    "Ronald Araujo"
+   ],
+   "in": [
+    "Jeremie Frimpong"
+   ],
+   "goalkeeper_changed": false,
+   "goalkeeper": "Alisson Becker",
+   "previous_goalkeeper": "Alisson Becker"
+  }
+ },
+ "player_impact": {
+  "version": "PLAYER_IMPACT_V1.0",
+  "home": {
+   "status": "OK",
+   "history_matches": 10,
+   "out": [
+    {
+     "name": "James Tarkowski",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 5,
+       "minutes": 400,
+       "minutes_per_match": 80.0,
+       "per90": {
+        "xg": 0.0,
+        "xa": 0.0,
+        "shots": 0.0,
+        "key_passes": 0.23
+       },
+       "attack_share": 0.001
+      },
+      "10": {
+       "matches_in_data": 10,
+       "appearances": 9,
+       "minutes": 760,
+       "minutes_per_match": 76.0,
+       "per90": {
+        "xg": 0.0,
+        "xa": 0.01,
+        "shots": 0.12,
+        "key_passes": 0.36
+       },
+       "attack_share": 0.004
+      }
+     }
+    },
+    {
+     "name": "Harrison Armstrong",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 5,
+       "minutes": 368,
+       "minutes_per_match": 73.6,
+       "per90": {
+        "xg": 0.11,
+        "xa": 0.05,
+        "shots": 0.98,
+        "key_passes": 0.73
+       },
+       "attack_share": 0.065
+      },
+      "10": {
+       "matches_in_data": 10,
+       "appearances": 9,
+       "minutes": 711,
+       "minutes_per_match": 71.1,
+       "per90": {
+        "xg": 0.1,
+        "xa": 0.09,
+        "shots": 1.01,
+        "key_passes": 0.89
+       },
+       "attack_share": 0.062
+      }
+     }
+    },
+    {
+     "name": "Tyrique George",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 5,
+       "minutes": 389,
+       "minutes_per_match": 77.8,
+       "per90": {
+        "xg": 0.07,
+        "xa": 0.2,
+        "shots": 1.85,
+        "key_passes": 1.39
+       },
+       "attack_share": 0.114
+      },
+      "10": {
+       "matches_in_data": 10,
+       "appearances": 10,
+       "minutes": 537,
+       "minutes_per_match": 53.7,
+       "per90": {
+        "xg": 0.07,
+        "xa": 0.18,
+        "shots": 1.68,
+        "key_passes": 1.17
+       },
+       "attack_share": 0.062
+      }
+     }
+    },
+    {
+     "name": "Merlin Röhl",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 5,
+       "minutes": 412,
+       "minutes_per_match": 82.4,
+       "per90": {
+        "xg": 0.01,
+        "xa": 0.03,
+        "shots": 0.22,
+        "key_passes": 0.44
+       },
+       "attack_share": 0.021
+      },
+      "10": {
+       "matches_in_data": 10,
+       "appearances": 6,
+       "minutes": 502,
+       "minutes_per_match": 50.2,
+       "per90": {
+        "xg": 0.01,
+        "xa": 0.03,
+        "shots": 0.36,
+        "key_passes": 0.36
+       },
+       "attack_share": 0.01
+      }
+     }
+    }
+   ],
+   "in": [
+    {
+     "name": "Michael Keane",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 3,
+       "minutes": 30,
+       "minutes_per_match": 6.0,
+       "per90": {
+        "xg": 0.0,
+        "xa": 0.0,
+        "shots": 0.0,
+        "key_passes": 0.0
+       },
+       "attack_share": 0.0
+      },
+      "10": {
+       "matches_in_data": 10,
+       "appearances": 5,
+       "minutes": 210,
+       "minutes_per_match": 21.0,
+       "per90": {
+        "xg": 0.03,
+        "xa": 0.01,
+        "shots": 1.29,
+        "key_passes": 0.0
+       },
+       "attack_share": 0.005
+      }
+     }
+    },
+    {
+     "name": "Hayden Hackney",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 5,
+       "minutes": 120,
+       "minutes_per_match": 24.0,
+       "per90": {
+        "xg": 0.65,
+        "xa": 0.04,
+        "shots": 3.0,
+        "key_passes": 1.5
+       },
+       "attack_share": 0.091
+      },
+      "10": {
+       "matches_in_data": 10,
+       "appearances": 9,
+       "minutes": 225,
+       "minutes_per_match": 22.5,
+       "per90": {
+        "xg": 0.44,
+        "xa": 0.25,
+        "shots": 2.4,
+        "key_passes": 1.6
+       },
+       "attack_share": 0.073
+      }
+     }
+    },
+    {
+     "name": "Jack Grealish",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 1,
+       "minutes": 45,
+       "minutes_per_match": 9.0,
+       "per90": {
+        "xg": 0.0,
+        "xa": 0.0,
+        "shots": 0.0,
+        "key_passes": 2.0
+       },
+       "attack_share": 0.0
+      },
+      "10": {
+       "matches_in_data": 10,
+       "appearances": 6,
+       "minutes": 397,
+       "minutes_per_match": 39.7,
+       "per90": {
+        "xg": 0.06,
+        "xa": 0.18,
+        "shots": 1.13,
+        "key_passes": 2.49
+       },
+       "attack_share": 0.044
+      }
+     }
+    },
+    {
+     "name": "Tyler Dibling",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 3,
+       "minutes": 167,
+       "minutes_per_match": 33.4,
+       "per90": {
+        "xg": 0.05,
+        "xa": 0.19,
+        "shots": 1.08,
+        "key_passes": 1.62
+       },
+       "attack_share": 0.044
+      },
+      "10": {
+       "matches_in_data": 10,
+       "appearances": 6,
+       "minutes": 285,
+       "minutes_per_match": 28.5,
+       "per90": {
+        "xg": 0.1,
+        "xa": 0.28,
+        "shots": 1.89,
+        "key_passes": 2.21
+       },
+       "attack_share": 0.053
+      }
+     }
+    }
+   ],
+   "replacement_gap": [
+    {
+     "out": "James Tarkowski",
+     "in": "Michael Keane",
+     "delta_per90": {
+      "xg": 0.03,
+      "xa": 0.0,
+      "shots": 1.17,
+      "key_passes": -0.36
+     },
+     "attack_share_delta": 0.001
+    },
+    {
+     "out": "Harrison Armstrong",
+     "in": "Hayden Hackney",
+     "delta_per90": {
+      "xg": 0.34,
+      "xa": 0.16,
+      "shots": 1.39,
+      "key_passes": 0.71
+     },
+     "attack_share_delta": 0.011
+    },
+    {
+     "out": "Tyrique George",
+     "in": "Jack Grealish",
+     "delta_per90": {
+      "xg": -0.01,
+      "xa": 0.0,
+      "shots": -0.55,
+      "key_passes": 1.32
+     },
+     "attack_share_delta": -0.018
+    },
+    {
+     "out": "Merlin Röhl",
+     "in": "Tyler Dibling",
+     "delta_per90": {
+      "xg": 0.09,
+      "xa": 0.25,
+      "shots": 1.53,
+      "key_passes": 1.85
+     },
+     "attack_share_delta": 0.043
+    }
+   ]
+  },
+  "away": {
+   "status": "OK",
+   "history_matches": 10,
+   "out": [
+    {
+     "name": "Ronald Araujo",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 4,
+       "minutes": 345,
+       "minutes_per_match": 69.0,
+       "per90": {
+        "xg": 0.26,
+        "xa": 0.08,
+        "shots": 1.04,
+        "key_passes": 0.0
+       },
+       "attack_share": 0.062
+      },
+      "10": {
+       "matches_in_data": 10,
+       "appearances": 9,
+       "minutes": 677,
+       "minutes_per_match": 67.7,
+       "per90": {
+        "xg": 0.28,
+        "xa": 0.05,
+        "shots": 1.6,
+        "key_passes": 0.13
+       },
+       "attack_share": 0.063
+      }
+     }
+    }
+   ],
+   "in": [
+    {
+     "name": "Jeremie Frimpong",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 2,
+       "minutes": 85,
+       "minutes_per_match": 17.0,
+       "per90": {
+        "xg": 0.0,
+        "xa": 0.02,
+        "shots": 0.0,
+        "key_passes": 0.0
+       },
+       "attack_share": 0.001
+      },
+      "10": {
+       "matches_in_data": 10,
+       "appearances": 4,
+       "minutes": 182,
+       "minutes_per_match": 18.2,
+       "per90": {
+        "xg": 0.06,
+        "xa": 0.42,
+        "shots": 0.99,
+        "key_passes": 2.47
+       },
+       "attack_share": 0.025
+      }
+     }
+    }
+   ],
+   "replacement_gap": [
+    {
+     "out": "Ronald Araujo",
+     "in": "Jeremie Frimpong",
+     "delta_per90": {
+      "xg": -0.22,
+      "xa": 0.37,
+      "shots": -0.61,
+      "key_passes": 2.34
+     },
+     "attack_share_delta": -0.038
+    }
+   ]
+  }
+ },
+ "missing_players": {
+  "home": [
+   {
+    "player": "James Tarkowski",
+    "reason": "suspension",
+    "likelihood": "Early December 2026",
+    "market_value_eur": 5000354
+   }
+  ],
+  "away": [
+   {
+    "player": "Conor Bradley",
+    "reason": "injury",
+    "likelihood": "Back in training",
+    "market_value_eur": 26385643
+   },
+   {
+    "player": "Giovanni Leoni",
+    "reason": "injury",
+    "likelihood": "Back in training",
+    "market_value_eur": 30461667
+   },
+   {
+    "player": "Ryan Gravenberch",
+    "reason": "injury",
+    "likelihood": "Doubtful",
+    "market_value_eur": 74389120
+   },
+   {
+    "player": "Cody Gakpo",
+    "reason": "injury",
+    "likelihood": "Late November 2026",
+    "market_value_eur": 74912371
+   },
+   {
+    "player": "Hugo Ekitiké",
+    "reason": "injury",
+    "likelihood": "Early January 2027",
+    "market_value_eur": 70875948
+   }
+  ]
+ },
+ "market": {
+  "quote_count": 408,
+  "phases": [
+   "CURRENT"
+  ],
+  "1x2": {
+   "bookmakers": 20,
+   "consensus_fair": {
+    "HOME": 0.2006,
+    "DRAW": 0.2356,
+    "AWAY": 0.5638
+   },
+   "pinnacle_fair": null,
+   "best_price": {
+    "HOME": {
+     "odds": 5.0,
+     "bookmaker": "Unibetuk",
+     "fair_odds_consensus": 4.985,
+     "ev_vs_consensus": 0.003
+    },
+    "DRAW": {
+     "odds": 4.0,
+     "bookmaker": "Talksportbet",
+     "fair_odds_consensus": 4.244,
+     "ev_vs_consensus": -0.0576
+    },
+    "AWAY": {
+     "odds": 1.75,
+     "bookmaker": "Ladbrokes",
+     "fair_odds_consensus": 1.774,
+     "ev_vs_consensus": -0.0134
+    }
+   },
+   "median_overround": 0.0685,
+   "devig_method": "power, median across bookmakers",
+   "opening_consensus_fair": null,
+   "movement_pp": null
+  },
+  "main_total_line": "3",
+  "totals": {
+   "1.5": {
+    "bookmakers": 20,
+    "consensus_fair": {
+     "OVER": 0.8343,
+     "UNDER": 0.1657
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 1.2,
+      "bookmaker": "Unibetuk",
+      "fair_odds_consensus": 1.199,
+      "ev_vs_consensus": 0.0012
+     },
+     "UNDER": {
+      "odds": 5.5,
+      "bookmaker": "Skybet",
+      "fair_odds_consensus": 6.035,
+      "ev_vs_consensus": -0.0887
+     }
+    },
+    "median_overround": 0.0698,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   },
+   "2.5": {
+    "bookmakers": 20,
+    "consensus_fair": {
+     "OVER": 0.6093,
+     "UNDER": 0.3907
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 1.62,
+      "bookmaker": "SpreadEX",
+      "fair_odds_consensus": 1.641,
+      "ev_vs_consensus": -0.0129
+     },
+     "UNDER": {
+      "odds": 2.5,
+      "bookmaker": "William Hill",
+      "fair_odds_consensus": 2.56,
+      "ev_vs_consensus": -0.0232
+     }
+    },
+    "median_overround": 0.0706,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   },
+   "3": {
+    "bookmakers": 3,
+    "consensus_fair": {
+     "OVER": 0.4931,
+     "UNDER": 0.5069
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 1.95,
+      "bookmaker": "bet365",
+      "fair_odds_consensus": 2.028,
+      "ev_vs_consensus": -0.0385
+     },
+     "UNDER": {
+      "odds": 1.9,
+      "bookmaker": "bet365",
+      "fair_odds_consensus": 1.973,
+      "ev_vs_consensus": -0.0369
+     }
+    },
+    "median_overround": 0.0695,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   },
+   "3.5": {
+    "bookmakers": 20,
+    "consensus_fair": {
+     "OVER": 0.378,
+     "UNDER": 0.622
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 2.6,
+      "bookmaker": "Betfair",
+      "fair_odds_consensus": 2.646,
+      "ev_vs_consensus": -0.0172
+     },
+     "UNDER": {
+      "odds": 1.6,
+      "bookmaker": "William Hill",
+      "fair_odds_consensus": 1.608,
+      "ev_vs_consensus": -0.0048
+     }
+    },
+    "median_overround": 0.071,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   }
+  }
+ },
+ "movement_since_scan_pp": {
+  "HOME": -0.35,
+  "DRAW": 0.19,
+  "AWAY": 0.16
+ },
+ "gaps": [],
+ "decision_authority": "AI_REVIEWER_ONLY",
+ "production_decision": null
+}
