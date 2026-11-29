@@ -1,0 +1,209 @@
+{
+ "schema_version": "1.0",
+ "engine_version": "evidence-v1.2",
+ "generated_at": "2026-11-29T06:28:48.106244+00:00",
+ "match": {
+  "match_id": "tbeuicug",
+  "home": "Gil Vicente",
+  "away": "Estoril",
+  "kickoff": "2026-11-29T18:00:00Z",
+  "competition": "Liga Portugal",
+  "category": "Portugal"
+ },
+ "stage": "PRE",
+ "integrity": {
+  "sources": [
+   "flashscore",
+   "flashscore:odds",
+   "open-meteo"
+  ],
+  "stale_sources": [],
+  "league_coverage": 1.0,
+  "flags": []
+ },
+ "source_evidence": [
+  {
+   "source": "flashscore",
+   "observed_at": "2026-11-29T06:28:40.005092+00:00",
+   "fresh": true
+  },
+  {
+   "source": "open-meteo",
+   "observed_at": "2026-11-29T06:28:48.105933+00:00",
+   "fresh": true
+  },
+  {
+   "source": "flashscore:odds",
+   "observed_at": "2026-11-29T06:28:40.005092+00:00",
+   "fresh": true
+  }
+ ],
+ "models": {
+  "individual": {
+   "dixon_coles_xg": {
+    "HOME": 0.4569596671154625,
+    "DRAW": 0.27664553373286566,
+    "AWAY": 0.2663947991516718,
+    "BTTS_YES": 0.5285130329676456,
+    "OVER_2.5": 0.48280878570108976,
+    "UNDER_2.5": 0.5171912142989102,
+    "HOME_DNB": 0.631723018831417,
+    "AWAY_DNB": 0.368276981168583,
+    "1X": 0.7336052008483281,
+    "X2": 0.5430403328845375
+   },
+   "elo_season": {
+    "HOME": 0.5835185600139796,
+    "DRAW": 0.2054402756606235,
+    "AWAY": 0.21104116432539688
+   }
+  },
+  "ensemble": {
+   "1X": 0.7336052008483281,
+   "OVER_2.5": 0.48280878570108976,
+   "UNDER_2.5": 0.5171912142989102,
+   "DRAW": 0.24104290469674458,
+   "X2": 0.5430403328845375,
+   "BTTS_YES": 0.5285130329676456,
+   "AWAY_DNB": 0.368276981168583,
+   "AWAY": 0.23871798173853434,
+   "HOME_DNB": 0.631723018831417,
+   "HOME": 0.5202391135647211
+  },
+  "model_agreement": 0.7656
+ },
+ "market": {
+  "consensus_1x2": {},
+  "summary": {
+   "quote_count": 0,
+   "phases": [],
+   "1x2": null,
+   "totals": {}
+  },
+  "model_vs_market": []
+ },
+ "xi": {
+  "official_verified": false
+ },
+ "context": {
+  "pipeline_version": "DAILY_PIPELINE_V1.0",
+  "odds_geo": "GB",
+  "bookmakers": [],
+  "missing_players": {
+   "home": [
+    {
+     "player": "Marvin Gilbert",
+     "reason": "injury",
+     "likelihood": "About a week",
+     "market_value_eur": 4266084
+    },
+    {
+     "player": "Arthur Tchaptchet",
+     "reason": "injury",
+     "likelihood": "Day to day",
+     "market_value_eur": null
+    }
+   ],
+   "away": [
+    {
+     "player": "Ricard Sánchez",
+     "reason": "suspension",
+     "likelihood": "Late November 2026",
+     "market_value_eur": 1650066
+    },
+    {
+     "player": "Samuel Amissah",
+     "reason": "suspension",
+     "likelihood": "Late November 2026",
+     "market_value_eur": null
+    },
+    {
+     "player": "Xeka",
+     "reason": "suspension",
+     "likelihood": "Late November 2026",
+     "market_value_eur": 487731
+    },
+    {
+     "player": "Fabrício Garcia",
+     "reason": "injury",
+     "likelihood": "Late November 2026",
+     "market_value_eur": 535482
+    },
+    {
+     "player": "Isra Salazar",
+     "reason": "injury",
+     "likelihood": "Day to day",
+     "market_value_eur": 544332
+    }
+   ]
+  },
+  "missing_players_source": "fotmob:5887684",
+  "xg": {
+   "home": {
+    "xg_for": 1.1283333333333332,
+    "xg_against": 1.0183333333333333,
+    "matches": 6,
+    "match_ids": [
+     "z1CUqtYP",
+     "nq8M98jd",
+     "Cns1phNp",
+     "rX6GkgVb",
+     "z3PvErW6",
+     "AaftdAAL"
+    ],
+    "source": "flashscore_match_statistics"
+   },
+   "away": {
+    "xg_for": 1.1766666666666667,
+    "xg_against": 1.8866666666666667,
+    "matches": 6,
+    "match_ids": [
+     "vBGNTTsS",
+     "G2tWkEaN",
+     "x6ri3RHl",
+     "OrdYcWu9",
+     "zorKqtLb",
+     "4IVSPoUP"
+    ],
+    "source": "flashscore_match_statistics"
+   }
+  },
+  "elo": {
+   "home": 1521.92,
+   "away": 1410.245,
+   "method": "season-only results, start 1500"
+  },
+  "weather": {
+   "ok": true,
+   "source": "open-meteo",
+   "scope": "city-level forecast at kickoff hour",
+   "city": "Barcelos",
+   "country": "Portugal",
+   "lat": 41.53174,
+   "lon": -8.61843,
+   "temperature_c": 12.2,
+   "precipitation_mm": 0.0,
+   "precipitation_probability_pct": 0,
+   "wind_kmh": 2.1,
+   "observed_at": "2026-11-29T06:28:48.105933+00:00"
+  },
+  "data_gaps": [
+   "ODDS_FAILED:HTTPError: HTTP Error 400: Bad Request",
+   "MISSING_PLAYERS_FAILED:HTTPError: HTTP Error 400: Bad Request"
+  ],
+  "data_present": {
+   "odds": false,
+   "opening_odds": false,
+   "absences": true,
+   "xg": true,
+   "elo": true,
+   "weather": true
+  },
+  "model_note": "Kaba modeller (xG ortalaması, sezon içi Elo). Bu model ailesi 2019-2026 geriye dönük testinde kapanış oranını yenemedi; model-piyasa farkı tek başına bahis gerekçesi değildir."
+ },
+ "decision_authority": "AI_REVIEWER_ONLY",
+ "production_decision": null,
+ "warnings": [],
+ "event": "PRE_EVIDENCE_INCOMPLETE",
+ "ledger_sha256": "a2afa9248dc8f704d7d69d59b564539bf7993345906073ad92ea8996aa4c0017"
+}
