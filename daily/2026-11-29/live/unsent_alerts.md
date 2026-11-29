@@ -345,3 +345,11 @@ _Uyarıdır, karar değildir._
 xG 1.09–0.23 · xGOT 1.02–0.44 · ceza sahası topla buluşma 6–3 · isabetli şut 3–2
 Karar için Claude'a yaz: `canlı bak 5868143`
 _Uyarıdır, karar değildir._
+
+---
+16:46 UTC
+⚡ *Canlı uyarı* — Fenerbahçe 0-0 Erzurumspor FK (45‎’‎)
+• Fenerbahçe baskın (xG 1.75–0.07) ama önde değil
+xG 1.75–0.07 · xGOT 1.72–0.00 · ceza sahası topla buluşma 29–2 · isabetli şut 4–0
+Karar için Claude'a yaz: `canlı bak 5904818`
+_Uyarıdır, karar değildir._
