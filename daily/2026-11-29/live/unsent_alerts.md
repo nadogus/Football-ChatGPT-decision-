@@ -99,3 +99,29 @@ xG 0.12–0.08 · xGOT — · ceza sahası topla buluşma 2–8 · isabetli şut
 Eksik veri: xgot
 Karar için Claude'a yaz: `canlı bak 5795534`
 _Uyarıdır, karar değildir._
+
+---
+14:44 UTC
+⚡ *Canlı uyarı* — Brighton & Hove Albion 0-1 Newcastle United (40‎’‎)
+• Açık maç: toplam xG 2.00, skor 0-1
+• Brighton & Hove Albion son ~15 dk'da +0.92 xG üretti
+xG 1.07–0.93 · xGOT 0.55–0.81 · ceza sahası topla buluşma 15–9 · isabetli şut 2–2
+Karar için Claude'a yaz: `canlı bak 5795526`
+_Uyarıdır, karar değildir._
+
+---
+14:44 UTC
+⚡ *Canlı uyarı* — Fulham 1-1 AFC Bournemouth (39‎’‎)
+• Fulham son ~15 dk'da +0.81 xG üretti
+• AFC Bournemouth son ~15 dk'da +0.94 xG üretti
+xG 0.85–0.94 · xGOT 0.79–1.06 · ceza sahası topla buluşma 8–5 · isabetli şut 1–2
+Karar için Claude'a yaz: `canlı bak 5795529`
+_Uyarıdır, karar değildir._
+
+---
+14:44 UTC
+⚡ *Canlı uyarı* — Sunderland 0-1 Tottenham Hotspur (40‎’‎)
+• Sunderland kırmızı kart gördü (1)
+xG 0.15–0.53 · xGOT 0.00–0.90 · ceza sahası topla buluşma 2–15 · isabetli şut 0–1
+Karar için Claude'a yaz: `canlı bak 5795534`
+_Uyarıdır, karar değildir._
