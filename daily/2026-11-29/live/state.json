@@ -36,16 +36,6 @@
  "alerts": {},
  "errors": [
   {
-   "t": "2026-11-29T15:32:18.725744+00:00",
-   "fotmob_id": "5795534",
-   "reason": "ALERT_NOT_SENT"
-  },
-  {
-   "t": "2026-11-29T15:32:18.725744+00:00",
-   "fotmob_id": "5868143",
-   "reason": "ALERT_NOT_SENT"
-  },
-  {
    "t": "2026-11-29T15:58:46.232648+00:00",
    "match": "YZSa8McK",
    "reason": "LOW_MATCH_SCORE"
@@ -282,6 +272,16 @@
   },
   {
    "t": "2026-11-29T20:21:00.912689+00:00",
+   "fotmob_id": "5749762",
+   "reason": "ALERT_NOT_SENT"
+  },
+  {
+   "t": "2026-11-29T20:26:00.869113+00:00",
+   "fotmob_id": "5781818",
+   "reason": "ALERT_NOT_SENT"
+  },
+  {
+   "t": "2026-11-29T20:26:00.869113+00:00",
    "fotmob_id": "5749762",
    "reason": "ALERT_NOT_SENT"
   }
