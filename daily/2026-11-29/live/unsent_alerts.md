@@ -674,3 +674,11 @@ _Uyarıdır, karar değildir._
 xG 0.90–0.60 · xGOT 1.09–0.21 · ceza sahası topla buluşma 27–3 · isabetli şut 6–1
 Karar için Claude'a yaz: `canlı bak 5749762`
 _Uyarıdır, karar değildir._
+
+---
+21:18 UTC
+⚡ *Canlı uyarı* — Como 2-0 Juventus (75‎’‎)
+• Juventus kırmızı kart gördü (1)
+xG 0.94–0.60 · xGOT 1.09–0.21 · ceza sahası topla buluşma 28–3 · isabetli şut 6–1
+Karar için Claude'a yaz: `canlı bak 5749762`
+_Uyarıdır, karar değildir._
