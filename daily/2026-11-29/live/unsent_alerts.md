@@ -461,3 +461,19 @@ _Uyarıdır, karar değildir._
 xG 0.80–0.87 · xGOT 0.66–0.82 · ceza sahası topla buluşma 15–16 · isabetli şut 3–6
 Karar için Claude'a yaz: `canlı bak 5881237`
 _Uyarıdır, karar değildir._
+
+---
+18:18 UTC
+⚡ *Canlı uyarı* — Hoffenheim 0-4 Augsburg (82‎’‎)
+• Hoffenheim kırmızı kart gördü (1)
+xG 1.22–2.05 · xGOT 0.68–0.89 · ceza sahası topla buluşma 30–30 · isabetli şut 4–8
+Karar için Claude'a yaz: `canlı bak 5881237`
+_Uyarıdır, karar değildir._
+
+---
+18:18 UTC
+⚡ *Canlı uyarı* — Roma 3-0 Monza (57‎’‎)
+• Roma son ~15 dk'da +0.95 xG üretti
+xG 2.27–0.42 · xGOT 2.06–0.03 · ceza sahası topla buluşma 16–8 · isabetli şut 5–1
+Karar için Claude'a yaz: `canlı bak 5749760`
+_Uyarıdır, karar değildir._
