@@ -1,0 +1,972 @@
+{
+ "event": "POST_XI_EVIDENCE",
+ "watch_version": "XI_WATCH_V1.0",
+ "observed_at": "2026-11-29T13:40:16.226872+00:00",
+ "minutes_before_kickoff": 49.72955213333333,
+ "match": {
+  "match_id": "UmXt71lR",
+  "home": "Freiburg",
+  "away": "RB Leipzig",
+  "kickoff": "2026-11-29T14:30:00Z",
+  "competition": "Bundesliga",
+  "category": "Germany"
+ },
+ "xi": {
+  "official": true,
+  "source": "espn",
+  "home": {
+   "formation": "4-2-3-1",
+   "group": "ESPN starters",
+   "starters": [
+    {
+     "id": "espn:338852",
+     "name": "Mio Backhaus",
+     "number": "1",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:219316",
+     "name": "Philipp Lienhart",
+     "number": "3",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:170209",
+     "name": "Matthias Ginter",
+     "number": "28",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:364596",
+     "name": "Philipp Treu",
+     "number": "29",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:171701",
+     "name": "Lukas Kübler",
+     "number": "17",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:303031",
+     "name": "Yuito Suzuki",
+     "number": "14",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:337079",
+     "name": "Yannick Engelhardt",
+     "number": "16",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:214203",
+     "name": "Maximilian Eggestein",
+     "number": "8",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:310883",
+     "name": "Igor Matanovic",
+     "number": "31",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:346619",
+     "name": "Derry Scherhant",
+     "number": "7",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:231190",
+     "name": "Niklas Beste",
+     "number": "19",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "other_groups": []
+  },
+  "away": {
+   "formation": "4-2-3-1",
+   "group": "ESPN starters",
+   "starters": [
+    {
+     "id": "espn:277377",
+     "name": "Maarten Vandevoordt",
+     "number": "26",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:162162",
+     "name": "Willi Orbán",
+     "number": "4",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:249548",
+     "name": "David Raum",
+     "number": "22",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:220711",
+     "name": "Benjamin Henrichs",
+     "number": "39",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:318316",
+     "name": "Maxime Estève",
+     "number": "3",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:323807",
+     "name": "Neil El Aynaoui",
+     "number": "21",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:330233",
+     "name": "Ezechiel Banzuzi",
+     "number": "6",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:319368",
+     "name": "Antonio Nusa",
+     "number": "7",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:357683",
+     "name": "Brajan Gruda",
+     "number": "10",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:222176",
+     "name": "Christopher Nkunku",
+     "number": "28",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:324766",
+     "name": "Rômulo",
+     "number": "40",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "other_groups": []
+  },
+  "reason": "OFFICIAL_11_PLUS_11_ESPN"
+ },
+ "validation": {
+  "validated": false,
+  "reason": "NO_SECOND_SOURCE(fotmob:predicted)"
+ },
+ "previous": {
+  "home": {
+   "match_id": "espn:401884728",
+   "date": "2026-11-21T14:30:00+00:00",
+   "competition": "ger.1",
+   "opponent": "SV Elversberg",
+   "starters": [
+    {
+     "id": "espn:338852",
+     "name": "Mio Backhaus",
+     "number": "1",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:219316",
+     "name": "Philipp Lienhart",
+     "number": "3",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:170209",
+     "name": "Matthias Ginter",
+     "number": "28",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:367558",
+     "name": "Jordy Makengo",
+     "number": "33",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:364596",
+     "name": "Philipp Treu",
+     "number": "29",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:238525",
+     "name": "Lucas Höler",
+     "number": "9",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:337079",
+     "name": "Yannick Engelhardt",
+     "number": "16",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:214203",
+     "name": "Maximilian Eggestein",
+     "number": "8",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:310883",
+     "name": "Igor Matanovic",
+     "number": "31",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:346619",
+     "name": "Derry Scherhant",
+     "number": "7",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:231190",
+     "name": "Niklas Beste",
+     "number": "19",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "formation": "4-2-3-1"
+  },
+  "away": {
+   "match_id": "espn:401884732",
+   "date": "2026-11-21T14:30:00+00:00",
+   "competition": "ger.1",
+   "opponent": "1. FC Union Berlin",
+   "starters": [
+    {
+     "id": "espn:277377",
+     "name": "Maarten Vandevoordt",
+     "number": "26",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:319100",
+     "name": "Castello Lukeba",
+     "number": "23",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:162162",
+     "name": "Willi Orbán",
+     "number": "4",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:249548",
+     "name": "David Raum",
+     "number": "22",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:258963",
+     "name": "Ridle Baku",
+     "number": "17",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:274897",
+     "name": "Christoph Baumgartner",
+     "number": "14",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:330233",
+     "name": "Ezechiel Banzuzi",
+     "number": "6",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:323807",
+     "name": "Neil El Aynaoui",
+     "number": "21",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:324766",
+     "name": "Rômulo",
+     "number": "40",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:319368",
+     "name": "Antonio Nusa",
+     "number": "7",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:357683",
+     "name": "Brajan Gruda",
+     "number": "10",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "formation": "4-2-3-1"
+  }
+ },
+ "changes": {
+  "home": {
+   "count": 2,
+   "out": [
+    "Jordy Makengo",
+    "Lucas Höler"
+   ],
+   "in": [
+    "Lukas Kübler",
+    "Yuito Suzuki"
+   ],
+   "goalkeeper_changed": false,
+   "goalkeeper": "Mio Backhaus",
+   "previous_goalkeeper": "Mio Backhaus"
+  },
+  "away": {
+   "count": 3,
+   "out": [
+    "Castello Lukeba",
+    "Ridle Baku",
+    "Christoph Baumgartner"
+   ],
+   "in": [
+    "Benjamin Henrichs",
+    "Maxime Estève",
+    "Christopher Nkunku"
+   ],
+   "goalkeeper_changed": false,
+   "goalkeeper": "Maarten Vandevoordt",
+   "previous_goalkeeper": "Maarten Vandevoordt"
+  }
+ },
+ "player_impact": {
+  "version": "PLAYER_IMPACT_V1.0",
+  "home": {
+   "status": "OK",
+   "history_matches": 10,
+   "out": [
+    {
+     "name": "Jordy Makengo",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 5,
+       "minutes": 383,
+       "minutes_per_match": 76.6,
+       "per90": {
+        "xg": 0.01,
+        "xa": 0.12,
+        "shots": 0.47,
+        "key_passes": 1.17
+       },
+       "attack_share": 0.042
+      },
+      "10": {
+       "matches_in_data": 10,
+       "appearances": 9,
+       "minutes": 656,
+       "minutes_per_match": 65.6,
+       "per90": {
+        "xg": 0.02,
+        "xa": 0.12,
+        "shots": 0.41,
+        "key_passes": 0.82
+       },
+       "attack_share": 0.036
+      }
+     }
+    },
+    {
+     "name": "Lucas Höler",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 4,
+       "minutes": 143,
+       "minutes_per_match": 28.6,
+       "per90": {
+        "xg": 0.34,
+        "xa": 0.03,
+        "shots": 2.52,
+        "key_passes": 0.0
+       },
+       "attack_share": 0.044
+      },
+      "10": {
+       "matches_in_data": 10,
+       "appearances": 8,
+       "minutes": 329,
+       "minutes_per_match": 32.9,
+       "per90": {
+        "xg": 0.39,
+        "xa": 0.04,
+        "shots": 3.56,
+        "key_passes": 0.27
+       },
+       "attack_share": 0.056
+      }
+     }
+    }
+   ],
+   "in": [
+    {
+     "name": "Lukas Kübler",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 4,
+       "minutes": 258,
+       "minutes_per_match": 51.6,
+       "per90": {
+        "xg": 0.14,
+        "xa": 0.01,
+        "shots": 0.7,
+        "key_passes": 0.35
+       },
+       "attack_share": 0.033
+      },
+      "10": {
+       "matches_in_data": 10,
+       "appearances": 8,
+       "minutes": 509,
+       "minutes_per_match": 50.9,
+       "per90": {
+        "xg": 0.36,
+        "xa": 0.08,
+        "shots": 1.94,
+        "key_passes": 0.53
+       },
+       "attack_share": 0.091
+      }
+     }
+    },
+    {
+     "name": "Yuito Suzuki",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 5,
+       "minutes": 263,
+       "minutes_per_match": 52.6,
+       "per90": {
+        "xg": 0.24,
+        "xa": 0.18,
+        "shots": 1.71,
+        "key_passes": 1.03
+       },
+       "attack_share": 0.094
+      },
+      "10": {
+       "matches_in_data": 10,
+       "appearances": 9,
+       "minutes": 556,
+       "minutes_per_match": 55.6,
+       "per90": {
+        "xg": 0.13,
+        "xa": 0.2,
+        "shots": 1.13,
+        "key_passes": 1.13
+       },
+       "attack_share": 0.073
+      }
+     }
+    }
+   ],
+   "replacement_gap": [
+    {
+     "out": "Jordy Makengo",
+     "in": "Lukas Kübler",
+     "delta_per90": {
+      "xg": 0.34,
+      "xa": -0.04,
+      "shots": 1.53,
+      "key_passes": -0.29
+     },
+     "attack_share_delta": 0.055
+    },
+    {
+     "out": "Lucas Höler",
+     "in": "Yuito Suzuki",
+     "delta_per90": {
+      "xg": -0.26,
+      "xa": 0.16,
+      "shots": -2.43,
+      "key_passes": 0.86
+     },
+     "attack_share_delta": 0.017
+    }
+   ]
+  },
+  "away": {
+   "status": "OK",
+   "history_matches": 9,
+   "out": [
+    {
+     "name": "Castello Lukeba",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 4,
+       "minutes": 347,
+       "minutes_per_match": 69.4,
+       "per90": {
+        "xg": 0.0,
+        "xa": 0.04,
+        "shots": 0.0,
+        "key_passes": 0.26
+       },
+       "attack_share": 0.007
+      },
+      "10": {
+       "matches_in_data": 9,
+       "appearances": 7,
+       "minutes": 617,
+       "minutes_per_match": 68.6,
+       "per90": {
+        "xg": 0.0,
+        "xa": 0.03,
+        "shots": 0.0,
+        "key_passes": 0.15
+       },
+       "attack_share": 0.005
+      }
+     }
+    },
+    {
+     "name": "Ridle Baku",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 5,
+       "minutes": 333,
+       "minutes_per_match": 66.6,
+       "per90": {
+        "xg": 0.28,
+        "xa": 0.25,
+        "shots": 2.97,
+        "key_passes": 1.08
+       },
+       "attack_share": 0.082
+      },
+      "10": {
+       "matches_in_data": 9,
+       "appearances": 7,
+       "minutes": 485,
+       "minutes_per_match": 53.9,
+       "per90": {
+        "xg": 0.2,
+        "xa": 0.22,
+        "shots": 2.41,
+        "key_passes": 0.93
+       },
+       "attack_share": 0.061
+      }
+     }
+    },
+    {
+     "name": "Christoph Baumgartner",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 5,
+       "minutes": 236,
+       "minutes_per_match": 47.2,
+       "per90": {
+        "xg": 0.31,
+        "xa": 0.05,
+        "shots": 2.67,
+        "key_passes": 0.76
+       },
+       "attack_share": 0.04
+      },
+      "10": {
+       "matches_in_data": 9,
+       "appearances": 8,
+       "minutes": 294,
+       "minutes_per_match": 32.7,
+       "per90": {
+        "xg": 0.97,
+        "xa": 0.07,
+        "shots": 3.67,
+        "key_passes": 0.92
+       },
+       "attack_share": 0.09
+      }
+     }
+    }
+   ],
+   "in": [
+    {
+     "name": "Benjamin Henrichs",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 3,
+       "minutes": 117,
+       "minutes_per_match": 23.4,
+       "per90": {
+        "xg": 0.06,
+        "xa": 0.04,
+        "shots": 2.31,
+        "key_passes": 0.0
+       },
+       "attack_share": 0.005
+      },
+      "10": {
+       "matches_in_data": 9,
+       "appearances": 6,
+       "minutes": 241,
+       "minutes_per_match": 26.8,
+       "per90": {
+        "xg": 0.03,
+        "xa": 0.05,
+        "shots": 1.12,
+        "key_passes": 0.37
+       },
+       "attack_share": 0.006
+      }
+     }
+    },
+    {
+     "name": "Maxime Estève",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 2,
+       "minutes": 81,
+       "minutes_per_match": 16.2,
+       "per90": {
+        "xg": 0.0,
+        "xa": 0.01,
+        "shots": 0.0,
+        "key_passes": 1.11
+       },
+       "attack_share": 0.0
+      },
+      "10": {
+       "matches_in_data": 9,
+       "appearances": 3,
+       "minutes": 171,
+       "minutes_per_match": 19.0,
+       "per90": {
+        "xg": 0.14,
+        "xa": 0.08,
+        "shots": 0.53,
+        "key_passes": 1.05
+       },
+       "attack_share": 0.011
+      }
+     }
+    },
+    {
+     "name": "Christopher Nkunku",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 4,
+       "minutes": 178,
+       "minutes_per_match": 35.6,
+       "per90": {
+        "xg": 0.5,
+        "xa": 0.8,
+        "shots": 3.54,
+        "key_passes": 3.54
+       },
+       "attack_share": 0.108
+      },
+      "10": {
+       "matches_in_data": 9,
+       "appearances": 6,
+       "minutes": 301,
+       "minutes_per_match": 33.4,
+       "per90": {
+        "xg": 0.41,
+        "xa": 0.48,
+        "shots": 2.39,
+        "key_passes": 2.39
+       },
+       "attack_share": 0.08
+      }
+     }
+    }
+   ],
+   "replacement_gap": [
+    {
+     "out": "Castello Lukeba",
+     "in": "Benjamin Henrichs",
+     "delta_per90": {
+      "xg": 0.03,
+      "xa": 0.02,
+      "shots": 1.12,
+      "key_passes": 0.22
+     },
+     "attack_share_delta": 0.001
+    },
+    {
+     "out": "Ridle Baku",
+     "in": "Maxime Estève",
+     "delta_per90": {
+      "xg": -0.06,
+      "xa": -0.14,
+      "shots": -1.88,
+      "key_passes": 0.12
+     },
+     "attack_share_delta": -0.05
+    },
+    {
+     "out": "Christoph Baumgartner",
+     "in": "Christopher Nkunku",
+     "delta_per90": {
+      "xg": -0.56,
+      "xa": 0.41,
+      "shots": -1.28,
+      "key_passes": 1.47
+     },
+     "attack_share_delta": -0.01
+    }
+   ]
+  }
+ },
+ "missing_players": {
+  "home": [
+   {
+    "player": "Florent Muslija",
+    "reason": "injury",
+    "likelihood": "Late December 2026",
+    "market_value_eur": 1182180
+   }
+  ],
+  "away": [
+   {
+    "player": "Castello Lukeba",
+    "reason": "injury",
+    "likelihood": "About 1-2 weeks",
+    "market_value_eur": 58018288
+   },
+   {
+    "player": "Assan Ouédraogo",
+    "reason": "injury",
+    "likelihood": "Late December 2026",
+    "market_value_eur": 33493797
+   },
+   {
+    "player": "Marc Guiu",
+    "reason": "injury",
+    "likelihood": "A few weeks",
+    "market_value_eur": 15889266
+   }
+  ]
+ },
+ "market": {
+  "quote_count": 409,
+  "phases": [
+   "CURRENT"
+  ],
+  "1x2": {
+   "bookmakers": 20,
+   "consensus_fair": {
+    "HOME": 0.3684,
+    "DRAW": 0.2475,
+    "AWAY": 0.3841
+   },
+   "pinnacle_fair": null,
+   "best_price": {
+    "HOME": {
+     "odds": 2.63,
+     "bookmaker": "SpreadEX",
+     "fair_odds_consensus": 2.714,
+     "ev_vs_consensus": -0.0311
+    },
+    "DRAW": {
+     "odds": 3.8,
+     "bookmaker": "Ladbrokes",
+     "fair_odds_consensus": 4.04,
+     "ev_vs_consensus": -0.0595
+    },
+    "AWAY": {
+     "odds": 2.58,
+     "bookmaker": "10bet",
+     "fair_odds_consensus": 2.603,
+     "ev_vs_consensus": -0.009
+    }
+   },
+   "median_overround": 0.0653,
+   "devig_method": "power, median across bookmakers",
+   "opening_consensus_fair": null,
+   "movement_pp": null
+  },
+  "main_total_line": "3.25",
+  "totals": {
+   "1.5": {
+    "bookmakers": 20,
+    "consensus_fair": {
+     "OVER": 0.8647,
+     "UNDER": 0.1353
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 1.19,
+      "bookmaker": "Unibetuk",
+      "fair_odds_consensus": 1.156,
+      "ev_vs_consensus": 0.029
+     },
+     "UNDER": {
+      "odds": 6.0,
+      "bookmaker": "Skybet",
+      "fair_odds_consensus": 7.391,
+      "ev_vs_consensus": -0.1882
+     }
+    },
+    "median_overround": 0.0676,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   },
+   "2.5": {
+    "bookmakers": 20,
+    "consensus_fair": {
+     "OVER": 0.6548,
+     "UNDER": 0.3452
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 1.54,
+      "bookmaker": "Unibetuk",
+      "fair_odds_consensus": 1.527,
+      "ev_vs_consensus": 0.0084
+     },
+     "UNDER": {
+      "odds": 2.7,
+      "bookmaker": "Talksportbet",
+      "fair_odds_consensus": 2.897,
+      "ev_vs_consensus": -0.068
+     }
+    },
+    "median_overround": 0.0667,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   },
+   "3.25": {
+    "bookmakers": 3,
+    "consensus_fair": {
+     "OVER": 0.4779,
+     "UNDER": 0.5221
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 1.98,
+      "bookmaker": "bet365",
+      "fair_odds_consensus": 2.092,
+      "ev_vs_consensus": -0.0538
+     },
+     "UNDER": {
+      "odds": 1.88,
+      "bookmaker": "bet365",
+      "fair_odds_consensus": 1.915,
+      "ev_vs_consensus": -0.0185
+     }
+    },
+    "median_overround": 0.0684,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   },
+   "3.5": {
+    "bookmakers": 20,
+    "consensus_fair": {
+     "OVER": 0.4219,
+     "UNDER": 0.5781
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 2.25,
+      "bookmaker": "Unibetuk",
+      "fair_odds_consensus": 2.37,
+      "ev_vs_consensus": -0.0507
+     },
+     "UNDER": {
+      "odds": 1.73,
+      "bookmaker": "bet365",
+      "fair_odds_consensus": 1.73,
+      "ev_vs_consensus": 0.0001
+     }
+    },
+    "median_overround": 0.0649,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   }
+  }
+ },
+ "movement_since_scan_pp": {
+  "HOME": 0.4,
+  "DRAW": 0.0,
+  "AWAY": -0.39
+ },
+ "gaps": [
+  "XI_SINGLE_SOURCE:ESPN_ONLY",
+  "PLAYER_IMPACT_PARTIAL_HISTORY:away:9/10"
+ ],
+ "decision_authority": "AI_REVIEWER_ONLY",
+ "production_decision": null
+}
