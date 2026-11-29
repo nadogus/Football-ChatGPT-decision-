@@ -14,7 +14,8 @@
   "zqJdrTel": "5749766",
   "6TzEpJ5D": "5795526",
   "xWHw1vjf": "5795529",
-  "MayL0VeB": "5795534"
+  "MayL0VeB": "5795534",
+  "UmXt71lR": "5881235"
  },
  "alerts": {},
  "errors": [
@@ -55,6 +56,16 @@
   },
   {
    "t": "2026-11-29T14:24:27.903669+00:00",
+   "fotmob_id": "5795534",
+   "reason": "ALERT_NOT_SENT"
+  },
+  {
+   "t": "2026-11-29T14:29:28.334849+00:00",
+   "match": "YZSa8McK",
+   "reason": "LOW_MATCH_SCORE"
+  },
+  {
+   "t": "2026-11-29T14:29:28.334849+00:00",
    "fotmob_id": "5795534",
    "reason": "ALERT_NOT_SENT"
   }
