@@ -722,3 +722,11 @@ _Uyarıdır, karar değildir._
 xG 1.43–0.30 · xGOT 3.10–0.25 · ceza sahası topla buluşma 23–11 · isabetli şut 6–2
 Karar için Claude'a yaz: `canlı bak 5887687`
 _Uyarıdır, karar değildir._
+
+---
+22:06 UTC
+⚡ *Canlı uyarı* — FC Porto 2-0 Sporting CP (71‎’‎)
+• FC Porto son ~15 dk'da +0.71 xG üretti
+xG 1.70–0.48 · xGOT 3.10–0.36 · ceza sahası topla buluşma 25–14 · isabetli şut 6–3
+Karar için Claude'a yaz: `canlı bak 5887687`
+_Uyarıdır, karar değildir._
