@@ -544,3 +544,20 @@ _Uyarıdır, karar değildir._
 xG 0.60–1.76 · xGOT 0.94–1.62 · ceza sahası topla buluşma 7–15 · isabetli şut 2–4
 Karar için Claude'a yaz: `canlı bak 5881233`
 _Uyarıdır, karar değildir._
+
+---
+19:36 UTC
+⚡ *Canlı uyarı* — Gil Vicente 4-1 Estoril (79‎’‎)
+• Gil Vicente son ~15 dk'da +0.97 xG üretti
+xG 1.96–1.11 · xGOT 2.62–1.61 · ceza sahası topla buluşma 20–19 · isabetli şut 6–4
+Karar için Claude'a yaz: `canlı bak 5887684`
+_Uyarıdır, karar değildir._
+
+---
+19:36 UTC
+⚡ *Canlı uyarı* — Borussia Dortmund 1-0 Bayer Leverkusen (47‎’‎)
+• Bayer Leverkusen baskın (xG 1.76–0.60) ama önde değil
+• Açık maç: toplam xG 2.36, skor 1-0
+xG 0.60–1.76 · xGOT 0.94–1.62 · ceza sahası topla buluşma 7–15 · isabetli şut 2–4
+Karar için Claude'a yaz: `canlı bak 5881233`
+_Uyarıdır, karar değildir._
