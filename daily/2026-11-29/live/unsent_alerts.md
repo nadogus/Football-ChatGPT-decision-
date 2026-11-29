@@ -698,3 +698,19 @@ _Uyarıdır, karar değildir._
 xG 0.94–0.60 · xGOT 1.09–0.21 · ceza sahası topla buluşma 32–3 · isabetli şut 6–1
 Karar için Claude'a yaz: `canlı bak 5749762`
 _Uyarıdır, karar değildir._
+
+---
+21:28 UTC
+⚡ *Canlı uyarı* — Lyon 1-2 Monaco (84‎’‎)
+• Monaco son ~15 dk'da +1.12 xG üretti
+xG 0.85–1.69 · xGOT 0.89–1.52 · ceza sahası topla buluşma 23–23 · isabetli şut 2–5
+Karar için Claude'a yaz: `canlı bak 5803005`
+_Uyarıdır, karar değildir._
+
+---
+21:28 UTC
+⚡ *Canlı uyarı* — Como 3-0 Juventus (85‎’‎)
+• Juventus kırmızı kart gördü (1)
+xG 0.98–0.76 · xGOT 1.66–0.21 · ceza sahası topla buluşma 33–6 · isabetli şut 7–1
+Karar için Claude'a yaz: `canlı bak 5749762`
+_Uyarıdır, karar değildir._
