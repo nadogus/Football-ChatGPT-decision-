@@ -1,0 +1,356 @@
+{
+ "event": "POST_XI_EVIDENCE",
+ "watch_version": "XI_WATCH_V1.0",
+ "observed_at": "2026-11-29T17:11:04.742493+00:00",
+ "minutes_before_kickoff": 48.92095844999999,
+ "match": {
+  "match_id": "tbeuicug",
+  "home": "Gil Vicente",
+  "away": "Estoril",
+  "kickoff": "2026-11-29T18:00:00Z",
+  "competition": "Liga Portugal",
+  "category": "Portugal"
+ },
+ "xi": {
+  "official": true,
+  "source": "espn",
+  "home": {
+   "formation": "4-2-3-1",
+   "group": "ESPN starters",
+   "starters": [
+    {
+     "id": "espn:266667",
+     "name": "Lucão",
+     "number": "30",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:183070",
+     "name": "Buatu",
+     "number": "39",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:354375",
+     "name": "Antonio Espigares",
+     "number": "3",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:402224",
+     "name": "David Moreira",
+     "number": "45",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:169400",
+     "name": "Ricardo Esgaio",
+     "number": "47",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:332042",
+     "name": "Santi García",
+     "number": "10",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:364640",
+     "name": "Diogo Prioste",
+     "number": "86",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:3100746",
+     "name": "Andreas Lausen",
+     "number": "12",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:382870",
+     "name": "Walace França",
+     "number": "9",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:405552",
+     "name": "Gil Martins",
+     "number": "20",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:172285",
+     "name": "Murilo",
+     "number": "77",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "other_groups": []
+  },
+  "away": {
+   "formation": "3-4-2-1",
+   "group": "ESPN starters",
+   "starters": [
+    {
+     "id": "espn:309597",
+     "name": "Martin Turk",
+     "number": "16",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:294295",
+     "name": "Antef Tsoungui",
+     "number": "5",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:316645",
+     "name": "Stelios Andreou",
+     "number": "25",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:238901",
+     "name": "Ferro",
+     "number": "4",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:243734",
+     "name": "Jordan Holsgrove",
+     "number": "10",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:332827",
+     "name": "Milan Robin",
+     "number": "44",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:185343",
+     "name": "João Carvalho",
+     "number": "12",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:373605",
+     "name": "Pedro Carvalho",
+     "number": "22",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:272488",
+     "name": "Yanis Begraoui",
+     "number": "14",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:379981",
+     "name": "André Lacximicant",
+     "number": "7",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:245913",
+     "name": "Rafik Guitane",
+     "number": "99",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "other_groups": []
+  },
+  "reason": "OFFICIAL_11_PLUS_11_ESPN"
+ },
+ "validation": {
+  "validated": false,
+  "reason": "NO_SECOND_SOURCE(fotmob:predicted)"
+ },
+ "previous": {
+  "home": {
+   "match_id": "espn:401885396",
+   "date": "2026-11-08T15:30:00+00:00",
+   "competition": "por.1",
+   "opponent": "Santa Clara",
+   "starters": [
+    {
+     "id": "espn:266667",
+     "name": "Lucão",
+     "number": "30",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:183070",
+     "name": "Buatu",
+     "number": "39",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:354375",
+     "name": "Antonio Espigares",
+     "number": "3",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:402224",
+     "name": "David Moreira",
+     "number": "45",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:169400",
+     "name": "Ricardo Esgaio",
+     "number": "47",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:332042",
+     "name": "Santi García",
+     "number": "10",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:364640",
+     "name": "Diogo Prioste",
+     "number": "86",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:3100746",
+     "name": "Andreas Lausen",
+     "number": "12",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:382870",
+     "name": "Walace França",
+     "number": "9",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:405552",
+     "name": "Gil Martins",
+     "number": "20",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:172285",
+     "name": "Murilo",
+     "number": "77",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "formation": "4-2-3-1"
+  },
+  "away": null
+ },
+ "changes": {
+  "home": {
+   "count": 0,
+   "out": [],
+   "in": [],
+   "goalkeeper_changed": false,
+   "goalkeeper": "Lucão",
+   "previous_goalkeeper": "Lucão"
+  },
+  "away": null
+ },
+ "player_impact": {
+  "version": "PLAYER_IMPACT_V1.0",
+  "home": {
+   "status": "KADRO_FARKI_YOK"
+  },
+  "away": {
+   "status": "ONCEKI_KADRO_YOK"
+  }
+ },
+ "missing_players": {
+  "home": [
+   {
+    "player": "Marvin Gilbert",
+    "reason": "injury",
+    "likelihood": "About a week",
+    "market_value_eur": 4266084
+   },
+   {
+    "player": "Arthur Tchaptchet",
+    "reason": "injury",
+    "likelihood": "Day to day",
+    "market_value_eur": null
+   }
+  ],
+  "away": [
+   {
+    "player": "Ricard Sánchez",
+    "reason": "suspension",
+    "likelihood": "Late November 2026",
+    "market_value_eur": 1650066
+   },
+   {
+    "player": "Samuel Amissah",
+    "reason": "suspension",
+    "likelihood": "Late November 2026",
+    "market_value_eur": null
+   },
+   {
+    "player": "Xeka",
+    "reason": "suspension",
+    "likelihood": "Late November 2026",
+    "market_value_eur": 487731
+   },
+   {
+    "player": "Fabrício Garcia",
+    "reason": "injury",
+    "likelihood": "Late November 2026",
+    "market_value_eur": 535482
+   },
+   {
+    "player": "Isra Salazar",
+    "reason": "injury",
+    "likelihood": "Day to day",
+    "market_value_eur": 544332
+   }
+  ]
+ },
+ "market": {},
+ "movement_since_scan_pp": null,
+ "gaps": [
+  "XI_SINGLE_SOURCE:ESPN_ONLY",
+  "PREVIOUS_XI_UNAVAILABLE:away"
+ ],
+ "decision_authority": "AI_REVIEWER_ONLY",
+ "production_decision": null
+}
