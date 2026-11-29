@@ -9,7 +9,12 @@
   "dKMBGcqg": "5868150",
   "IwaNatU9": "5904813",
   "UXr9QUnJ": "5781817",
-  "MRVflYvQ": "5781814"
+  "MRVflYvQ": "5781814",
+  "4hQFsQXR": "5803001",
+  "zqJdrTel": "5749766",
+  "6TzEpJ5D": "5795526",
+  "xWHw1vjf": "5795529",
+  "MayL0VeB": "5795534"
  },
  "alerts": {},
  "errors": [
@@ -41,6 +46,16 @@
   {
    "t": "2026-11-29T12:36:07.779743+00:00",
    "fotmob_id": "5781821",
+   "reason": "ALERT_NOT_SENT"
+  },
+  {
+   "t": "2026-11-29T14:24:27.903669+00:00",
+   "match": "YZSa8McK",
+   "reason": "LOW_MATCH_SCORE"
+  },
+  {
+   "t": "2026-11-29T14:24:27.903669+00:00",
+   "fotmob_id": "5795534",
    "reason": "ALERT_NOT_SENT"
   }
  ]

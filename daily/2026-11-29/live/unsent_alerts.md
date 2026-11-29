@@ -46,3 +46,12 @@ _Uyarıdır, karar değildir._
 xG 0.99–1.73 · xGOT 0.94–2.69 · ceza sahası topla buluşma 12–11 · isabetli şut 8–5
 Karar için Claude'a yaz: `canlı bak 5781821`
 _Uyarıdır, karar değildir._
+
+---
+14:24 UTC
+⚡ *Canlı uyarı* — Sunderland 0-0 Tottenham Hotspur (20‎’‎)
+• Sunderland kırmızı kart gördü (1)
+xG 0.06–0.00 · xGOT — · ceza sahası topla buluşma 1–4 · isabetli şut 0–0
+Eksik veri: xgot
+Karar için Claude'a yaz: `canlı bak 5795534`
+_Uyarıdır, karar değildir._
