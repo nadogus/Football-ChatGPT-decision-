@@ -19,15 +19,11 @@
   "dEwgPLWO": "5811818",
   "OGoFowpJ": "5868143",
   "0zQYtjXa": "5781813",
-  "E1d2CJDF": "5904818"
+  "E1d2CJDF": "5904818",
+  "vPHYnL97": "5803008"
  },
  "alerts": {},
  "errors": [
-  {
-   "t": "2026-11-29T11:44:28.404453+00:00",
-   "fotmob_id": "5904817",
-   "reason": "ALERT_NOT_SENT"
-  },
   {
    "t": "2026-11-29T12:36:07.779743+00:00",
    "fotmob_id": "5781821",
@@ -270,6 +266,11 @@
   },
   {
    "t": "2026-11-29T16:08:45.790652+00:00",
+   "match": "YZSa8McK",
+   "reason": "LOW_MATCH_SCORE"
+  },
+  {
+   "t": "2026-11-29T16:13:46.071958+00:00",
    "match": "YZSa8McK",
    "reason": "LOW_MATCH_SCORE"
   }
