@@ -38,3 +38,11 @@ _Uyarıdır, karar değildir._
 xG 0.06–2.24 · xGOT 0.00–1.28 · ceza sahası topla buluşma 6–18 · isabetli şut 0–2
 Karar için Claude'a yaz: `canlı bak 5904817`
 _Uyarıdır, karar değildir._
+
+---
+12:36 UTC
+⚡ *Canlı uyarı* — ADO Den Haag 2-4 FC Utrecht (60‎’‎)
+• FC Utrecht son ~15 dk'da +1.23 xG üretti
+xG 0.99–1.73 · xGOT 0.94–2.69 · ceza sahası topla buluşma 12–11 · isabetli şut 8–5
+Karar için Claude'a yaz: `canlı bak 5781821`
+_Uyarıdır, karar değildir._
