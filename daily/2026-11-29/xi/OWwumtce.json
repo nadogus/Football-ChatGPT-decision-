@@ -1,0 +1,989 @@
+{
+ "event": "POST_XI_EVIDENCE",
+ "watch_version": "XI_WATCH_V1.0",
+ "observed_at": "2026-11-29T17:36:30.870000+00:00",
+ "minutes_before_kickoff": 53.4855,
+ "match": {
+  "match_id": "OWwumtce",
+  "home": "Dortmund",
+  "away": "Bayer Leverkusen",
+  "kickoff": "2026-11-29T18:30:00Z",
+  "competition": "Bundesliga",
+  "category": "Germany"
+ },
+ "xi": {
+  "official": true,
+  "source": "espn",
+  "home": {
+   "formation": "4-3-3",
+   "group": "ESPN starters",
+   "starters": [
+    {
+     "id": "espn:238544",
+     "name": "Gregor Kobel",
+     "number": "1",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:286828",
+     "name": "Nico Schlotterbeck",
+     "number": "4",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:220714",
+     "name": "Waldemar Anton",
+     "number": "3",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:310709",
+     "name": "Daniel Svensson",
+     "number": "24",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:371500",
+     "name": "Kouakou Gadou",
+     "number": "22",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:240912",
+     "name": "Joey Veerman",
+     "number": "25",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:281122",
+     "name": "Felix Nmecha",
+     "number": "8",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:324820",
+     "name": "Jobe Bellingham",
+     "number": "7",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:186381",
+     "name": "Serhou Guirassy",
+     "number": "9",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:290639",
+     "name": "Maximilian Beier",
+     "number": "14",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:357801",
+     "name": "Konstantinos Karetsas",
+     "number": "19",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "other_groups": []
+  },
+  "away": {
+   "formation": "4-2-3-1",
+   "group": "ESPN starters",
+   "starters": [
+    {
+     "id": "espn:177821",
+     "name": "Mark Flekken",
+     "number": "1",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:290044",
+     "name": "Miguel Gutiérrez",
+     "number": "3",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:298524",
+     "name": "Jarell Quansah",
+     "number": "4",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:249663",
+     "name": "Facundo Medina",
+     "number": "2",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:257287",
+     "name": "Edmond Tapsoba",
+     "number": "12",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:219294",
+     "name": "Aleix García",
+     "number": "24",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:361212",
+     "name": "Ibrahim Maza",
+     "number": "30",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:361258",
+     "name": "Afonso Moreira",
+     "number": "9",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:364080",
+     "name": "Ezequiel Fernández",
+     "number": "6",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:263134",
+     "name": "Nathan Tella",
+     "number": "23",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:212330",
+     "name": "Patrik Schick",
+     "number": "14",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "other_groups": []
+  },
+  "reason": "OFFICIAL_11_PLUS_11_ESPN"
+ },
+ "validation": {
+  "validated": true,
+  "matched_share": 1.0,
+  "espn_count": 22,
+  "reason": "FOTMOB_AGREES"
+ },
+ "previous": {
+  "home": {
+   "match_id": "espn:401884731",
+   "date": "2026-11-21T14:30:00+00:00",
+   "competition": "ger.1",
+   "opponent": "Borussia Mönchengladbach",
+   "starters": [
+    {
+     "id": "espn:238544",
+     "name": "Gregor Kobel",
+     "number": "1",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:286828",
+     "name": "Nico Schlotterbeck",
+     "number": "4",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:220703",
+     "name": "Ramy Bensebaini",
+     "number": "5",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:371500",
+     "name": "Kouakou Gadou",
+     "number": "22",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:281122",
+     "name": "Felix Nmecha",
+     "number": "8",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:324820",
+     "name": "Jobe Bellingham",
+     "number": "7",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:310709",
+     "name": "Daniel Svensson",
+     "number": "24",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:222991",
+     "name": "Julian Ryerson",
+     "number": "26",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:291629",
+     "name": "Fábio Silva",
+     "number": "21",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:290639",
+     "name": "Maximilian Beier",
+     "number": "14",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:357801",
+     "name": "Konstantinos Karetsas",
+     "number": "19",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "formation": "3-4-2-1"
+  },
+  "away": {
+   "match_id": "espn:401884735",
+   "date": "2026-11-21T14:30:00+00:00",
+   "competition": "ger.1",
+   "opponent": "SC Paderborn 07",
+   "starters": [
+    {
+     "id": "espn:177821",
+     "name": "Mark Flekken",
+     "number": "1",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:257287",
+     "name": "Edmond Tapsoba",
+     "number": "12",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:300410",
+     "name": "Loïc Badé",
+     "number": "5",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:290044",
+     "name": "Miguel Gutiérrez",
+     "number": "3",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:298524",
+     "name": "Jarell Quansah",
+     "number": "4",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:301416",
+     "name": "Malik Tillman",
+     "number": "10",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:219294",
+     "name": "Aleix García",
+     "number": "24",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:364080",
+     "name": "Ezequiel Fernández",
+     "number": "6",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:212330",
+     "name": "Patrik Schick",
+     "number": "14",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:361258",
+     "name": "Afonso Moreira",
+     "number": "9",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:263134",
+     "name": "Nathan Tella",
+     "number": "23",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "formation": "4-2-3-1"
+  }
+ },
+ "changes": {
+  "home": {
+   "count": 3,
+   "out": [
+    "Ramy Bensebaini",
+    "Julian Ryerson",
+    "Fábio Silva"
+   ],
+   "in": [
+    "Waldemar Anton",
+    "Joey Veerman",
+    "Serhou Guirassy"
+   ],
+   "goalkeeper_changed": false,
+   "goalkeeper": "Gregor Kobel",
+   "previous_goalkeeper": "Gregor Kobel"
+  },
+  "away": {
+   "count": 2,
+   "out": [
+    "Loïc Badé",
+    "Malik Tillman"
+   ],
+   "in": [
+    "Facundo Medina",
+    "Ibrahim Maza"
+   ],
+   "goalkeeper_changed": false,
+   "goalkeeper": "Mark Flekken",
+   "previous_goalkeeper": "Mark Flekken"
+  }
+ },
+ "player_impact": {
+  "version": "PLAYER_IMPACT_V1.0",
+  "home": {
+   "status": "OK",
+   "history_matches": 10,
+   "out": [
+    {
+     "name": "Ramy Bensebaini",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 3,
+       "minutes": 188,
+       "minutes_per_match": 37.6,
+       "per90": {
+        "xg": 0.11,
+        "xa": 0.01,
+        "shots": 0.96,
+        "key_passes": 0.0
+       },
+       "attack_share": 0.018
+      },
+      "10": {
+       "matches_in_data": 10,
+       "appearances": 6,
+       "minutes": 440,
+       "minutes_per_match": 44.0,
+       "per90": {
+        "xg": 0.08,
+        "xa": 0.08,
+        "shots": 1.43,
+        "key_passes": 0.41
+       },
+       "attack_share": 0.023
+      }
+     }
+    },
+    {
+     "name": "Julian Ryerson",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 5,
+       "minutes": 280,
+       "minutes_per_match": 56.0,
+       "per90": {
+        "xg": 0.02,
+        "xa": 0.53,
+        "shots": 0.32,
+        "key_passes": 2.89
+       },
+       "attack_share": 0.12
+      },
+      "10": {
+       "matches_in_data": 10,
+       "appearances": 10,
+       "minutes": 650,
+       "minutes_per_match": 65.0,
+       "per90": {
+        "xg": 0.03,
+        "xa": 0.47,
+        "shots": 0.42,
+        "key_passes": 2.22
+       },
+       "attack_share": 0.11
+      }
+     }
+    },
+    {
+     "name": "Fábio Silva",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 5,
+       "minutes": 325,
+       "minutes_per_match": 65.0,
+       "per90": {
+        "xg": 0.58,
+        "xa": 0.1,
+        "shots": 3.88,
+        "key_passes": 1.94
+       },
+       "attack_share": 0.175
+      },
+      "10": {
+       "matches_in_data": 10,
+       "appearances": 10,
+       "minutes": 576,
+       "minutes_per_match": 57.6,
+       "per90": {
+        "xg": 0.5,
+        "xa": 0.1,
+        "shots": 3.12,
+        "key_passes": 1.56
+       },
+       "attack_share": 0.116
+      }
+     }
+    }
+   ],
+   "in": [
+    {
+     "name": "Waldemar Anton",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 5,
+       "minutes": 405,
+       "minutes_per_match": 81.0,
+       "per90": {
+        "xg": 0.0,
+        "xa": 0.02,
+        "shots": 0.0,
+        "key_passes": 0.0
+       },
+       "attack_share": 0.005
+      },
+      "10": {
+       "matches_in_data": 10,
+       "appearances": 10,
+       "minutes": 855,
+       "minutes_per_match": 85.5,
+       "per90": {
+        "xg": 0.02,
+        "xa": 0.04,
+        "shots": 0.32,
+        "key_passes": 0.11
+       },
+       "attack_share": 0.019
+      }
+     }
+    },
+    {
+     "name": "Joey Veerman",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 5,
+       "minutes": 390,
+       "minutes_per_match": 78.0,
+       "per90": {
+        "xg": 0.01,
+        "xa": 0.12,
+        "shots": 0.46,
+        "key_passes": 0.69
+       },
+       "attack_share": 0.043
+      },
+      "10": {
+       "matches_in_data": 10,
+       "appearances": 9,
+       "minutes": 701,
+       "minutes_per_match": 70.1,
+       "per90": {
+        "xg": 0.04,
+        "xa": 0.23,
+        "shots": 0.77,
+        "key_passes": 1.54
+       },
+       "attack_share": 0.065
+      }
+     }
+    },
+    {
+     "name": "Serhou Guirassy",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 3,
+       "minutes": 150,
+       "minutes_per_match": 30.0,
+       "per90": {
+        "xg": 0.26,
+        "xa": 0.08,
+        "shots": 1.2,
+        "key_passes": 1.2
+       },
+       "attack_share": 0.04
+      },
+      "10": {
+       "matches_in_data": 10,
+       "appearances": 8,
+       "minutes": 534,
+       "minutes_per_match": 53.4,
+       "per90": {
+        "xg": 0.74,
+        "xa": 0.16,
+        "shots": 3.54,
+        "key_passes": 1.18
+       },
+       "attack_share": 0.163
+      }
+     }
+    }
+   ],
+   "replacement_gap": [
+    {
+     "out": "Ramy Bensebaini",
+     "in": "Waldemar Anton",
+     "delta_per90": {
+      "xg": -0.06,
+      "xa": -0.04,
+      "shots": -1.11,
+      "key_passes": -0.3
+     },
+     "attack_share_delta": -0.004
+    },
+    {
+     "out": "Julian Ryerson",
+     "in": "Joey Veerman",
+     "delta_per90": {
+      "xg": 0.01,
+      "xa": -0.24,
+      "shots": 0.35,
+      "key_passes": -0.68
+     },
+     "attack_share_delta": -0.045
+    },
+    {
+     "out": "Fábio Silva",
+     "in": "Serhou Guirassy",
+     "delta_per90": {
+      "xg": 0.24,
+      "xa": 0.06,
+      "shots": 0.42,
+      "key_passes": -0.38
+     },
+     "attack_share_delta": 0.047
+    }
+   ]
+  },
+  "away": {
+   "status": "OK",
+   "history_matches": 10,
+   "out": [
+    {
+     "name": "Loïc Badé",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 3,
+       "minutes": 182,
+       "minutes_per_match": 36.4,
+       "per90": {
+        "xg": 0.0,
+        "xa": 0.01,
+        "shots": 0.0,
+        "key_passes": 0.49
+       },
+       "attack_share": 0.001
+      },
+      "10": {
+       "matches_in_data": 10,
+       "appearances": 6,
+       "minutes": 388,
+       "minutes_per_match": 38.8,
+       "per90": {
+        "xg": 0.02,
+        "xa": 0.01,
+        "shots": 0.23,
+        "key_passes": 0.23
+       },
+       "attack_share": 0.003
+      }
+     }
+    },
+    {
+     "name": "Malik Tillman",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 5,
+       "minutes": 259,
+       "minutes_per_match": 51.8,
+       "per90": {
+        "xg": 0.42,
+        "xa": 0.15,
+        "shots": 1.74,
+        "key_passes": 2.08
+       },
+       "attack_share": 0.085
+      },
+      "10": {
+       "matches_in_data": 10,
+       "appearances": 10,
+       "minutes": 534,
+       "minutes_per_match": 53.4,
+       "per90": {
+        "xg": 0.47,
+        "xa": 0.24,
+        "shots": 1.85,
+        "key_passes": 2.53
+       },
+       "attack_share": 0.105
+      }
+     }
+    }
+   ],
+   "in": [
+    {
+     "name": "Facundo Medina",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 4,
+       "minutes": 358,
+       "minutes_per_match": 71.6,
+       "per90": {
+        "xg": 0.05,
+        "xa": 0.06,
+        "shots": 0.5,
+        "key_passes": 0.25
+       },
+       "attack_share": 0.023
+      },
+      "10": {
+       "matches_in_data": 10,
+       "appearances": 9,
+       "minutes": 713,
+       "minutes_per_match": 71.3,
+       "per90": {
+        "xg": 0.06,
+        "xa": 0.06,
+        "shots": 0.76,
+        "key_passes": 0.5
+       },
+       "attack_share": 0.023
+      }
+     }
+    },
+    {
+     "name": "Ibrahim Maza",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 4,
+       "minutes": 319,
+       "minutes_per_match": 63.8,
+       "per90": {
+        "xg": 0.12,
+        "xa": 0.22,
+        "shots": 2.26,
+        "key_passes": 1.41
+       },
+       "attack_share": 0.062
+      },
+      "10": {
+       "matches_in_data": 10,
+       "appearances": 9,
+       "minutes": 654,
+       "minutes_per_match": 65.4,
+       "per90": {
+        "xg": 0.2,
+        "xa": 0.25,
+        "shots": 2.34,
+        "key_passes": 1.93
+       },
+       "attack_share": 0.081
+      }
+     }
+    }
+   ],
+   "replacement_gap": [
+    {
+     "out": "Loïc Badé",
+     "in": "Facundo Medina",
+     "delta_per90": {
+      "xg": 0.04,
+      "xa": 0.05,
+      "shots": 0.53,
+      "key_passes": 0.27
+     },
+     "attack_share_delta": 0.02
+    },
+    {
+     "out": "Malik Tillman",
+     "in": "Ibrahim Maza",
+     "delta_per90": {
+      "xg": -0.27,
+      "xa": 0.01,
+      "shots": 0.49,
+      "key_passes": -0.6
+     },
+     "attack_share_delta": -0.024
+    }
+   ]
+  }
+ },
+ "missing_players": {
+  "home": [
+   {
+    "player": "Samuele Inácio",
+    "reason": "injury",
+    "likelihood": "Early January 2027",
+    "market_value_eur": 24543710
+   },
+   {
+    "player": "Justin Lerma",
+    "reason": "injury",
+    "likelihood": "About 1-2 weeks",
+    "market_value_eur": 1276647
+   },
+   {
+    "player": "Giannis Konstantelias",
+    "reason": "injury",
+    "likelihood": "Late May 2027",
+    "market_value_eur": 24212890
+   },
+   {
+    "player": "Emre Can",
+    "reason": "injury",
+    "likelihood": "Early January 2027",
+    "market_value_eur": 1850134
+   }
+  ],
+  "away": [
+   {
+    "player": "Lucas Vázquez",
+    "reason": "injury",
+    "likelihood": "About a week",
+    "market_value_eur": 922146
+   },
+   {
+    "player": "Martin Terrier",
+    "reason": "injury",
+    "likelihood": "Early December 2026",
+    "market_value_eur": 7225423
+   },
+   {
+    "player": "Kennet Eichhorn",
+    "reason": "injury",
+    "likelihood": "Late November 2026",
+    "market_value_eur": 27823734
+   }
+  ]
+ },
+ "market": {
+  "quote_count": 407,
+  "phases": [
+   "CURRENT"
+  ],
+  "1x2": {
+   "bookmakers": 20,
+   "consensus_fair": {
+    "HOME": 0.4654,
+    "DRAW": 0.2341,
+    "AWAY": 0.3005
+   },
+   "pinnacle_fair": null,
+   "best_price": {
+    "HOME": {
+     "odds": 2.12,
+     "bookmaker": "10bet",
+     "fair_odds_consensus": 2.149,
+     "ev_vs_consensus": -0.0134
+    },
+    "DRAW": {
+     "odds": 4.0,
+     "bookmaker": "Skybet",
+     "fair_odds_consensus": 4.272,
+     "ev_vs_consensus": -0.0636
+    },
+    "AWAY": {
+     "odds": 3.25,
+     "bookmaker": "Unibetuk",
+     "fair_odds_consensus": 3.328,
+     "ev_vs_consensus": -0.0234
+    }
+   },
+   "median_overround": 0.0688,
+   "devig_method": "power, median across bookmakers",
+   "opening_consensus_fair": null,
+   "movement_pp": null
+  },
+  "main_total_line": "3.25",
+  "totals": {
+   "1.5": {
+    "bookmakers": 20,
+    "consensus_fair": {
+     "OVER": 0.8827,
+     "UNDER": 0.1173
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 1.14,
+      "bookmaker": "Unibetuk",
+      "fair_odds_consensus": 1.133,
+      "ev_vs_consensus": 0.0063
+     },
+     "UNDER": {
+      "odds": 7.0,
+      "bookmaker": "Skybet",
+      "fair_odds_consensus": 8.525,
+      "ev_vs_consensus": -0.1789
+     }
+    },
+    "median_overround": 0.0676,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   },
+   "2.5": {
+    "bookmakers": 20,
+    "consensus_fair": {
+     "OVER": 0.6894,
+     "UNDER": 0.3106
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 1.44,
+      "bookmaker": "SpreadEX",
+      "fair_odds_consensus": 1.451,
+      "ev_vs_consensus": -0.0073
+     },
+     "UNDER": {
+      "odds": 3.0,
+      "bookmaker": "Skybet",
+      "fair_odds_consensus": 3.22,
+      "ev_vs_consensus": -0.0682
+     }
+    },
+    "median_overround": 0.0633,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   },
+   "3.25": {
+    "bookmakers": 3,
+    "consensus_fair": {
+     "OVER": 0.5274,
+     "UNDER": 0.4726
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 1.83,
+      "bookmaker": "bet365",
+      "fair_odds_consensus": 1.896,
+      "ev_vs_consensus": -0.0349
+     },
+     "UNDER": {
+      "odds": 2.03,
+      "bookmaker": "bet365",
+      "fair_odds_consensus": 2.116,
+      "ev_vs_consensus": -0.0406
+     }
+    },
+    "median_overround": 0.0684,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   },
+   "3.5": {
+    "bookmakers": 20,
+    "consensus_fair": {
+     "OVER": 0.4594,
+     "UNDER": 0.5406
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 2.05,
+      "bookmaker": "Parimatch.uk",
+      "fair_odds_consensus": 2.177,
+      "ev_vs_consensus": -0.0582
+     },
+     "UNDER": {
+      "odds": 1.8,
+      "bookmaker": "10bet",
+      "fair_odds_consensus": 1.85,
+      "ev_vs_consensus": -0.0269
+     }
+    },
+    "median_overround": 0.0658,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   }
+  }
+ },
+ "movement_since_scan_pp": {
+  "HOME": 1.09,
+  "DRAW": -0.06,
+  "AWAY": -1.03
+ },
+ "gaps": [],
+ "decision_authority": "AI_REVIEWER_ONLY",
+ "production_decision": null
+}
