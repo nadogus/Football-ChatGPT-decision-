@@ -1,0 +1,971 @@
+{
+ "event": "POST_XI_EVIDENCE",
+ "watch_version": "XI_WATCH_V1.0",
+ "observed_at": "2026-11-29T15:30:46.988193+00:00",
+ "minutes_before_kickoff": 59.21686345,
+ "match": {
+  "match_id": "Y1N6nuy1",
+  "home": "Arsenal",
+  "away": "Manchester City",
+  "kickoff": "2026-11-29T16:30:00Z",
+  "competition": "Premier League",
+  "category": "England"
+ },
+ "xi": {
+  "official": true,
+  "source": "espn",
+  "home": {
+   "formation": "4-2-3-1",
+   "group": "ESPN starters",
+   "starters": [
+    {
+     "id": "espn:196176",
+     "name": "David Raya",
+     "number": "1",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:236322",
+     "name": "Gabriel Magalhães",
+     "number": "6",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:231859",
+     "name": "Ezri Konsa",
+     "number": "15",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:298329",
+     "name": "Riccardo Calafiori",
+     "number": "33",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:282716",
+     "name": "Jurriën Timber",
+     "number": "12",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:203669",
+     "name": "Martin Ødegaard",
+     "number": "8",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:209581",
+     "name": "Mikel Merino",
+     "number": "23",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:218522",
+     "name": "Bruno Guimarães",
+     "number": "39",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:231182",
+     "name": "Kai Havertz",
+     "number": "29",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:303793",
+     "name": "Christos Tzolis",
+     "number": "17",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:293236",
+     "name": "Noni Madueke",
+     "number": "20",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "other_groups": []
+  },
+  "away": {
+   "formation": "4-2-3-1",
+   "group": "ESPN starters",
+   "starters": [
+    {
+     "id": "espn:217092",
+     "name": "Gianluigi Donnarumma",
+     "number": "1",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:265907",
+     "name": "Marc Guéhi",
+     "number": "6",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:362211",
+     "name": "Abdukodir Khusanov",
+     "number": "45",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:299910",
+     "name": "Josko Gvardiol",
+     "number": "24",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:303785",
+     "name": "Matheus Nunes",
+     "number": "27",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:285450",
+     "name": "Enzo Fernández",
+     "number": "17",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:373927",
+     "name": "Ayyoub Bouaddi",
+     "number": "32",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:238472",
+     "name": "Elliot Anderson",
+     "number": "5",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:253989",
+     "name": "Erling Haaland",
+     "number": "9",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:283672",
+     "name": "Jérémy Doku",
+     "number": "11",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:268641",
+     "name": "Iliman Ndiaye",
+     "number": "7",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "other_groups": []
+  },
+  "reason": "OFFICIAL_11_PLUS_11_ESPN"
+ },
+ "validation": {
+  "validated": false,
+  "reason": "NO_SECOND_SOURCE(fotmob:predicted)"
+ },
+ "previous": {
+  "home": {
+   "match_id": "espn:401879232",
+   "date": "2026-11-21T17:30:00+00:00",
+   "competition": "eng.1",
+   "opponent": "Newcastle United",
+   "starters": [
+    {
+     "id": "espn:196176",
+     "name": "David Raya",
+     "number": "1",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:236322",
+     "name": "Gabriel Magalhães",
+     "number": "6",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:231859",
+     "name": "Ezri Konsa",
+     "number": "15",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:298329",
+     "name": "Riccardo Calafiori",
+     "number": "33",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:282716",
+     "name": "Jurriën Timber",
+     "number": "12",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:203669",
+     "name": "Martin Ødegaard",
+     "number": "8",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:238262",
+     "name": "Declan Rice",
+     "number": "41",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:218522",
+     "name": "Bruno Guimarães",
+     "number": "39",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:231182",
+     "name": "Kai Havertz",
+     "number": "29",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:251400",
+     "name": "Eberechi Eze",
+     "number": "10",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:293236",
+     "name": "Noni Madueke",
+     "number": "20",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "formation": "4-2-3-1"
+  },
+  "away": {
+   "match_id": "espn:401879233",
+   "date": "2026-11-21T12:30:00+00:00",
+   "competition": "eng.1",
+   "opponent": "Fulham",
+   "starters": [
+    {
+     "id": "espn:217092",
+     "name": "Gianluigi Donnarumma",
+     "number": "1",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:265907",
+     "name": "Marc Guéhi",
+     "number": "6",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:234878",
+     "name": "Rúben Dias",
+     "number": "3",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:328464",
+     "name": "Nico O'Reilly",
+     "number": "33",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:362211",
+     "name": "Abdukodir Khusanov",
+     "number": "45",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:250787",
+     "name": "Phil Foden",
+     "number": "47",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:373927",
+     "name": "Ayyoub Bouaddi",
+     "number": "32",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:238472",
+     "name": "Elliot Anderson",
+     "number": "5",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:253989",
+     "name": "Erling Haaland",
+     "number": "9",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:283672",
+     "name": "Jérémy Doku",
+     "number": "11",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:268641",
+     "name": "Iliman Ndiaye",
+     "number": "7",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "formation": "4-2-3-1"
+  }
+ },
+ "changes": {
+  "home": {
+   "count": 2,
+   "out": [
+    "Declan Rice",
+    "Eberechi Eze"
+   ],
+   "in": [
+    "Mikel Merino",
+    "Christos Tzolis"
+   ],
+   "goalkeeper_changed": false,
+   "goalkeeper": "David Raya",
+   "previous_goalkeeper": "David Raya"
+  },
+  "away": {
+   "count": 3,
+   "out": [
+    "Rúben Dias",
+    "Nico O'Reilly",
+    "Phil Foden"
+   ],
+   "in": [
+    "Josko Gvardiol",
+    "Matheus Nunes",
+    "Enzo Fernández"
+   ],
+   "goalkeeper_changed": false,
+   "goalkeeper": "Gianluigi Donnarumma",
+   "previous_goalkeeper": "Gianluigi Donnarumma"
+  }
+ },
+ "player_impact": {
+  "version": "PLAYER_IMPACT_V1.0",
+  "home": {
+   "status": "OK",
+   "history_matches": 10,
+   "out": [
+    {
+     "name": "Declan Rice",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 5,
+       "minutes": 423,
+       "minutes_per_match": 84.6,
+       "per90": {
+        "xg": 0.12,
+        "xa": 0.22,
+        "shots": 2.34,
+        "key_passes": 1.06
+       },
+       "attack_share": 0.106
+      },
+      "10": {
+       "matches_in_data": 10,
+       "appearances": 9,
+       "minutes": 773,
+       "minutes_per_match": 77.3,
+       "per90": {
+        "xg": 0.1,
+        "xa": 0.26,
+        "shots": 1.63,
+        "key_passes": 1.63
+       },
+       "attack_share": 0.095
+      }
+     }
+    },
+    {
+     "name": "Eberechi Eze",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 4,
+       "minutes": 178,
+       "minutes_per_match": 35.6,
+       "per90": {
+        "xg": 0.47,
+        "xa": 0.14,
+        "shots": 3.54,
+        "key_passes": 2.53
+       },
+       "attack_share": 0.078
+      },
+      "10": {
+       "matches_in_data": 10,
+       "appearances": 9,
+       "minutes": 492,
+       "minutes_per_match": 49.2,
+       "per90": {
+        "xg": 0.33,
+        "xa": 0.16,
+        "shots": 3.29,
+        "key_passes": 1.83
+       },
+       "attack_share": 0.084
+      }
+     }
+    }
+   ],
+   "in": [
+    {
+     "name": "Mikel Merino",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 5,
+       "minutes": 123,
+       "minutes_per_match": 24.6,
+       "per90": {
+        "xg": 0.47,
+        "xa": 0.13,
+        "shots": 3.66,
+        "key_passes": 0.73
+       },
+       "attack_share": 0.053
+      },
+      "10": {
+       "matches_in_data": 10,
+       "appearances": 9,
+       "minutes": 285,
+       "minutes_per_match": 28.5,
+       "per90": {
+        "xg": 0.47,
+        "xa": 0.09,
+        "shots": 4.42,
+        "key_passes": 0.63
+       },
+       "attack_share": 0.054
+      }
+     }
+    },
+    {
+     "name": "Christos Tzolis",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 5,
+       "minutes": 266,
+       "minutes_per_match": 53.2,
+       "per90": {
+        "xg": 0.14,
+        "xa": 0.14,
+        "shots": 3.05,
+        "key_passes": 1.02
+       },
+       "attack_share": 0.053
+      },
+      "10": {
+       "matches_in_data": 10,
+       "appearances": 5,
+       "minutes": 266,
+       "minutes_per_match": 26.6,
+       "per90": {
+        "xg": 0.14,
+        "xa": 0.14,
+        "shots": 3.05,
+        "key_passes": 1.02
+       },
+       "attack_share": 0.025
+      }
+     }
+    }
+   ],
+   "replacement_gap": [
+    {
+     "out": "Declan Rice",
+     "in": "Mikel Merino",
+     "delta_per90": {
+      "xg": 0.37,
+      "xa": -0.17,
+      "shots": 2.79,
+      "key_passes": -1.0
+     },
+     "attack_share_delta": -0.041
+    },
+    {
+     "out": "Eberechi Eze",
+     "in": "Christos Tzolis",
+     "delta_per90": {
+      "xg": -0.19,
+      "xa": -0.02,
+      "shots": -0.24,
+      "key_passes": -0.81
+     },
+     "attack_share_delta": -0.059
+    }
+   ]
+  },
+  "away": {
+   "status": "OK",
+   "history_matches": 10,
+   "out": [
+    {
+     "name": "Rúben Dias",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 4,
+       "minutes": 281,
+       "minutes_per_match": 56.2,
+       "per90": {
+        "xg": 0.13,
+        "xa": 0.02,
+        "shots": 0.64,
+        "key_passes": 0.0
+       },
+       "attack_share": 0.028
+      },
+      "10": {
+       "matches_in_data": 10,
+       "appearances": 8,
+       "minutes": 589,
+       "minutes_per_match": 58.9,
+       "per90": {
+        "xg": 0.1,
+        "xa": 0.03,
+        "shots": 0.92,
+        "key_passes": 0.15
+       },
+       "attack_share": 0.022
+      }
+     }
+    },
+    {
+     "name": "Nico O'Reilly",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 5,
+       "minutes": 329,
+       "minutes_per_match": 65.8,
+       "per90": {
+        "xg": 0.2,
+        "xa": 0.15,
+        "shots": 1.64,
+        "key_passes": 1.37
+       },
+       "attack_share": 0.077
+      },
+      "10": {
+       "matches_in_data": 10,
+       "appearances": 8,
+       "minutes": 478,
+       "minutes_per_match": 47.8,
+       "per90": {
+        "xg": 0.17,
+        "xa": 0.12,
+        "shots": 1.32,
+        "key_passes": 1.13
+       },
+       "attack_share": 0.042
+      }
+     }
+    },
+    {
+     "name": "Phil Foden",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 4,
+       "minutes": 157,
+       "minutes_per_match": 31.4,
+       "per90": {
+        "xg": 0.11,
+        "xa": 0.06,
+        "shots": 2.29,
+        "key_passes": 1.15
+       },
+       "attack_share": 0.018
+      },
+      "10": {
+       "matches_in_data": 10,
+       "appearances": 8,
+       "minutes": 459,
+       "minutes_per_match": 45.9,
+       "per90": {
+        "xg": 0.41,
+        "xa": 0.22,
+        "shots": 2.55,
+        "key_passes": 2.16
+       },
+       "attack_share": 0.087
+      }
+     }
+    }
+   ],
+   "in": [
+    {
+     "name": "Josko Gvardiol",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 4,
+       "minutes": 226,
+       "minutes_per_match": 45.2,
+       "per90": {
+        "xg": 0.04,
+        "xa": 0.08,
+        "shots": 0.8,
+        "key_passes": 1.19
+       },
+       "attack_share": 0.018
+      },
+      "10": {
+       "matches_in_data": 10,
+       "appearances": 8,
+       "minutes": 507,
+       "minutes_per_match": 50.7,
+       "per90": {
+        "xg": 0.19,
+        "xa": 0.13,
+        "shots": 1.42,
+        "key_passes": 1.24
+       },
+       "attack_share": 0.05
+      }
+     }
+    },
+    {
+     "name": "Matheus Nunes",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 4,
+       "minutes": 304,
+       "minutes_per_match": 60.8,
+       "per90": {
+        "xg": 0.07,
+        "xa": 0.24,
+        "shots": 0.89,
+        "key_passes": 1.18
+       },
+       "attack_share": 0.063
+      },
+      "10": {
+       "matches_in_data": 10,
+       "appearances": 6,
+       "minutes": 425,
+       "minutes_per_match": 42.5,
+       "per90": {
+        "xg": 0.05,
+        "xa": 0.24,
+        "shots": 0.64,
+        "key_passes": 1.27
+       },
+       "attack_share": 0.038
+      }
+     }
+    },
+    {
+     "name": "Enzo Fernández",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 5,
+       "minutes": 293,
+       "minutes_per_match": 58.6,
+       "per90": {
+        "xg": 0.33,
+        "xa": 0.13,
+        "shots": 1.84,
+        "key_passes": 1.84
+       },
+       "attack_share": 0.09
+      },
+      "10": {
+       "matches_in_data": 10,
+       "appearances": 10,
+       "minutes": 587,
+       "minutes_per_match": 58.7,
+       "per90": {
+        "xg": 0.31,
+        "xa": 0.29,
+        "shots": 2.15,
+        "key_passes": 2.61
+       },
+       "attack_share": 0.106
+      }
+     }
+    }
+   ],
+   "replacement_gap": [
+    {
+     "out": "Rúben Dias",
+     "in": "Josko Gvardiol",
+     "delta_per90": {
+      "xg": 0.09,
+      "xa": 0.1,
+      "shots": 0.5,
+      "key_passes": 1.09
+     },
+     "attack_share_delta": 0.028
+    },
+    {
+     "out": "Nico O'Reilly",
+     "in": "Matheus Nunes",
+     "delta_per90": {
+      "xg": -0.12,
+      "xa": 0.12,
+      "shots": -0.68,
+      "key_passes": 0.14
+     },
+     "attack_share_delta": -0.004
+    },
+    {
+     "out": "Phil Foden",
+     "in": "Enzo Fernández",
+     "delta_per90": {
+      "xg": -0.1,
+      "xa": 0.07,
+      "shots": -0.4,
+      "key_passes": 0.45
+     },
+     "attack_share_delta": 0.019
+    }
+   ]
+  }
+ },
+ "missing_players": {
+  "home": [
+   {
+    "player": "David Raya",
+    "reason": "injury",
+    "likelihood": "Doubtful",
+    "market_value_eur": 23534518
+   },
+   {
+    "player": "Martín Zubimendi",
+    "reason": "injury",
+    "likelihood": "Early December 2026",
+    "market_value_eur": 69508062
+   },
+   {
+    "player": "Bukayo Saka",
+    "reason": "injury",
+    "likelihood": "Back in training",
+    "market_value_eur": 97092702
+   }
+  ],
+  "away": [
+   {
+    "player": "Antoine Semenyo",
+    "reason": "injury",
+    "likelihood": "Early December 2026",
+    "market_value_eur": 73829945
+   }
+  ]
+ },
+ "market": {
+  "quote_count": 402,
+  "phases": [
+   "CURRENT"
+  ],
+  "1x2": {
+   "bookmakers": 20,
+   "consensus_fair": {
+    "HOME": 0.4818,
+    "DRAW": 0.2515,
+    "AWAY": 0.2667
+   },
+   "pinnacle_fair": null,
+   "best_price": {
+    "HOME": {
+     "odds": 2.05,
+     "bookmaker": "SpreadEX",
+     "fair_odds_consensus": 2.076,
+     "ev_vs_consensus": -0.0123
+    },
+    "DRAW": {
+     "odds": 3.8,
+     "bookmaker": "10bet",
+     "fair_odds_consensus": 3.976,
+     "ev_vs_consensus": -0.0443
+    },
+    "AWAY": {
+     "odds": 3.75,
+     "bookmaker": "Unibetuk",
+     "fair_odds_consensus": 3.75,
+     "ev_vs_consensus": 0.0001
+    }
+   },
+   "median_overround": 0.068,
+   "devig_method": "power, median across bookmakers",
+   "opening_consensus_fair": null,
+   "movement_pp": null
+  },
+  "main_total_line": "2.75",
+  "totals": {
+   "1.5": {
+    "bookmakers": 20,
+    "consensus_fair": {
+     "OVER": 0.8203,
+     "UNDER": 0.1797
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 1.23,
+      "bookmaker": "Unibetuk",
+      "fair_odds_consensus": 1.219,
+      "ev_vs_consensus": 0.009
+     },
+     "UNDER": {
+      "odds": 4.5,
+      "bookmaker": "Skybet",
+      "fair_odds_consensus": 5.565,
+      "ev_vs_consensus": -0.1914
+     }
+    },
+    "median_overround": 0.0713,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   },
+   "2.5": {
+    "bookmakers": 20,
+    "consensus_fair": {
+     "OVER": 0.5813,
+     "UNDER": 0.4187
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 1.7,
+      "bookmaker": "Unibetuk",
+      "fair_odds_consensus": 1.72,
+      "ev_vs_consensus": -0.0118
+     },
+     "UNDER": {
+      "odds": 2.25,
+      "bookmaker": "Skybet",
+      "fair_odds_consensus": 2.388,
+      "ev_vs_consensus": -0.0579
+     }
+    },
+    "median_overround": 0.0718,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   },
+   "2.75": {
+    "bookmakers": 3,
+    "consensus_fair": {
+     "OVER": 0.5221,
+     "UNDER": 0.4779
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 1.83,
+      "bookmaker": "bet365",
+      "fair_odds_consensus": 1.915,
+      "ev_vs_consensus": -0.0446
+     },
+     "UNDER": {
+      "odds": 2.03,
+      "bookmaker": "bet365",
+      "fair_odds_consensus": 2.092,
+      "ev_vs_consensus": -0.0299
+     }
+    },
+    "median_overround": 0.0684,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   },
+   "3.5": {
+    "bookmakers": 20,
+    "consensus_fair": {
+     "OVER": 0.3477,
+     "UNDER": 0.6523
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 2.63,
+      "bookmaker": "10bet",
+      "fair_odds_consensus": 2.876,
+      "ev_vs_consensus": -0.0855
+     },
+     "UNDER": {
+      "odds": 1.5,
+      "bookmaker": "Betfair",
+      "fair_odds_consensus": 1.533,
+      "ev_vs_consensus": -0.0215
+     }
+    },
+    "median_overround": 0.0745,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   }
+  }
+ },
+ "movement_since_scan_pp": {
+  "HOME": -1.05,
+  "DRAW": 0.4,
+  "AWAY": 0.65
+ },
+ "gaps": [
+  "XI_SINGLE_SOURCE:ESPN_ONLY"
+ ],
+ "decision_authority": "AI_REVIEWER_ONLY",
+ "production_decision": null
+}
