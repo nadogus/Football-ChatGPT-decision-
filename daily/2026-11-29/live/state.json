@@ -31,11 +31,6 @@
  "errors": [
   {
    "t": "2026-11-29T14:44:28.646031+00:00",
-   "match": "YZSa8McK",
-   "reason": "LOW_MATCH_SCORE"
-  },
-  {
-   "t": "2026-11-29T14:44:28.646031+00:00",
    "fotmob_id": "5795526",
    "reason": "ALERT_NOT_SENT"
   },
@@ -276,6 +271,11 @@
   },
   {
    "t": "2026-11-29T17:34:42.330183+00:00",
+   "fotmob_id": "5881237",
+   "reason": "ALERT_NOT_SENT"
+  },
+  {
+   "t": "2026-11-29T17:39:41.572632+00:00",
    "fotmob_id": "5881237",
    "reason": "ALERT_NOT_SENT"
   }
