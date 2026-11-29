@@ -417,3 +417,12 @@ _Uyarıdır, karar değildir._
 xG 0.61–0.36 · xGOT 0.66–0.75 · ceza sahası topla buluşma 11–9 · isabetli şut 3–5
 Karar için Claude'a yaz: `canlı bak 5881237`
 _Uyarıdır, karar değildir._
+
+---
+17:29 UTC
+⚡ *Canlı uyarı* — Hoffenheim 0-4 Augsburg (HT)
+• Augsburg son ~15 dk'da +0.71 xG üretti
+• Hoffenheim kırmızı kart gördü (1)
+xG 0.80–0.83 · xGOT 0.66–0.82 · ceza sahası topla buluşma 15–16 · isabetli şut 3–6
+Karar için Claude'a yaz: `canlı bak 5881237`
+_Uyarıdır, karar değildir._
