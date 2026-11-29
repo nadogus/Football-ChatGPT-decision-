@@ -1,0 +1,1094 @@
+{
+ "event": "POST_XI_EVIDENCE",
+ "watch_version": "XI_WATCH_V1.0",
+ "observed_at": "2026-11-29T13:19:55.418837+00:00",
+ "minutes_before_kickoff": 40.07635271666666,
+ "match": {
+  "match_id": "zqJdrTel",
+  "home": "Sassuolo",
+  "away": "Napoli",
+  "kickoff": "2026-11-29T14:00:00Z",
+  "competition": "Serie A",
+  "category": "Italy"
+ },
+ "xi": {
+  "official": true,
+  "source": "espn",
+  "home": {
+   "formation": "4-3-3",
+   "group": "ESPN starters",
+   "starters": [
+    {
+     "id": "espn:259838",
+     "name": "Arijanet Muric",
+     "number": "49",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:272873",
+     "name": "Jay Idzes",
+     "number": "21",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:194766",
+     "name": "Duje Caleta-Car",
+     "number": "15",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:290418",
+     "name": "Josh Doig",
+     "number": "3",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:288483",
+     "name": "Sebastian Walukiewicz",
+     "number": "6",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:347018",
+     "name": "Sulemana",
+     "number": "55",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:135743",
+     "name": "Nemanja Matic",
+     "number": "18",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:284212",
+     "name": "Kristian Thorstvedt",
+     "number": "42",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:283375",
+     "name": "Kieron Bowie",
+     "number": "9",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:272719",
+     "name": "Armand Laurienté",
+     "number": "45",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:173817",
+     "name": "Domenico Berardi",
+     "number": "10",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "other_groups": []
+  },
+  "away": {
+   "formation": "4-3-3",
+   "group": "ESPN starters",
+   "starters": [
+    {
+     "id": "espn:219531",
+     "name": "Vanja Milinkovic-Savic",
+     "number": "32",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:261594",
+     "name": "Sam Beukema",
+     "number": "31",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:234881",
+     "name": "Mathías Olivera",
+     "number": "17",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:205576",
+     "name": "Amir Rrahmani",
+     "number": "13",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:148974",
+     "name": "Leonardo Spinazzola",
+     "number": "37",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:215721",
+     "name": "Frank Anguissa",
+     "number": "99",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:274217",
+     "name": "Billy Gilmour",
+     "number": "6",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:255850",
+     "name": "Scott McTominay",
+     "number": "8",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:309273",
+     "name": "Rasmus Højlund",
+     "number": "19",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:255344",
+     "name": "Noa Lang",
+     "number": "70",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:188306",
+     "name": "Matteo Politano",
+     "number": "21",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "other_groups": []
+  },
+  "reason": "OFFICIAL_11_PLUS_11_ESPN"
+ },
+ "validation": {
+  "validated": true,
+  "matched_share": 1.0,
+  "espn_count": 22,
+  "reason": "FOTMOB_AGREES"
+ },
+ "previous": {
+  "home": {
+   "match_id": "espn:401874960",
+   "date": "2026-11-22T14:00:00+00:00",
+   "competition": "ita.1",
+   "opponent": "Genoa",
+   "starters": [
+    {
+     "id": "espn:259838",
+     "name": "Arijanet Muric",
+     "number": "49",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:272873",
+     "name": "Jay Idzes",
+     "number": "21",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:287677",
+     "name": "Fali Candé",
+     "number": "5",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:288483",
+     "name": "Sebastian Walukiewicz",
+     "number": "6",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:284212",
+     "name": "Kristian Thorstvedt",
+     "number": "42",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:135743",
+     "name": "Nemanja Matic",
+     "number": "18",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:304217",
+     "name": "Rafael Obrador",
+     "number": "33",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:292199",
+     "name": "Ignace van der Brempt",
+     "number": "20",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:286929",
+     "name": "Sebastiano Esposito",
+     "number": "94",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:272719",
+     "name": "Armand Laurienté",
+     "number": "45",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:173817",
+     "name": "Domenico Berardi",
+     "number": "10",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "formation": "3-4-3"
+  },
+  "away": {
+   "match_id": "espn:401875067",
+   "date": "2026-11-21T19:45:00+00:00",
+   "competition": "ita.1",
+   "opponent": "Torino",
+   "starters": [
+    {
+     "id": "espn:219531",
+     "name": "Vanja Milinkovic-Savic",
+     "number": "32",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:205576",
+     "name": "Amir Rrahmani",
+     "number": "13",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:297360",
+     "name": "Rafa Marín",
+     "number": "16",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:261594",
+     "name": "Sam Beukema",
+     "number": "31",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:255850",
+     "name": "Scott McTominay",
+     "number": "8",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:215721",
+     "name": "Frank Anguissa",
+     "number": "99",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:274217",
+     "name": "Billy Gilmour",
+     "number": "6",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:148974",
+     "name": "Leonardo Spinazzola",
+     "number": "37",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:188306",
+     "name": "Matteo Politano",
+     "number": "21",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:309273",
+     "name": "Rasmus Højlund",
+     "number": "19",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:332411",
+     "name": "Antonio Vergara",
+     "number": "26",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "formation": "3-5-1-1"
+  }
+ },
+ "changes": {
+  "home": {
+   "count": 4,
+   "out": [
+    "Fali Candé",
+    "Rafael Obrador",
+    "Ignace van der Brempt",
+    "Sebastiano Esposito"
+   ],
+   "in": [
+    "Duje Caleta-Car",
+    "Josh Doig",
+    "Sulemana",
+    "Kieron Bowie"
+   ],
+   "goalkeeper_changed": false,
+   "goalkeeper": "Arijanet Muric",
+   "previous_goalkeeper": "Arijanet Muric"
+  },
+  "away": {
+   "count": 2,
+   "out": [
+    "Rafa Marín",
+    "Antonio Vergara"
+   ],
+   "in": [
+    "Mathías Olivera",
+    "Noa Lang"
+   ],
+   "goalkeeper_changed": false,
+   "goalkeeper": "Vanja Milinkovic-Savic",
+   "previous_goalkeeper": "Vanja Milinkovic-Savic"
+  }
+ },
+ "player_impact": {
+  "version": "PLAYER_IMPACT_V1.0",
+  "home": {
+   "status": "OK",
+   "history_matches": 10,
+   "out": [
+    {
+     "name": "Fali Candé",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 5,
+       "minutes": 253,
+       "minutes_per_match": 50.6,
+       "per90": {
+        "xg": 0.01,
+        "xa": 0.04,
+        "shots": 0.36,
+        "key_passes": 0.0
+       },
+       "attack_share": 0.016
+      },
+      "10": {
+       "matches_in_data": 10,
+       "appearances": 5,
+       "minutes": 253,
+       "minutes_per_match": 25.3,
+       "per90": {
+        "xg": 0.01,
+        "xa": 0.04,
+        "shots": 0.36,
+        "key_passes": 0.0
+       },
+       "attack_share": 0.006
+      }
+     }
+    },
+    {
+     "name": "Rafael Obrador",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 3,
+       "minutes": 160,
+       "minutes_per_match": 32.0,
+       "per90": {
+        "xg": 0.0,
+        "xa": 0.01,
+        "shots": 0.0,
+        "key_passes": 0.56
+       },
+       "attack_share": 0.003
+      },
+      "10": {
+       "matches_in_data": 10,
+       "appearances": 5,
+       "minutes": 192,
+       "minutes_per_match": 19.2,
+       "per90": {
+        "xg": 0.0,
+        "xa": 0.01,
+        "shots": 0.0,
+        "key_passes": 0.47
+       },
+       "attack_share": 0.002
+      }
+     }
+    },
+    {
+     "name": "Ignace van der Brempt",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 3,
+       "minutes": 214,
+       "minutes_per_match": 42.8,
+       "per90": {
+        "xg": 0.0,
+        "xa": 0.01,
+        "shots": 0.42,
+        "key_passes": 0.0
+       },
+       "attack_share": 0.005
+      },
+      "10": {
+       "matches_in_data": 10,
+       "appearances": 5,
+       "minutes": 383,
+       "minutes_per_match": 38.3,
+       "per90": {
+        "xg": 0.0,
+        "xa": 0.01,
+        "shots": 0.23,
+        "key_passes": 0.23
+       },
+       "attack_share": 0.003
+      }
+     }
+    },
+    {
+     "name": "Sebastiano Esposito",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 5,
+       "minutes": 270,
+       "minutes_per_match": 54.0,
+       "per90": {
+        "xg": 0.08,
+        "xa": 0.24,
+        "shots": 0.67,
+        "key_passes": 1.0
+       },
+       "attack_share": 0.129
+      },
+      "10": {
+       "matches_in_data": 10,
+       "appearances": 9,
+       "minutes": 539,
+       "minutes_per_match": 53.9,
+       "per90": {
+        "xg": 0.1,
+        "xa": 0.24,
+        "shots": 1.0,
+        "key_passes": 1.67
+       },
+       "attack_share": 0.105
+      }
+     }
+    }
+   ],
+   "in": [
+    {
+     "name": "Duje Caleta-Car",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 3,
+       "minutes": 261,
+       "minutes_per_match": 52.2,
+       "per90": {
+        "xg": 0.01,
+        "xa": 0.04,
+        "shots": 0.34,
+        "key_passes": 0.69
+       },
+       "attack_share": 0.021
+      },
+      "10": {
+       "matches_in_data": 10,
+       "appearances": 7,
+       "minutes": 540,
+       "minutes_per_match": 54.0,
+       "per90": {
+        "xg": 0.03,
+        "xa": 0.02,
+        "shots": 0.5,
+        "key_passes": 0.33
+       },
+       "attack_share": 0.017
+      }
+     }
+    },
+    {
+     "name": "Josh Doig",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 5,
+       "minutes": 290,
+       "minutes_per_match": 58.0,
+       "per90": {
+        "xg": 0.06,
+        "xa": 0.07,
+        "shots": 0.62,
+        "key_passes": 0.62
+       },
+       "attack_share": 0.053
+      },
+      "10": {
+       "matches_in_data": 10,
+       "appearances": 10,
+       "minutes": 708,
+       "minutes_per_match": 70.8,
+       "per90": {
+        "xg": 0.05,
+        "xa": 0.05,
+        "shots": 0.76,
+        "key_passes": 0.38
+       },
+       "attack_share": 0.044
+      }
+     }
+    },
+    {
+     "name": "Sulemana",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 4,
+       "minutes": 225,
+       "minutes_per_match": 45.0,
+       "per90": {
+        "xg": 0.03,
+        "xa": 0.02,
+        "shots": 1.2,
+        "key_passes": 0.0
+       },
+       "attack_share": 0.016
+      },
+      "10": {
+       "matches_in_data": 10,
+       "appearances": 5,
+       "minutes": 255,
+       "minutes_per_match": 25.5,
+       "per90": {
+        "xg": 0.02,
+        "xa": 0.02,
+        "shots": 1.06,
+        "key_passes": 0.0
+       },
+       "attack_share": 0.006
+      }
+     }
+    },
+    {
+     "name": "Kieron Bowie",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 5,
+       "minutes": 238,
+       "minutes_per_match": 47.6,
+       "per90": {
+        "xg": 0.09,
+        "xa": 0.01,
+        "shots": 1.89,
+        "key_passes": 0.76
+       },
+       "attack_share": 0.035
+      },
+      "10": {
+       "matches_in_data": 10,
+       "appearances": 10,
+       "minutes": 435,
+       "minutes_per_match": 43.5,
+       "per90": {
+        "xg": 0.14,
+        "xa": 0.03,
+        "shots": 2.28,
+        "key_passes": 1.45
+       },
+       "attack_share": 0.042
+      }
+     }
+    }
+   ],
+   "replacement_gap": [
+    {
+     "out": "Fali Candé",
+     "in": "Duje Caleta-Car",
+     "delta_per90": {
+      "xg": 0.02,
+      "xa": -0.02,
+      "shots": 0.14,
+      "key_passes": 0.33
+     },
+     "attack_share_delta": 0.011
+    },
+    {
+     "out": "Rafael Obrador",
+     "in": "Josh Doig",
+     "delta_per90": {
+      "xg": 0.05,
+      "xa": 0.04,
+      "shots": 0.76,
+      "key_passes": -0.09
+     },
+     "attack_share_delta": 0.042
+    },
+    {
+     "out": "Ignace van der Brempt",
+     "in": "Sulemana",
+     "delta_per90": {
+      "xg": 0.02,
+      "xa": 0.01,
+      "shots": 0.83,
+      "key_passes": -0.23
+     },
+     "attack_share_delta": 0.003
+    },
+    {
+     "out": "Sebastiano Esposito",
+     "in": "Kieron Bowie",
+     "delta_per90": {
+      "xg": 0.04,
+      "xa": -0.21,
+      "shots": 1.28,
+      "key_passes": -0.22
+     },
+     "attack_share_delta": -0.063
+    }
+   ]
+  },
+  "away": {
+   "status": "OK",
+   "history_matches": 10,
+   "out": [
+    {
+     "name": "Rafa Marín",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 4,
+       "minutes": 326,
+       "minutes_per_match": 65.2,
+       "per90": {
+        "xg": 0.04,
+        "xa": 0.01,
+        "shots": 0.83,
+        "key_passes": 0.28
+       },
+       "attack_share": 0.015
+      },
+      "10": {
+       "matches_in_data": 10,
+       "appearances": 8,
+       "minutes": 668,
+       "minutes_per_match": 66.8,
+       "per90": {
+        "xg": 0.05,
+        "xa": 0.04,
+        "shots": 0.67,
+        "key_passes": 0.27
+       },
+       "attack_share": 0.023
+      }
+     }
+    },
+    {
+     "name": "Antonio Vergara",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 4,
+       "minutes": 194,
+       "minutes_per_match": 38.8,
+       "per90": {
+        "xg": 0.22,
+        "xa": 0.04,
+        "shots": 0.46,
+        "key_passes": 0.46
+       },
+       "attack_share": 0.045
+      },
+      "10": {
+       "matches_in_data": 10,
+       "appearances": 6,
+       "minutes": 232,
+       "minutes_per_match": 23.2,
+       "per90": {
+        "xg": 0.19,
+        "xa": 0.06,
+        "shots": 0.39,
+        "key_passes": 0.39
+       },
+       "attack_share": 0.022
+      }
+     }
+    }
+   ],
+   "in": [
+    {
+     "name": "Mathías Olivera",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 4,
+       "minutes": 291,
+       "minutes_per_match": 58.2,
+       "per90": {
+        "xg": 0.03,
+        "xa": 0.03,
+        "shots": 0.31,
+        "key_passes": 1.24
+       },
+       "attack_share": 0.017
+      },
+      "10": {
+       "matches_in_data": 10,
+       "appearances": 8,
+       "minutes": 490,
+       "minutes_per_match": 49.0,
+       "per90": {
+        "xg": 0.17,
+        "xa": 0.02,
+        "shots": 0.73,
+        "key_passes": 1.29
+       },
+       "attack_share": 0.036
+      }
+     }
+    },
+    {
+     "name": "Noa Lang",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 5,
+       "minutes": 314,
+       "minutes_per_match": 62.8,
+       "per90": {
+        "xg": 0.15,
+        "xa": 0.08,
+        "shots": 2.29,
+        "key_passes": 0.57
+       },
+       "attack_share": 0.066
+      },
+      "10": {
+       "matches_in_data": 10,
+       "appearances": 9,
+       "minutes": 592,
+       "minutes_per_match": 59.2,
+       "per90": {
+        "xg": 0.17,
+        "xa": 0.11,
+        "shots": 2.28,
+        "key_passes": 1.22
+       },
+       "attack_share": 0.061
+      }
+     }
+    }
+   ],
+   "replacement_gap": [
+    {
+     "out": "Rafa Marín",
+     "in": "Mathías Olivera",
+     "delta_per90": {
+      "xg": 0.12,
+      "xa": -0.02,
+      "shots": 0.06,
+      "key_passes": 1.02
+     },
+     "attack_share_delta": 0.013
+    },
+    {
+     "out": "Antonio Vergara",
+     "in": "Noa Lang",
+     "delta_per90": {
+      "xg": -0.02,
+      "xa": 0.05,
+      "shots": 1.89,
+      "key_passes": 0.83
+     },
+     "attack_share_delta": 0.039
+    }
+   ]
+  }
+ },
+ "missing_players": {
+  "home": [
+   {
+    "player": "Daniel Boloca",
+    "reason": "injury",
+    "likelihood": "Back in training",
+    "market_value_eur": 2372055
+   },
+   {
+    "player": "Fedde Leysen",
+    "reason": "injury",
+    "likelihood": "Out for season",
+    "market_value_eur": 9290438
+   },
+   {
+    "player": "Ismaël Koné",
+    "reason": "injury",
+    "likelihood": "Doubtful",
+    "market_value_eur": 25749741
+   },
+   {
+    "player": "Vasilije Adžić",
+    "reason": "injury",
+    "likelihood": "Early March 2027",
+    "market_value_eur": 15748892
+   }
+  ],
+  "away": [
+   {
+    "player": "Kevin De Bruyne",
+    "reason": "injury",
+    "likelihood": "About 1-2 weeks",
+    "market_value_eur": 4216062
+   },
+   {
+    "player": "Giovanni Di Lorenzo",
+    "reason": "injury",
+    "likelihood": "About 1-2 weeks",
+    "market_value_eur": 5955607
+   },
+   {
+    "player": "Benoît Badiashile",
+    "reason": "injury",
+    "likelihood": "Early December 2026",
+    "market_value_eur": 16775464
+   },
+   {
+    "player": "Alex Meret",
+    "reason": "injury",
+    "likelihood": "Early January 2027",
+    "market_value_eur": 3997389
+   },
+   {
+    "player": "Alessandro Buongiorno",
+    "reason": "injury",
+    "likelihood": "Doubtful",
+    "market_value_eur": 25373864
+   },
+   {
+    "player": "Alisson Santos",
+    "reason": "injury",
+    "likelihood": "Early December 2026",
+    "market_value_eur": 32625814
+   },
+   {
+    "player": "Antonio Vergara",
+    "reason": "injury",
+    "likelihood": "Early December 2026",
+    "market_value_eur": 24196932
+   },
+   {
+    "player": "Stanislav Lobotka",
+    "reason": "injury",
+    "likelihood": "Late December 2026",
+    "market_value_eur": 5409784
+   }
+  ]
+ },
+ "market": {
+  "quote_count": 407,
+  "phases": [
+   "CURRENT"
+  ],
+  "1x2": {
+   "bookmakers": 20,
+   "consensus_fair": {
+    "HOME": 0.2025,
+    "DRAW": 0.2303,
+    "AWAY": 0.5672
+   },
+   "pinnacle_fair": null,
+   "best_price": {
+    "HOME": {
+     "odds": 4.7,
+     "bookmaker": "10bet",
+     "fair_odds_consensus": 4.938,
+     "ev_vs_consensus": -0.0482
+    },
+    "DRAW": {
+     "odds": 4.1,
+     "bookmaker": "bet365",
+     "fair_odds_consensus": 4.342,
+     "ev_vs_consensus": -0.0558
+    },
+    "AWAY": {
+     "odds": 1.76,
+     "bookmaker": "7BetUK",
+     "fair_odds_consensus": 1.763,
+     "ev_vs_consensus": -0.0017
+    }
+   },
+   "median_overround": 0.0655,
+   "devig_method": "power, median across bookmakers",
+   "opening_consensus_fair": null,
+   "movement_pp": null
+  },
+  "main_total_line": "3",
+  "totals": {
+   "1.5": {
+    "bookmakers": 20,
+    "consensus_fair": {
+     "OVER": 0.8307,
+     "UNDER": 0.1693
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 1.22,
+      "bookmaker": "Unibetuk",
+      "fair_odds_consensus": 1.204,
+      "ev_vs_consensus": 0.0135
+     },
+     "UNDER": {
+      "odds": 5.0,
+      "bookmaker": "Skybet",
+      "fair_odds_consensus": 5.907,
+      "ev_vs_consensus": -0.1535
+     }
+    },
+    "median_overround": 0.0697,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   },
+   "2.5": {
+    "bookmakers": 20,
+    "consensus_fair": {
+     "OVER": 0.598,
+     "UNDER": 0.402
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 1.62,
+      "bookmaker": "Unibetuk",
+      "fair_odds_consensus": 1.672,
+      "ev_vs_consensus": -0.0312
+     },
+     "UNDER": {
+      "odds": 2.35,
+      "bookmaker": "10bet",
+      "fair_odds_consensus": 2.488,
+      "ev_vs_consensus": -0.0553
+     }
+    },
+    "median_overround": 0.0671,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   },
+   "3": {
+    "bookmakers": 3,
+    "consensus_fair": {
+     "OVER": 0.4783,
+     "UNDER": 0.5217
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 2.03,
+      "bookmaker": "bet365",
+      "fair_odds_consensus": 2.091,
+      "ev_vs_consensus": -0.0291
+     },
+     "UNDER": {
+      "odds": 1.87,
+      "bookmaker": "10bet",
+      "fair_odds_consensus": 1.917,
+      "ev_vs_consensus": -0.0244
+     }
+    },
+    "median_overround": 0.0695,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   },
+   "3.5": {
+    "bookmakers": 20,
+    "consensus_fair": {
+     "OVER": 0.3621,
+     "UNDER": 0.6379
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 2.63,
+      "bookmaker": "bet365",
+      "fair_odds_consensus": 2.762,
+      "ev_vs_consensus": -0.0477
+     },
+     "UNDER": {
+      "odds": 1.57,
+      "bookmaker": "10bet",
+      "fair_odds_consensus": 1.568,
+      "ev_vs_consensus": 0.0015
+     }
+    },
+    "median_overround": 0.0667,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   }
+  }
+ },
+ "movement_since_scan_pp": {
+  "HOME": -1.21,
+  "DRAW": 0.57,
+  "AWAY": 0.64
+ },
+ "gaps": [],
+ "decision_authority": "AI_REVIEWER_ONLY",
+ "production_decision": null
+}
