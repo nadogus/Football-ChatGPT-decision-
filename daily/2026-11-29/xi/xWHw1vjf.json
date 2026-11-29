@@ -1,0 +1,738 @@
+{
+ "event": "POST_XI_EVIDENCE",
+ "watch_version": "XI_WATCH_V1.0",
+ "observed_at": "2026-11-29T13:09:55.408668+00:00",
+ "minutes_before_kickoff": 55.0765222,
+ "match": {
+  "match_id": "xWHw1vjf",
+  "home": "Fulham",
+  "away": "Bournemouth",
+  "kickoff": "2026-11-29T14:05:00Z",
+  "competition": "Premier League",
+  "category": "England"
+ },
+ "xi": {
+  "official": true,
+  "source": "espn",
+  "home": {
+   "formation": "4-2-3-1",
+   "group": "ESPN starters",
+   "starters": [
+    {
+     "id": "espn:153765",
+     "name": "Bernd Leno",
+     "number": "1",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:190974",
+     "name": "Kenny Tete",
+     "number": "2",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:241328",
+     "name": "Ryan Sessegnon",
+     "number": "30",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:263110",
+     "name": "Calvin Bassey",
+     "number": "3",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:313230",
+     "name": "David Affengruber",
+     "number": "22",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:409541",
+     "name": "Josh King",
+     "number": "24",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:175063",
+     "name": "Alex Iwobi",
+     "number": "17",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:218998",
+     "name": "Sander Berge",
+     "number": "16",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:87297",
+     "name": "Gonzalo García",
+     "number": "7",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:324164",
+     "name": "Shea Charles",
+     "number": "19",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:301525",
+     "name": "Rodrigo Muniz",
+     "number": "9",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "other_groups": []
+  },
+  "away": {
+   "formation": "4-2-3-1",
+   "group": "ESPN starters",
+   "starters": [
+    {
+     "id": "espn:289824",
+     "name": "Djordje Petrovic",
+     "number": "1",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:122268",
+     "name": "Adam Smith",
+     "number": "15",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:346588",
+     "name": "António Silva",
+     "number": "14",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:279155",
+     "name": "James Hill",
+     "number": "5",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:305684",
+     "name": "Adrien Truffert",
+     "number": "3",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:93435",
+     "name": "Ryan Christie",
+     "number": "10",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:357719",
+     "name": "Rayan",
+     "number": "37",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:361809",
+     "name": "Junior Kroupi",
+     "number": "22",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:222776",
+     "name": "Tyler Adams",
+     "number": "12",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:243364",
+     "name": "Marcus Tavernier",
+     "number": "16",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:102368",
+     "name": "Evanilson",
+     "number": "9",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "other_groups": []
+  },
+  "reason": "OFFICIAL_11_PLUS_11_ESPN"
+ },
+ "validation": {
+  "validated": true,
+  "matched_share": 1.0,
+  "espn_count": 22,
+  "reason": "FOTMOB_AGREES"
+ },
+ "previous": {
+  "home": {
+   "match_id": "espn:401879233",
+   "date": "2026-11-21T12:30:00+00:00",
+   "competition": "eng.1",
+   "opponent": "Manchester City",
+   "starters": [
+    {
+     "id": "espn:153765",
+     "name": "Bernd Leno",
+     "number": "1",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:263110",
+     "name": "Calvin Bassey",
+     "number": "3",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:313230",
+     "name": "David Affengruber",
+     "number": "22",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:241328",
+     "name": "Ryan Sessegnon",
+     "number": "30",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:190974",
+     "name": "Kenny Tete",
+     "number": "2",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:324164",
+     "name": "Shea Charles",
+     "number": "19",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:175063",
+     "name": "Alex Iwobi",
+     "number": "17",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:218998",
+     "name": "Sander Berge",
+     "number": "16",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:409541",
+     "name": "Josh King",
+     "number": "24",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:301525",
+     "name": "Rodrigo Muniz",
+     "number": "9",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:307111",
+     "name": "Oscar Bobb",
+     "number": "14",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "formation": "4-3-3"
+  },
+  "away": {
+   "match_id": "espn:401879238",
+   "date": "2026-11-21T15:00:00+00:00",
+   "competition": "eng.1",
+   "opponent": "Nottingham Forest",
+   "starters": [
+    {
+     "id": "espn:289824",
+     "name": "Djordje Petrovic",
+     "number": "1",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:346588",
+     "name": "António Silva",
+     "number": "14",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:279155",
+     "name": "James Hill",
+     "number": "5",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:305684",
+     "name": "Adrien Truffert",
+     "number": "3",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:122268",
+     "name": "Adam Smith",
+     "number": "15",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:245916",
+     "name": "Justin Kluivert",
+     "number": "19",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:93435",
+     "name": "Ryan Christie",
+     "number": "10",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:222776",
+     "name": "Tyler Adams",
+     "number": "12",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:102368",
+     "name": "Evanilson",
+     "number": "9",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:243364",
+     "name": "Marcus Tavernier",
+     "number": "16",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:357719",
+     "name": "Rayan",
+     "number": "37",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "formation": "4-2-3-1"
+  }
+ },
+ "changes": {
+  "home": {
+   "count": 1,
+   "out": [
+    "Oscar Bobb"
+   ],
+   "in": [
+    "Gonzalo García"
+   ],
+   "goalkeeper_changed": false,
+   "goalkeeper": "Bernd Leno",
+   "previous_goalkeeper": "Bernd Leno"
+  },
+  "away": {
+   "count": 1,
+   "out": [
+    "Justin Kluivert"
+   ],
+   "in": [
+    "Junior Kroupi"
+   ],
+   "goalkeeper_changed": false,
+   "goalkeeper": "Djordje Petrovic",
+   "previous_goalkeeper": "Djordje Petrovic"
+  }
+ },
+ "player_impact": {
+  "version": "PLAYER_IMPACT_V1.0",
+  "home": {
+   "status": "OK",
+   "history_matches": 10,
+   "out": [
+    {
+     "name": "Oscar Bobb",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 5,
+       "minutes": 396,
+       "minutes_per_match": 79.2,
+       "per90": {
+        "xg": 0.19,
+        "xa": 0.18,
+        "shots": 1.36,
+        "key_passes": 2.5
+       },
+       "attack_share": 0.158
+      },
+      "10": {
+       "matches_in_data": 10,
+       "appearances": 10,
+       "minutes": 705,
+       "minutes_per_match": 70.5,
+       "per90": {
+        "xg": 0.24,
+        "xa": 0.16,
+        "shots": 1.79,
+        "key_passes": 2.17
+       },
+       "attack_share": 0.127
+      }
+     }
+    }
+   ],
+   "in": [
+    {
+     "name": "Gonzalo García",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 5,
+       "minutes": 257,
+       "minutes_per_match": 51.4,
+       "per90": {
+        "xg": 0.23,
+        "xa": 0.01,
+        "shots": 2.1,
+        "key_passes": 0.35
+       },
+       "attack_share": 0.068
+      },
+      "10": {
+       "matches_in_data": 10,
+       "appearances": 10,
+       "minutes": 608,
+       "minutes_per_match": 60.8,
+       "per90": {
+        "xg": 0.42,
+        "xa": 0.08,
+        "shots": 2.37,
+        "key_passes": 0.74
+       },
+       "attack_share": 0.14
+      }
+     }
+    }
+   ],
+   "replacement_gap": [
+    {
+     "out": "Oscar Bobb",
+     "in": "Gonzalo García",
+     "delta_per90": {
+      "xg": 0.18,
+      "xa": -0.08,
+      "shots": 0.58,
+      "key_passes": -1.43
+     },
+     "attack_share_delta": 0.013
+    }
+   ]
+  },
+  "away": {
+   "status": "OK",
+   "history_matches": 10,
+   "out": [
+    {
+     "name": "Justin Kluivert",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 4,
+       "minutes": 250,
+       "minutes_per_match": 50.0,
+       "per90": {
+        "xg": 0.38,
+        "xa": 0.15,
+        "shots": 2.52,
+        "key_passes": 2.16
+       },
+       "attack_share": 0.11
+      },
+      "10": {
+       "matches_in_data": 10,
+       "appearances": 9,
+       "minutes": 468,
+       "minutes_per_match": 46.8,
+       "per90": {
+        "xg": 0.55,
+        "xa": 0.18,
+        "shots": 3.27,
+        "key_passes": 3.08
+       },
+       "attack_share": 0.107
+      }
+     }
+    }
+   ],
+   "in": [
+    {
+     "name": "Junior Kroupi",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 3,
+       "minutes": 65,
+       "minutes_per_match": 13.0,
+       "per90": {
+        "xg": 0.0,
+        "xa": 0.42,
+        "shots": 0.0,
+        "key_passes": 2.77
+       },
+       "attack_share": 0.023
+      },
+      "10": {
+       "matches_in_data": 10,
+       "appearances": 5,
+       "minutes": 78,
+       "minutes_per_match": 7.8,
+       "per90": {
+        "xg": 0.0,
+        "xa": 0.35,
+        "shots": 0.0,
+        "key_passes": 3.46
+       },
+       "attack_share": 0.009
+      }
+     }
+    }
+   ],
+   "replacement_gap": [
+    {
+     "out": "Justin Kluivert",
+     "in": "Junior Kroupi",
+     "delta_per90": {
+      "xg": -0.55,
+      "xa": 0.17,
+      "shots": -3.27,
+      "key_passes": 0.38
+     },
+     "attack_share_delta": -0.098
+    }
+   ]
+  }
+ },
+ "missing_players": {
+  "home": [
+   {
+    "player": "Benjamin Lecomte",
+    "reason": "injury",
+    "likelihood": "Early July 2027",
+    "market_value_eur": 1044196
+   },
+   {
+    "player": "Joachim Andersen",
+    "reason": "injury",
+    "likelihood": "Mid December 2026",
+    "market_value_eur": 17015094
+   },
+   {
+    "player": "Emile Smith Rowe",
+    "reason": "injury",
+    "likelihood": "Late November 2026",
+    "market_value_eur": 19575576
+   }
+  ],
+  "away": [
+   {
+    "player": "Ben Gannon-Doak",
+    "reason": "injury",
+    "likelihood": "Doubtful",
+    "market_value_eur": 21217676
+   },
+   {
+    "player": "Juanlu Sánchez",
+    "reason": "injury",
+    "likelihood": "Late November 2026",
+    "market_value_eur": 14116976
+   },
+   {
+    "player": "Julián Araujo",
+    "reason": "injury",
+    "likelihood": "Late November 2026",
+    "market_value_eur": 7636705
+   },
+   {
+    "player": "Alex Tóth",
+    "reason": "injury",
+    "likelihood": "Early February 2027",
+    "market_value_eur": 17786963
+   }
+  ]
+ },
+ "market": {
+  "quote_count": 413,
+  "phases": [
+   "CURRENT"
+  ],
+  "1x2": {
+   "bookmakers": 20,
+   "consensus_fair": {
+    "HOME": 0.3358,
+    "DRAW": 0.2743,
+    "AWAY": 0.3899
+   },
+   "pinnacle_fair": null,
+   "best_price": {
+    "HOME": {
+     "odds": 2.9,
+     "bookmaker": "bet365",
+     "fair_odds_consensus": 2.978,
+     "ev_vs_consensus": -0.0262
+    },
+    "DRAW": {
+     "odds": 3.45,
+     "bookmaker": "10bet",
+     "fair_odds_consensus": 3.646,
+     "ev_vs_consensus": -0.0537
+    },
+    "AWAY": {
+     "odds": 2.52,
+     "bookmaker": "10bet",
+     "fair_odds_consensus": 2.565,
+     "ev_vs_consensus": -0.0175
+    }
+   },
+   "median_overround": 0.0679,
+   "devig_method": "power, median across bookmakers",
+   "opening_consensus_fair": null,
+   "movement_pp": null
+  },
+  "main_total_line": "2.5",
+  "totals": {
+   "1.5": {
+    "bookmakers": 20,
+    "consensus_fair": {
+     "OVER": 0.7783,
+     "UNDER": 0.2217
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 1.29,
+      "bookmaker": "Unibetuk",
+      "fair_odds_consensus": 1.285,
+      "ev_vs_consensus": 0.004
+     },
+     "UNDER": {
+      "odds": 4.0,
+      "bookmaker": "William Hill",
+      "fair_odds_consensus": 4.511,
+      "ev_vs_consensus": -0.1132
+     }
+    },
+    "median_overround": 0.0697,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   },
+   "2.5": {
+    "bookmakers": 20,
+    "consensus_fair": {
+     "OVER": 0.5221,
+     "UNDER": 0.4779
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 1.85,
+      "bookmaker": "Betfair",
+      "fair_odds_consensus": 1.915,
+      "ev_vs_consensus": -0.0341
+     },
+     "UNDER": {
+      "odds": 2.0,
+      "bookmaker": "William Hill",
+      "fair_odds_consensus": 2.092,
+      "ev_vs_consensus": -0.0442
+     }
+    },
+    "median_overround": 0.0718,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   },
+   "3.5": {
+    "bookmakers": 20,
+    "consensus_fair": {
+     "OVER": 0.2917,
+     "UNDER": 0.7083
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 3.1,
+      "bookmaker": "Betano.uk",
+      "fair_odds_consensus": 3.428,
+      "ev_vs_consensus": -0.0957
+     },
+     "UNDER": {
+      "odds": 1.42,
+      "bookmaker": "Unibetuk",
+      "fair_odds_consensus": 1.412,
+      "ev_vs_consensus": 0.0058
+     }
+    },
+    "median_overround": 0.0686,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   }
+  }
+ },
+ "movement_since_scan_pp": {
+  "HOME": 0.35,
+  "DRAW": 0.13,
+  "AWAY": -0.48
+ },
+ "gaps": [],
+ "decision_authority": "AI_REVIEWER_ONLY",
+ "production_decision": null
+}

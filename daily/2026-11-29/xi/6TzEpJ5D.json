@@ -1,0 +1,958 @@
+{
+ "event": "POST_XI_EVIDENCE",
+ "watch_version": "XI_WATCH_V1.0",
+ "observed_at": "2026-11-29T13:09:55.408668+00:00",
+ "minutes_before_kickoff": 55.0765222,
+ "match": {
+  "match_id": "6TzEpJ5D",
+  "home": "Brighton",
+  "away": "Newcastle",
+  "kickoff": "2026-11-29T14:05:00Z",
+  "competition": "Premier League",
+  "category": "England"
+ },
+ "xi": {
+  "official": true,
+  "source": "espn",
+  "home": {
+   "formation": "4-2-3-1",
+   "group": "ESPN starters",
+   "starters": [
+    {
+     "id": "espn:291609",
+     "name": "Bart Verbruggen",
+     "number": "1",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:289942",
+     "name": "Michael Svoboda",
+     "number": "30",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:364962",
+     "name": "Luka Vuskovic",
+     "number": "44",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:238318",
+     "name": "Ferdi Kadioglu",
+     "number": "24",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:216017",
+     "name": "Olivier Boscagli",
+     "number": "21",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:304242",
+     "name": "Yasin Ayari",
+     "number": "26",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:132659",
+     "name": "Pascal Gross",
+     "number": "13",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:192278",
+     "name": "Diego Gómez",
+     "number": "25",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:387489",
+     "name": "Chema Andrés",
+     "number": "14",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:301327",
+     "name": "Maxim De Cuyper",
+     "number": "29",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:278061",
+     "name": "Georginio Rutter",
+     "number": "10",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "other_groups": []
+  },
+  "away": {
+   "formation": "4-2-3-1",
+   "group": "ESPN starters",
+   "starters": [
+    {
+     "id": "espn:319267",
+     "name": "Lukás Hornícek",
+     "number": "21",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:303444",
+     "name": "Malick Thiaw",
+     "number": "12",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:198138",
+     "name": "Dan Burn",
+     "number": "33",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:106139",
+     "name": "Lewis Hall",
+     "number": "3",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:299641",
+     "name": "Tino Livramento",
+     "number": "2",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:349078",
+     "name": "Lewis Miley",
+     "number": "67",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:259517",
+     "name": "Joe Willock",
+     "number": "28",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:243386",
+     "name": "Harvey Barnes",
+     "number": "11",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:286090",
+     "name": "Jacob Ramsey",
+     "number": "41",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:296622",
+     "name": "Anthony Elanga",
+     "number": "19",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:319431",
+     "name": "William Osula",
+     "number": "10",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "other_groups": []
+  },
+  "reason": "OFFICIAL_11_PLUS_11_ESPN"
+ },
+ "validation": {
+  "validated": true,
+  "matched_share": 0.909,
+  "espn_count": 22,
+  "reason": "FOTMOB_AGREES"
+ },
+ "previous": {
+  "home": {
+   "match_id": "espn:401879234",
+   "date": "2026-11-22T14:00:00+00:00",
+   "competition": "eng.1",
+   "opponent": "Hull City",
+   "starters": [
+    {
+     "id": "espn:291609",
+     "name": "Bart Verbruggen",
+     "number": "1",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:147106",
+     "name": "Lewis Dunk",
+     "number": "5",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:364962",
+     "name": "Luka Vuskovic",
+     "number": "44",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:216017",
+     "name": "Olivier Boscagli",
+     "number": "21",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:274285",
+     "name": "Costinha",
+     "number": "20",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:304242",
+     "name": "Yasin Ayari",
+     "number": "26",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:387489",
+     "name": "Chema Andrés",
+     "number": "14",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:132659",
+     "name": "Pascal Gross",
+     "number": "13",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:278061",
+     "name": "Georginio Rutter",
+     "number": "10",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:301327",
+     "name": "Maxim De Cuyper",
+     "number": "29",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:192278",
+     "name": "Diego Gómez",
+     "number": "25",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "formation": "4-2-3-1"
+  },
+  "away": {
+   "match_id": "espn:401879232",
+   "date": "2026-11-21T17:30:00+00:00",
+   "competition": "eng.1",
+   "opponent": "Arsenal",
+   "starters": [
+    {
+     "id": "espn:319267",
+     "name": "Lukás Hornícek",
+     "number": "21",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:198138",
+     "name": "Dan Burn",
+     "number": "33",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:303444",
+     "name": "Malick Thiaw",
+     "number": "12",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:106139",
+     "name": "Lewis Hall",
+     "number": "3",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:308979",
+     "name": "Amar Dedic",
+     "number": "37",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:259517",
+     "name": "Joe Willock",
+     "number": "28",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:349078",
+     "name": "Lewis Miley",
+     "number": "67",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:384372",
+     "name": "Sean Steur",
+     "number": "14",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:319431",
+     "name": "William Osula",
+     "number": "10",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:243386",
+     "name": "Harvey Barnes",
+     "number": "11",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:172836",
+     "name": "Jacob Murphy",
+     "number": "23",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "formation": "4-2-3-1"
+  }
+ },
+ "changes": {
+  "home": {
+   "count": 2,
+   "out": [
+    "Lewis Dunk",
+    "Costinha"
+   ],
+   "in": [
+    "Michael Svoboda",
+    "Ferdi Kadioglu"
+   ],
+   "goalkeeper_changed": false,
+   "goalkeeper": "Bart Verbruggen",
+   "previous_goalkeeper": "Bart Verbruggen"
+  },
+  "away": {
+   "count": 3,
+   "out": [
+    "Amar Dedic",
+    "Sean Steur",
+    "Jacob Murphy"
+   ],
+   "in": [
+    "Tino Livramento",
+    "Jacob Ramsey",
+    "Anthony Elanga"
+   ],
+   "goalkeeper_changed": false,
+   "goalkeeper": "Lukás Hornícek",
+   "previous_goalkeeper": "Lukás Hornícek"
+  }
+ },
+ "player_impact": {
+  "version": "PLAYER_IMPACT_V1.0",
+  "home": {
+   "status": "OK",
+   "history_matches": 10,
+   "out": [
+    {
+     "name": "Lewis Dunk",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 4,
+       "minutes": 315,
+       "minutes_per_match": 63.0,
+       "per90": {
+        "xg": 0.01,
+        "xa": 0.04,
+        "shots": 0.29,
+        "key_passes": 0.29
+       },
+       "attack_share": 0.008
+      },
+      "10": {
+       "matches_in_data": 10,
+       "appearances": 8,
+       "minutes": 544,
+       "minutes_per_match": 54.4,
+       "per90": {
+        "xg": 0.01,
+        "xa": 0.04,
+        "shots": 0.33,
+        "key_passes": 0.5
+       },
+       "attack_share": 0.008
+      }
+     }
+    },
+    {
+     "name": "Costinha",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 5,
+       "minutes": 404,
+       "minutes_per_match": 80.8,
+       "per90": {
+        "xg": 0.1,
+        "xa": 0.04,
+        "shots": 0.89,
+        "key_passes": 0.45
+       },
+       "attack_share": 0.033
+      },
+      "10": {
+       "matches_in_data": 10,
+       "appearances": 9,
+       "minutes": 758,
+       "minutes_per_match": 75.8,
+       "per90": {
+        "xg": 0.15,
+        "xa": 0.08,
+        "shots": 1.31,
+        "key_passes": 0.59
+       },
+       "attack_share": 0.047
+      }
+     }
+    }
+   ],
+   "in": [
+    {
+     "name": "Michael Svoboda",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 2,
+       "minutes": 180,
+       "minutes_per_match": 36.0,
+       "per90": {
+        "xg": 0.0,
+        "xa": 0.08,
+        "shots": 0.0,
+        "key_passes": 0.5
+       },
+       "attack_share": 0.008
+      },
+      "10": {
+       "matches_in_data": 10,
+       "appearances": 6,
+       "minutes": 446,
+       "minutes_per_match": 44.6,
+       "per90": {
+        "xg": 0.02,
+        "xa": 0.1,
+        "shots": 0.4,
+        "key_passes": 0.4
+       },
+       "attack_share": 0.014
+      }
+     }
+    },
+    {
+     "name": "Ferdi Kadioglu",
+     "windows": null,
+     "note": "son maçlarda istatistik yok (yeni transfer / veri boşluğu)"
+    }
+   ],
+   "replacement_gap": [
+    {
+     "out": "Lewis Dunk",
+     "in": "Michael Svoboda",
+     "delta_per90": {
+      "xg": 0.01,
+      "xa": 0.06,
+      "shots": 0.07,
+      "key_passes": -0.1
+     },
+     "attack_share_delta": 0.006
+    }
+   ]
+  },
+  "away": {
+   "status": "OK",
+   "history_matches": 10,
+   "out": [
+    {
+     "name": "Amar Dedic",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 5,
+       "minutes": 401,
+       "minutes_per_match": 80.2,
+       "per90": {
+        "xg": 0.04,
+        "xa": 0.07,
+        "shots": 0.67,
+        "key_passes": 1.12
+       },
+       "attack_share": 0.046
+      },
+      "10": {
+       "matches_in_data": 10,
+       "appearances": 8,
+       "minutes": 535,
+       "minutes_per_match": 53.5,
+       "per90": {
+        "xg": 0.04,
+        "xa": 0.06,
+        "shots": 0.84,
+        "key_passes": 1.18
+       },
+       "attack_share": 0.026
+      }
+     }
+    },
+    {
+     "name": "Sean Steur",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 5,
+       "minutes": 159,
+       "minutes_per_match": 31.8,
+       "per90": {
+        "xg": 0.03,
+        "xa": 0.04,
+        "shots": 0.57,
+        "key_passes": 1.13
+       },
+       "attack_share": 0.011
+      },
+      "10": {
+       "matches_in_data": 10,
+       "appearances": 8,
+       "minutes": 297,
+       "minutes_per_match": 29.7,
+       "per90": {
+        "xg": 0.02,
+        "xa": 0.04,
+        "shots": 0.3,
+        "key_passes": 1.52
+       },
+       "attack_share": 0.008
+      }
+     }
+    },
+    {
+     "name": "Jacob Murphy",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 5,
+       "minutes": 306,
+       "minutes_per_match": 61.2,
+       "per90": {
+        "xg": 0.1,
+        "xa": 0.16,
+        "shots": 2.06,
+        "key_passes": 2.35
+       },
+       "attack_share": 0.076
+      },
+      "10": {
+       "matches_in_data": 10,
+       "appearances": 9,
+       "minutes": 578,
+       "minutes_per_match": 57.8,
+       "per90": {
+        "xg": 0.11,
+        "xa": 0.16,
+        "shots": 2.18,
+        "key_passes": 2.02
+       },
+       "attack_share": 0.078
+      }
+     }
+    }
+   ],
+   "in": [
+    {
+     "name": "Tino Livramento",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 1,
+       "minutes": 45,
+       "minutes_per_match": 9.0,
+       "per90": {
+        "xg": 0.0,
+        "xa": 0.0,
+        "shots": 0.0,
+        "key_passes": 0.0
+       },
+       "attack_share": 0.0
+      },
+      "10": {
+       "matches_in_data": 10,
+       "appearances": 3,
+       "minutes": 122,
+       "minutes_per_match": 12.2,
+       "per90": {
+        "xg": 0.0,
+        "xa": 0.01,
+        "shots": 0.0,
+        "key_passes": 0.0
+       },
+       "attack_share": 0.001
+      }
+     }
+    },
+    {
+     "name": "Jacob Ramsey",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 4,
+       "minutes": 118,
+       "minutes_per_match": 23.6,
+       "per90": {
+        "xg": 0.14,
+        "xa": 0.04,
+        "shots": 2.29,
+        "key_passes": 1.53
+       },
+       "attack_share": 0.021
+      },
+      "10": {
+       "matches_in_data": 10,
+       "appearances": 5,
+       "minutes": 201,
+       "minutes_per_match": 20.1,
+       "per90": {
+        "xg": 0.15,
+        "xa": 0.22,
+        "shots": 2.24,
+        "key_passes": 1.79
+       },
+       "attack_share": 0.037
+      }
+     }
+    },
+    {
+     "name": "Anthony Elanga",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 5,
+       "minutes": 184,
+       "minutes_per_match": 36.8,
+       "per90": {
+        "xg": 0.26,
+        "xa": 0.07,
+        "shots": 1.96,
+        "key_passes": 0.98
+       },
+       "attack_share": 0.059
+      },
+      "10": {
+       "matches_in_data": 10,
+       "appearances": 6,
+       "minutes": 208,
+       "minutes_per_match": 20.8,
+       "per90": {
+        "xg": 0.36,
+        "xa": 0.06,
+        "shots": 3.03,
+        "key_passes": 0.87
+       },
+       "attack_share": 0.043
+      }
+     }
+    }
+   ],
+   "replacement_gap": [
+    {
+     "out": "Amar Dedic",
+     "in": "Tino Livramento",
+     "delta_per90": {
+      "xg": -0.04,
+      "xa": -0.05,
+      "shots": -0.84,
+      "key_passes": -1.18
+     },
+     "attack_share_delta": -0.025
+    },
+    {
+     "out": "Sean Steur",
+     "in": "Jacob Ramsey",
+     "delta_per90": {
+      "xg": 0.13,
+      "xa": 0.18,
+      "shots": 1.94,
+      "key_passes": 0.27
+     },
+     "attack_share_delta": 0.029
+    },
+    {
+     "out": "Jacob Murphy",
+     "in": "Anthony Elanga",
+     "delta_per90": {
+      "xg": 0.25,
+      "xa": -0.1,
+      "shots": 0.85,
+      "key_passes": -1.15
+     },
+     "attack_share_delta": -0.035
+    }
+   ]
+  }
+ },
+ "missing_players": {
+  "home": [
+   {
+    "player": "Costinha",
+    "reason": "suspension",
+    "likelihood": "Late November 2026",
+    "market_value_eur": 13114407
+   },
+   {
+    "player": "Malick Junior Yalcouyé",
+    "reason": "injury",
+    "likelihood": "Early January 2027",
+    "market_value_eur": 17786963
+   },
+   {
+    "player": "Evan Ferguson",
+    "reason": "injury",
+    "likelihood": "Unknown",
+    "market_value_eur": 21065938
+   },
+   {
+    "player": "Kaoru Mitoma",
+    "reason": "injury",
+    "likelihood": "Early December 2026",
+    "market_value_eur": 16823328
+   },
+   {
+    "player": "Stefanos Tzimas",
+    "reason": "injury",
+    "likelihood": "Doubtful",
+    "market_value_eur": 24447115
+   },
+   {
+    "player": "Zadok Yohanna",
+    "reason": "injury",
+    "likelihood": "Unknown",
+    "market_value_eur": 30899391
+   }
+  ],
+  "away": [
+   {
+    "player": "Ewen Jaouen",
+    "reason": "injury",
+    "likelihood": "Early December 2026",
+    "market_value_eur": 23811733
+   },
+   {
+    "player": "Joelinton",
+    "reason": "injury",
+    "likelihood": "Mid December 2026",
+    "market_value_eur": 17949602
+   }
+  ]
+ },
+ "market": {
+  "quote_count": 408,
+  "phases": [
+   "CURRENT"
+  ],
+  "1x2": {
+   "bookmakers": 20,
+   "consensus_fair": {
+    "HOME": 0.6242,
+    "DRAW": 0.2062,
+    "AWAY": 0.1696
+   },
+   "pinnacle_fair": null,
+   "best_price": {
+    "HOME": {
+     "odds": 1.6,
+     "bookmaker": "SpreadEX",
+     "fair_odds_consensus": 1.602,
+     "ev_vs_consensus": -0.0013
+    },
+    "DRAW": {
+     "odds": 4.6,
+     "bookmaker": "Coral",
+     "fair_odds_consensus": 4.85,
+     "ev_vs_consensus": -0.0515
+    },
+    "AWAY": {
+     "odds": 5.7,
+     "bookmaker": "10bet",
+     "fair_odds_consensus": 5.896,
+     "ev_vs_consensus": -0.0333
+    }
+   },
+   "median_overround": 0.0595,
+   "devig_method": "power, median across bookmakers",
+   "opening_consensus_fair": null,
+   "movement_pp": null
+  },
+  "main_total_line": "3",
+  "totals": {
+   "1.5": {
+    "bookmakers": 20,
+    "consensus_fair": {
+     "OVER": 0.8532,
+     "UNDER": 0.1468
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 1.19,
+      "bookmaker": "Unibetuk",
+      "fair_odds_consensus": 1.172,
+      "ev_vs_consensus": 0.0153
+     },
+     "UNDER": {
+      "odds": 6.0,
+      "bookmaker": "Skybet",
+      "fair_odds_consensus": 6.812,
+      "ev_vs_consensus": -0.1192
+     }
+    },
+    "median_overround": 0.0721,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   },
+   "2.5": {
+    "bookmakers": 20,
+    "consensus_fair": {
+     "OVER": 0.6324,
+     "UNDER": 0.3676
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 1.6,
+      "bookmaker": "Unibetuk",
+      "fair_odds_consensus": 1.581,
+      "ev_vs_consensus": 0.0118
+     },
+     "UNDER": {
+      "odds": 2.7,
+      "bookmaker": "Skybet",
+      "fair_odds_consensus": 2.72,
+      "ev_vs_consensus": -0.0075
+     }
+    },
+    "median_overround": 0.0685,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   },
+   "3": {
+    "bookmakers": 3,
+    "consensus_fair": {
+     "OVER": 0.5,
+     "UNDER": 0.5
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 1.93,
+      "bookmaker": "10bet",
+      "fair_odds_consensus": 2.0,
+      "ev_vs_consensus": -0.035
+     },
+     "UNDER": {
+      "odds": 2.0,
+      "bookmaker": "bet365",
+      "fair_odds_consensus": 2.0,
+      "ev_vs_consensus": 0.0
+     }
+    },
+    "median_overround": 0.0737,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   },
+   "3.5": {
+    "bookmakers": 20,
+    "consensus_fair": {
+     "OVER": 0.3952,
+     "UNDER": 0.6048
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 2.45,
+      "bookmaker": "10bet",
+      "fair_odds_consensus": 2.53,
+      "ev_vs_consensus": -0.0318
+     },
+     "UNDER": {
+      "odds": 1.67,
+      "bookmaker": "Skybet",
+      "fair_odds_consensus": 1.653,
+      "ev_vs_consensus": 0.01
+     }
+    },
+    "median_overround": 0.0717,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   }
+  }
+ },
+ "movement_since_scan_pp": {
+  "HOME": -1.08,
+  "DRAW": 0.54,
+  "AWAY": 0.55
+ },
+ "gaps": [],
+ "decision_authority": "AI_REVIEWER_ONLY",
+ "production_decision": null
+}
