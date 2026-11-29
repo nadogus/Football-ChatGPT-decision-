@@ -626,3 +626,19 @@ _Uyarıdır, karar değildir._
 xG 0.27–0.57 · xGOT 0.45–0.21 · ceza sahası topla buluşma 8–2 · isabetli şut 3–1
 Karar için Claude'a yaz: `canlı bak 5749762`
 _Uyarıdır, karar değildir._
+
+---
+20:31 UTC
+⚡ *Canlı uyarı* — NEC Nijmegen 0-1 FC Twente (70‎’‎)
+• Açık maç: toplam xG 2.61, skor 0-1
+xG 1.53–1.08 · xGOT 0.75–0.35 · ceza sahası topla buluşma 26–22 · isabetli şut 2–3
+Karar için Claude'a yaz: `canlı bak 5781818`
+_Uyarıdır, karar değildir._
+
+---
+20:31 UTC
+⚡ *Canlı uyarı* — Como 0-0 Juventus (44‎’‎)
+• Juventus kırmızı kart gördü (1)
+xG 0.47–0.57 · xGOT 0.48–0.21 · ceza sahası topla buluşma 18–2 · isabetli şut 4–1
+Karar için Claude'a yaz: `canlı bak 5749762`
+_Uyarıdır, karar değildir._

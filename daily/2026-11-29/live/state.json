@@ -31,20 +31,11 @@
   "hAMQrC2m": "5781818",
   "S2PndPnL": "5803005",
   "nwHinxcM": "5749762",
-  "lfJ3IJEt": "5868149"
+  "lfJ3IJEt": "5868149",
+  "U103og9U": "5887687"
  },
  "alerts": {},
  "errors": [
-  {
-   "t": "2026-11-29T15:58:46.232648+00:00",
-   "match": "YZSa8McK",
-   "reason": "LOW_MATCH_SCORE"
-  },
-  {
-   "t": "2026-11-29T16:03:45.527307+00:00",
-   "match": "YZSa8McK",
-   "reason": "LOW_MATCH_SCORE"
-  },
   {
    "t": "2026-11-29T16:08:45.790652+00:00",
    "match": "YZSa8McK",
@@ -282,6 +273,16 @@
   },
   {
    "t": "2026-11-29T20:26:00.869113+00:00",
+   "fotmob_id": "5749762",
+   "reason": "ALERT_NOT_SENT"
+  },
+  {
+   "t": "2026-11-29T20:31:01.160122+00:00",
+   "fotmob_id": "5781818",
+   "reason": "ALERT_NOT_SENT"
+  },
+  {
+   "t": "2026-11-29T20:31:01.160122+00:00",
    "fotmob_id": "5749762",
    "reason": "ALERT_NOT_SENT"
   }
