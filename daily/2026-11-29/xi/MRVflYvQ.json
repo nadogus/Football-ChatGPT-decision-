@@ -1,0 +1,727 @@
+{
+ "event": "POST_XI_EVIDENCE",
+ "watch_version": "XI_WATCH_V1.0",
+ "observed_at": "2026-11-29T12:34:55.651912+00:00",
+ "minutes_before_kickoff": 55.07246813333334,
+ "match": {
+  "match_id": "MRVflYvQ",
+  "home": "Sittard",
+  "away": "Heerenveen",
+  "kickoff": "2026-11-29T13:30:00Z",
+  "competition": "Eredivisie",
+  "category": "Netherlands"
+ },
+ "xi": {
+  "official": true,
+  "source": "espn",
+  "home": {
+   "formation": "5-4-1",
+   "group": "ESPN starters",
+   "starters": [
+    {
+     "id": "espn:151900",
+     "name": "Luuk Koopmans",
+     "number": "1",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:305616",
+     "name": "Jasper Dahlhaus",
+     "number": "8",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:346817",
+     "name": "Justin Hubner",
+     "number": "28",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:297295",
+     "name": "Syb van Ottele",
+     "number": "6",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:266669",
+     "name": "Rodrigo Guth",
+     "number": "3",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:132666",
+     "name": "Ivo Pinto",
+     "number": "12",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:324486",
+     "name": "Philip Brittijn",
+     "number": "23",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:196353",
+     "name": "Kristoffer Peterson",
+     "number": "7",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:284701",
+     "name": "Mohamed Ihattaren",
+     "number": "52",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:338120",
+     "name": "Shiloh ’t Zand",
+     "number": "22",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:299929",
+     "name": "Anthony Descotte",
+     "number": "9",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "other_groups": []
+  },
+  "away": {
+   "formation": "4-2-3-1",
+   "group": "ESPN starters",
+   "starters": [
+    {
+     "id": "espn:358318",
+     "name": "Bernt Klaverboer",
+     "number": "1",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:241526",
+     "name": "Sam Kersten",
+     "number": "4",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:364727",
+     "name": "Oliver Braude",
+     "number": "45",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:290209",
+     "name": "Vasilios Zagaritis",
+     "number": "19",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:304908",
+     "name": "Mees Hilgers",
+     "number": "2",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:407207",
+     "name": "Nolhan Courtens",
+     "number": "8",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:308051",
+     "name": "Jacob Trenskow",
+     "number": "20",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:291972",
+     "name": "Ringo Meerveld",
+     "number": "10",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:378834",
+     "name": "Marcus Linday",
+     "number": "16",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:324739",
+     "name": "Levi Smans",
+     "number": "14",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:253396",
+     "name": "Dylan Vente",
+     "number": "9",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "other_groups": []
+  },
+  "reason": "OFFICIAL_11_PLUS_11_ESPN"
+ },
+ "validation": {
+  "validated": false,
+  "reason": "NO_SECOND_SOURCE(fotmob:predicted)"
+ },
+ "previous": {
+  "home": {
+   "match_id": "espn:401875542",
+   "date": "2026-11-22T15:45:00+00:00",
+   "competition": "ned.1",
+   "opponent": "Go Ahead Eagles",
+   "starters": [
+    {
+     "id": "espn:151900",
+     "name": "Luuk Koopmans",
+     "number": "1",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:266669",
+     "name": "Rodrigo Guth",
+     "number": "3",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:346817",
+     "name": "Justin Hubner",
+     "number": "28",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:297295",
+     "name": "Syb van Ottele",
+     "number": "6",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:338120",
+     "name": "Shiloh ’t Zand",
+     "number": "22",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:284701",
+     "name": "Mohamed Ihattaren",
+     "number": "52",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:324486",
+     "name": "Philip Brittijn",
+     "number": "23",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:305616",
+     "name": "Jasper Dahlhaus",
+     "number": "8",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:132666",
+     "name": "Ivo Pinto",
+     "number": "12",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:299929",
+     "name": "Anthony Descotte",
+     "number": "9",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:336547",
+     "name": "Sven Simons",
+     "number": "14",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "formation": "3-5-1-1"
+  },
+  "away": {
+   "match_id": "espn:401875546",
+   "date": "2026-11-21T20:00:00+00:00",
+   "competition": "ned.1",
+   "opponent": "FC Groningen",
+   "starters": [
+    {
+     "id": "espn:358318",
+     "name": "Bernt Klaverboer",
+     "number": "1",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:324484",
+     "name": "Maas Willemsen",
+     "number": "3",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:241526",
+     "name": "Sam Kersten",
+     "number": "4",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:290209",
+     "name": "Vasilios Zagaritis",
+     "number": "19",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:364727",
+     "name": "Oliver Braude",
+     "number": "45",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:324739",
+     "name": "Levi Smans",
+     "number": "14",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:407207",
+     "name": "Nolhan Courtens",
+     "number": "8",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:378834",
+     "name": "Marcus Linday",
+     "number": "16",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:253396",
+     "name": "Dylan Vente",
+     "number": "9",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:291972",
+     "name": "Ringo Meerveld",
+     "number": "10",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:308051",
+     "name": "Jacob Trenskow",
+     "number": "20",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "formation": "4-2-3-1"
+  }
+ },
+ "changes": {
+  "home": {
+   "count": 1,
+   "out": [
+    "Sven Simons"
+   ],
+   "in": [
+    "Kristoffer Peterson"
+   ],
+   "goalkeeper_changed": false,
+   "goalkeeper": "Luuk Koopmans",
+   "previous_goalkeeper": "Luuk Koopmans"
+  },
+  "away": {
+   "count": 1,
+   "out": [
+    "Maas Willemsen"
+   ],
+   "in": [
+    "Mees Hilgers"
+   ],
+   "goalkeeper_changed": false,
+   "goalkeeper": "Bernt Klaverboer",
+   "previous_goalkeeper": "Bernt Klaverboer"
+  }
+ },
+ "player_impact": {
+  "version": "PLAYER_IMPACT_V1.0",
+  "home": {
+   "status": "OK",
+   "history_matches": 10,
+   "out": [
+    {
+     "name": "Sven Simons",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 5,
+       "minutes": 186,
+       "minutes_per_match": 37.2,
+       "per90": {
+        "xg": 0.18,
+        "xa": 0.01,
+        "shots": 2.42,
+        "key_passes": 0.48
+       },
+       "attack_share": 0.061
+      },
+      "10": {
+       "matches_in_data": 10,
+       "appearances": 7,
+       "minutes": 237,
+       "minutes_per_match": 23.7,
+       "per90": {
+        "xg": 0.14,
+        "xa": 0.01,
+        "shots": 1.9,
+        "key_passes": 0.38
+       },
+       "attack_share": 0.03
+      }
+     }
+    }
+   ],
+   "in": [
+    {
+     "name": "Kristoffer Peterson",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 5,
+       "minutes": 325,
+       "minutes_per_match": 65.0,
+       "per90": {
+        "xg": 0.17,
+        "xa": 0.12,
+        "shots": 1.66,
+        "key_passes": 1.11
+       },
+       "attack_share": 0.152
+      },
+      "10": {
+       "matches_in_data": 10,
+       "appearances": 8,
+       "minutes": 392,
+       "minutes_per_match": 39.2,
+       "per90": {
+        "xg": 0.16,
+        "xa": 0.1,
+        "shots": 1.84,
+        "key_passes": 1.15
+       },
+       "attack_share": 0.086
+      }
+     }
+    }
+   ],
+   "replacement_gap": [
+    {
+     "out": "Sven Simons",
+     "in": "Kristoffer Peterson",
+     "delta_per90": {
+      "xg": 0.02,
+      "xa": 0.09,
+      "shots": -0.06,
+      "key_passes": 0.77
+     },
+     "attack_share_delta": 0.056
+    }
+   ]
+  },
+  "away": {
+   "status": "OK",
+   "history_matches": 10,
+   "out": [
+    {
+     "name": "Maas Willemsen",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 4,
+       "minutes": 360,
+       "minutes_per_match": 72.0,
+       "per90": {
+        "xg": 0.03,
+        "xa": 0.01,
+        "shots": 0.75,
+        "key_passes": 0.25
+       },
+       "attack_share": 0.012
+      },
+      "10": {
+       "matches_in_data": 10,
+       "appearances": 9,
+       "minutes": 806,
+       "minutes_per_match": 80.6,
+       "per90": {
+        "xg": 0.05,
+        "xa": 0.04,
+        "shots": 0.78,
+        "key_passes": 0.45
+       },
+       "attack_share": 0.026
+      }
+     }
+    }
+   ],
+   "in": [
+    {
+     "name": "Mees Hilgers",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 3,
+       "minutes": 39,
+       "minutes_per_match": 7.8,
+       "per90": {
+        "xg": 0.0,
+        "xa": 0.02,
+        "shots": 0.0,
+        "key_passes": 0.0
+       },
+       "attack_share": 0.001
+      },
+      "10": {
+       "matches_in_data": 10,
+       "appearances": 3,
+       "minutes": 39,
+       "minutes_per_match": 3.9,
+       "per90": {
+        "xg": 0.0,
+        "xa": 0.02,
+        "shots": 0.0,
+        "key_passes": 0.0
+       },
+       "attack_share": 0.0
+      }
+     }
+    }
+   ],
+   "replacement_gap": [
+    {
+     "out": "Maas Willemsen",
+     "in": "Mees Hilgers",
+     "delta_per90": {
+      "xg": -0.05,
+      "xa": -0.02,
+      "shots": -0.78,
+      "key_passes": -0.45
+     },
+     "attack_share_delta": -0.026
+    }
+   ]
+  }
+ },
+ "missing_players": {
+  "home": [],
+  "away": [
+   {
+    "player": "Hristiyan Petrov",
+    "reason": "injury",
+    "likelihood": "Mid December 2026",
+    "market_value_eur": 903552
+   }
+  ]
+ },
+ "market": {
+  "quote_count": 409,
+  "phases": [
+   "CURRENT"
+  ],
+  "1x2": {
+   "bookmakers": 20,
+   "consensus_fair": {
+    "HOME": 0.2546,
+    "DRAW": 0.2402,
+    "AWAY": 0.5052
+   },
+   "pinnacle_fair": null,
+   "best_price": {
+    "HOME": {
+     "odds": 4.0,
+     "bookmaker": "bet365",
+     "fair_odds_consensus": 3.928,
+     "ev_vs_consensus": 0.0184
+    },
+    "DRAW": {
+     "odds": 3.9,
+     "bookmaker": "Unibetuk",
+     "fair_odds_consensus": 4.163,
+     "ev_vs_consensus": -0.0632
+    },
+    "AWAY": {
+     "odds": 1.95,
+     "bookmaker": "Coral",
+     "fair_odds_consensus": 1.979,
+     "ev_vs_consensus": -0.0149
+    }
+   },
+   "median_overround": 0.0684,
+   "devig_method": "power, median across bookmakers",
+   "opening_consensus_fair": null,
+   "movement_pp": null
+  },
+  "main_total_line": "3",
+  "totals": {
+   "1.5": {
+    "bookmakers": 20,
+    "consensus_fair": {
+     "OVER": 0.8547,
+     "UNDER": 0.1453
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 1.19,
+      "bookmaker": "Unibetuk",
+      "fair_odds_consensus": 1.17,
+      "ev_vs_consensus": 0.0171
+     },
+     "UNDER": {
+      "odds": 5.5,
+      "bookmaker": "bet365",
+      "fair_odds_consensus": 6.882,
+      "ev_vs_consensus": -0.2008
+     }
+    },
+    "median_overround": 0.0772,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   },
+   "2.5": {
+    "bookmakers": 20,
+    "consensus_fair": {
+     "OVER": 0.6379,
+     "UNDER": 0.3621
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 1.58,
+      "bookmaker": "Unibetuk",
+      "fair_odds_consensus": 1.568,
+      "ev_vs_consensus": 0.0079
+     },
+     "UNDER": {
+      "odds": 2.62,
+      "bookmaker": "William Hill",
+      "fair_odds_consensus": 2.762,
+      "ev_vs_consensus": -0.0513
+     }
+    },
+    "median_overround": 0.0751,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   },
+   "3": {
+    "bookmakers": 3,
+    "consensus_fair": {
+     "OVER": 0.5336,
+     "UNDER": 0.4664
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 1.78,
+      "bookmaker": "bet365",
+      "fair_odds_consensus": 1.874,
+      "ev_vs_consensus": -0.0502
+     },
+     "UNDER": {
+      "odds": 2.03,
+      "bookmaker": "bet365",
+      "fair_odds_consensus": 2.144,
+      "ev_vs_consensus": -0.0532
+     }
+    },
+    "median_overround": 0.065,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   },
+   "3.5": {
+    "bookmakers": 20,
+    "consensus_fair": {
+     "OVER": 0.4064,
+     "UNDER": 0.5936
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 2.3,
+      "bookmaker": "Coral",
+      "fair_odds_consensus": 2.461,
+      "ev_vs_consensus": -0.0653
+     },
+     "UNDER": {
+      "odds": 1.67,
+      "bookmaker": "William Hill",
+      "fair_odds_consensus": 1.685,
+      "ev_vs_consensus": -0.0087
+     }
+    },
+    "median_overround": 0.0718,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   }
+  }
+ },
+ "movement_since_scan_pp": {
+  "HOME": -0.04,
+  "DRAW": -0.31,
+  "AWAY": 0.35
+ },
+ "gaps": [
+  "XI_SINGLE_SOURCE:ESPN_ONLY"
+ ],
+ "decision_authority": "AI_REVIEWER_ONLY",
+ "production_decision": null
+}
