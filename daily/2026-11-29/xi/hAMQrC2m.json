@@ -1,0 +1,819 @@
+{
+ "event": "POST_XI_EVIDENCE",
+ "watch_version": "XI_WATCH_V1.0",
+ "observed_at": "2026-11-29T18:06:30.917249+00:00",
+ "minutes_before_kickoff": 53.48471251666667,
+ "match": {
+  "match_id": "hAMQrC2m",
+  "home": "Nijmegen",
+  "away": "Twente",
+  "kickoff": "2026-11-29T19:00:00Z",
+  "competition": "Eredivisie",
+  "category": "Netherlands"
+ },
+ "xi": {
+  "official": true,
+  "source": "espn",
+  "home": {
+   "formation": "3-4-2-1",
+   "group": "ESPN starters",
+   "starters": [
+    {
+     "id": "espn:267573",
+     "name": "Mitchel Bakker",
+     "number": "5",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:116893",
+     "name": "Tjaronn Chery",
+     "number": "9",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:285471",
+     "name": "Willum Thór Willumsson",
+     "number": "11",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:372851",
+     "name": "Clement Bischoff",
+     "number": "99",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:276579",
+     "name": "Darko Nejasmic",
+     "number": "6",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:306806",
+     "name": "Ahmetcan Kaplan",
+     "number": "22",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:292223",
+     "name": "Gonzalo Crettaz",
+     "number": "1",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:122954",
+     "name": "Bryan Linssen",
+     "number": "30",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:122575",
+     "name": "Dusan Tadic",
+     "number": "10",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:340685",
+     "name": "Noé Lebreton",
+     "number": "20",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:335203",
+     "name": "Deveron Fonville",
+     "number": "24",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "other_groups": []
+  },
+  "away": {
+   "formation": "4-2-3-1",
+   "group": "ESPN starters",
+   "starters": [
+    {
+     "id": "espn:207780",
+     "name": "Joel Drommel",
+     "number": "16",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:169050",
+     "name": "Robin Pröpper",
+     "number": "3",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:277855",
+     "name": "Bart van Rooij",
+     "number": "28",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:399213",
+     "name": "Ruud Nijstad",
+     "number": "4",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:347026",
+     "name": "Aske Adelgaard",
+     "number": "29",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:324583",
+     "name": "Younes Taha",
+     "number": "10",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:290517",
+     "name": "Ramiz Zerrouki",
+     "number": "6",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:311168",
+     "name": "Kristian Hlynsson",
+     "number": "14",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:379956",
+     "name": "Sondre Ørjasaeter",
+     "number": "27",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:304905",
+     "name": "Daan Rots",
+     "number": "11",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:177042",
+     "name": "Wout Weghorst",
+     "number": "9",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "other_groups": []
+  },
+  "reason": "OFFICIAL_11_PLUS_11_ESPN"
+ },
+ "validation": {
+  "validated": false,
+  "reason": "NO_SECOND_SOURCE(fotmob:predicted)"
+ },
+ "previous": {
+  "home": {
+   "match_id": "espn:401875541",
+   "date": "2026-11-21T15:30:00+00:00",
+   "competition": "ned.1",
+   "opponent": "PSV Eindhoven",
+   "starters": [
+    {
+     "id": "espn:292223",
+     "name": "Gonzalo Crettaz",
+     "number": "1",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:306806",
+     "name": "Ahmetcan Kaplan",
+     "number": "22",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:335203",
+     "name": "Deveron Fonville",
+     "number": "24",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:364642",
+     "name": "Gabi Brás",
+     "number": "73",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:340685",
+     "name": "Noé Lebreton",
+     "number": "20",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:276579",
+     "name": "Darko Nejasmic",
+     "number": "6",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:267573",
+     "name": "Mitchel Bakker",
+     "number": "5",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:363412",
+     "name": "Kevin Kers",
+     "number": "34",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:122954",
+     "name": "Bryan Linssen",
+     "number": "30",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:122575",
+     "name": "Dusan Tadic",
+     "number": "10",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:116893",
+     "name": "Tjaronn Chery",
+     "number": "9",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "formation": "3-4-2-1"
+  },
+  "away": {
+   "match_id": "espn:401875545",
+   "date": "2026-11-22T11:15:00+00:00",
+   "competition": "ned.1",
+   "opponent": "Willem II",
+   "starters": [
+    {
+     "id": "espn:207780",
+     "name": "Joel Drommel",
+     "number": "16",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:399213",
+     "name": "Ruud Nijstad",
+     "number": "4",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:169050",
+     "name": "Robin Pröpper",
+     "number": "3",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:347026",
+     "name": "Aske Adelgaard",
+     "number": "29",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:277855",
+     "name": "Bart van Rooij",
+     "number": "28",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:324583",
+     "name": "Younes Taha",
+     "number": "10",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:345579",
+     "name": "Daouda Weidmann",
+     "number": "8",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:290517",
+     "name": "Ramiz Zerrouki",
+     "number": "6",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:177042",
+     "name": "Wout Weghorst",
+     "number": "9",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:379956",
+     "name": "Sondre Ørjasaeter",
+     "number": "27",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:304905",
+     "name": "Daan Rots",
+     "number": "11",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "formation": "4-2-3-1"
+  }
+ },
+ "changes": {
+  "home": {
+   "count": 2,
+   "out": [
+    "Gabi Brás",
+    "Kevin Kers"
+   ],
+   "in": [
+    "Willum Thór Willumsson",
+    "Clement Bischoff"
+   ],
+   "goalkeeper_changed": false,
+   "goalkeeper": null,
+   "previous_goalkeeper": "Gonzalo Crettaz"
+  },
+  "away": {
+   "count": 1,
+   "out": [
+    "Daouda Weidmann"
+   ],
+   "in": [
+    "Kristian Hlynsson"
+   ],
+   "goalkeeper_changed": false,
+   "goalkeeper": "Joel Drommel",
+   "previous_goalkeeper": "Joel Drommel"
+  }
+ },
+ "player_impact": {
+  "version": "PLAYER_IMPACT_V1.0",
+  "home": {
+   "status": "OK",
+   "history_matches": 10,
+   "out": [
+    {
+     "name": "Gabi Brás",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 5,
+       "minutes": 287,
+       "minutes_per_match": 57.4,
+       "per90": {
+        "xg": 0.0,
+        "xa": 0.03,
+        "shots": 0.31,
+        "key_passes": 0.63
+       },
+       "attack_share": 0.007
+      },
+      "10": {
+       "matches_in_data": 10,
+       "appearances": 8,
+       "minutes": 475,
+       "minutes_per_match": 47.5,
+       "per90": {
+        "xg": 0.01,
+        "xa": 0.04,
+        "shots": 0.38,
+        "key_passes": 0.57
+       },
+       "attack_share": 0.008
+      }
+     }
+    },
+    {
+     "name": "Kevin Kers",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 5,
+       "minutes": 249,
+       "minutes_per_match": 49.8,
+       "per90": {
+        "xg": 0.24,
+        "xa": 0.09,
+        "shots": 2.53,
+        "key_passes": 1.45
+       },
+       "attack_share": 0.05
+      },
+      "10": {
+       "matches_in_data": 10,
+       "appearances": 10,
+       "minutes": 561,
+       "minutes_per_match": 56.1,
+       "per90": {
+        "xg": 0.28,
+        "xa": 0.12,
+        "shots": 2.73,
+        "key_passes": 1.44
+       },
+       "attack_share": 0.072
+      }
+     }
+    }
+   ],
+   "in": [
+    {
+     "name": "Willum Thór Willumsson",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 5,
+       "minutes": 188,
+       "minutes_per_match": 37.6,
+       "per90": {
+        "xg": 0.24,
+        "xa": 0.08,
+        "shots": 1.44,
+        "key_passes": 1.44
+       },
+       "attack_share": 0.036
+      },
+      "10": {
+       "matches_in_data": 10,
+       "appearances": 9,
+       "minutes": 209,
+       "minutes_per_match": 20.9,
+       "per90": {
+        "xg": 0.29,
+        "xa": 0.07,
+        "shots": 1.72,
+        "key_passes": 1.29
+       },
+       "attack_share": 0.024
+      }
+     }
+    },
+    {
+     "name": "Clement Bischoff",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 5,
+       "minutes": 294,
+       "minutes_per_match": 58.8,
+       "per90": {
+        "xg": 0.33,
+        "xa": 0.39,
+        "shots": 1.53,
+        "key_passes": 3.06
+       },
+       "attack_share": 0.129
+      },
+      "10": {
+       "matches_in_data": 10,
+       "appearances": 9,
+       "minutes": 648,
+       "minutes_per_match": 64.8,
+       "per90": {
+        "xg": 0.26,
+        "xa": 0.4,
+        "shots": 2.36,
+        "key_passes": 3.06
+       },
+       "attack_share": 0.137
+      }
+     }
+    }
+   ],
+   "replacement_gap": [
+    {
+     "out": "Gabi Brás",
+     "in": "Willum Thór Willumsson",
+     "delta_per90": {
+      "xg": 0.28,
+      "xa": 0.03,
+      "shots": 1.34,
+      "key_passes": 0.72
+     },
+     "attack_share_delta": 0.016
+    },
+    {
+     "out": "Kevin Kers",
+     "in": "Clement Bischoff",
+     "delta_per90": {
+      "xg": -0.02,
+      "xa": 0.28,
+      "shots": -0.37,
+      "key_passes": 1.62
+     },
+     "attack_share_delta": 0.065
+    }
+   ]
+  },
+  "away": {
+   "status": "OK",
+   "history_matches": 10,
+   "out": [
+    {
+     "name": "Daouda Weidmann",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 4,
+       "minutes": 326,
+       "minutes_per_match": 65.2,
+       "per90": {
+        "xg": 0.53,
+        "xa": 0.34,
+        "shots": 4.97,
+        "key_passes": 2.48
+       },
+       "attack_share": 0.098
+      },
+      "10": {
+       "matches_in_data": 10,
+       "appearances": 9,
+       "minutes": 668,
+       "minutes_per_match": 66.8,
+       "per90": {
+        "xg": 0.36,
+        "xa": 0.3,
+        "shots": 4.04,
+        "key_passes": 2.43
+       },
+       "attack_share": 0.091
+      }
+     }
+    }
+   ],
+   "in": [
+    {
+     "name": "Kristian Hlynsson",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 3,
+       "minutes": 62,
+       "minutes_per_match": 12.4,
+       "per90": {
+        "xg": 0.0,
+        "xa": 0.49,
+        "shots": 0.0,
+        "key_passes": 1.45
+       },
+       "attack_share": 0.011
+      },
+      "10": {
+       "matches_in_data": 10,
+       "appearances": 7,
+       "minutes": 214,
+       "minutes_per_match": 21.4,
+       "per90": {
+        "xg": 0.2,
+        "xa": 0.3,
+        "shots": 2.52,
+        "key_passes": 1.26
+       },
+       "attack_share": 0.022
+      }
+     }
+    }
+   ],
+   "replacement_gap": [
+    {
+     "out": "Daouda Weidmann",
+     "in": "Kristian Hlynsson",
+     "delta_per90": {
+      "xg": -0.16,
+      "xa": 0.0,
+      "shots": -1.52,
+      "key_passes": -1.17
+     },
+     "attack_share_delta": -0.069
+    }
+   ]
+  }
+ },
+ "missing_players": {
+  "home": [
+   {
+    "player": "Bram Nuytinck",
+    "reason": "injury",
+    "likelihood": "Day to day",
+    "market_value_eur": 250237
+   },
+   {
+    "player": "Perr Schuurs",
+    "reason": "injury",
+    "likelihood": "Early December 2026",
+    "market_value_eur": 962194
+   },
+   {
+    "player": "Emre Mor",
+    "reason": "injury",
+    "likelihood": "Day to day",
+    "market_value_eur": 828367
+   }
+  ],
+  "away": [
+   {
+    "player": "Lars Unnerstall",
+    "reason": "injury",
+    "likelihood": "Day to day",
+    "market_value_eur": 648179
+   },
+   {
+    "player": "Krzysztof Kurowski",
+    "reason": "injury",
+    "likelihood": "Mid December 2026",
+    "market_value_eur": 783445
+   },
+   {
+    "player": "Max Bruns",
+    "reason": "injury",
+    "likelihood": "Day to day",
+    "market_value_eur": 2055194
+   },
+   {
+    "player": "Filip Thorvaldsen",
+    "reason": "injury",
+    "likelihood": "Day to day",
+    "market_value_eur": 6952380
+   },
+   {
+    "player": "Thomas van den Belt",
+    "reason": "injury",
+    "likelihood": "Mid December 2026",
+    "market_value_eur": 2247048
+   }
+  ]
+ },
+ "market": {
+  "quote_count": 407,
+  "phases": [
+   "CURRENT"
+  ],
+  "1x2": {
+   "bookmakers": 20,
+   "consensus_fair": {
+    "HOME": 0.2528,
+    "DRAW": 0.2219,
+    "AWAY": 0.5254
+   },
+   "pinnacle_fair": null,
+   "best_price": {
+    "HOME": {
+     "odds": 3.8,
+     "bookmaker": "bet365",
+     "fair_odds_consensus": 3.956,
+     "ev_vs_consensus": -0.0394
+    },
+    "DRAW": {
+     "odds": 4.2,
+     "bookmaker": "Parimatch.uk",
+     "fair_odds_consensus": 4.507,
+     "ev_vs_consensus": -0.068
+    },
+    "AWAY": {
+     "odds": 1.85,
+     "bookmaker": "BetMGM.uk",
+     "fair_odds_consensus": 1.903,
+     "ev_vs_consensus": -0.028
+    }
+   },
+   "median_overround": 0.0713,
+   "devig_method": "power, median across bookmakers",
+   "opening_consensus_fair": null,
+   "movement_pp": null
+  },
+  "main_total_line": "3.5",
+  "totals": {
+   "1.5": {
+    "bookmakers": 20,
+    "consensus_fair": {
+     "OVER": 0.9094,
+     "UNDER": 0.0906
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 1.12,
+      "bookmaker": "Unibetuk",
+      "fair_odds_consensus": 1.1,
+      "ev_vs_consensus": 0.0185
+     },
+     "UNDER": {
+      "odds": 8.0,
+      "bookmaker": "Skybet",
+      "fair_odds_consensus": 11.038,
+      "ev_vs_consensus": -0.2752
+     }
+    },
+    "median_overround": 0.0701,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   },
+   "2.5": {
+    "bookmakers": 20,
+    "consensus_fair": {
+     "OVER": 0.7192,
+     "UNDER": 0.2808
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 1.4,
+      "bookmaker": "Unibetuk",
+      "fair_odds_consensus": 1.39,
+      "ev_vs_consensus": 0.0069
+     },
+     "UNDER": {
+      "odds": 3.4,
+      "bookmaker": "bet365",
+      "fair_odds_consensus": 3.561,
+      "ev_vs_consensus": -0.0453
+     }
+    },
+    "median_overround": 0.0714,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   },
+   "3.5": {
+    "bookmakers": 20,
+    "consensus_fair": {
+     "OVER": 0.5,
+     "UNDER": 0.5
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 1.91,
+      "bookmaker": "Betfair",
+      "fair_odds_consensus": 2.0,
+      "ev_vs_consensus": -0.045
+     },
+     "UNDER": {
+      "odds": 2.0,
+      "bookmaker": "William Hill",
+      "fair_odds_consensus": 2.0,
+      "ev_vs_consensus": 0.0
+     }
+    },
+    "median_overround": 0.0753,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   }
+  }
+ },
+ "movement_since_scan_pp": {
+  "HOME": 3.82,
+  "DRAW": 0.84,
+  "AWAY": -4.65
+ },
+ "gaps": [
+  "XI_SINGLE_SOURCE:ESPN_ONLY"
+ ],
+ "decision_authority": "AI_REVIEWER_ONLY",
+ "production_decision": null
+}
