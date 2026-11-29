@@ -493,3 +493,20 @@ _Uyarıdır, karar değildir._
 xG 2.31–0.58 · xGOT 2.09–0.62 · ceza sahası topla buluşma 17–13 · isabetli şut 6–2
 Karar için Claude'a yaz: `canlı bak 5749760`
 _Uyarıdır, karar değildir._
+
+---
+19:21 UTC
+⚡ *Canlı uyarı* — Standard Liège 3-1 Club Brugge (74‎’‎)
+• Club Brugge baskın (xG 2.02–1.06) ama önde değil
+xG 1.06–2.02 · xGOT 1.49–0.68 · ceza sahası topla buluşma 32–56 · isabetli şut 6–6
+Karar için Claude'a yaz: `canlı bak 5811824`
+_Uyarıdır, karar değildir._
+
+---
+19:21 UTC
+⚡ *Canlı uyarı* — Borussia Dortmund 1-0 Bayer Leverkusen (HT)
+• Bayer Leverkusen baskın (xG 1.76–0.60) ama önde değil
+• Açık maç: toplam xG 2.36, skor 1-0
+xG 0.60–1.76 · xGOT 0.94–1.62 · ceza sahası topla buluşma 7–15 · isabetli şut 2–4
+Karar için Claude'a yaz: `canlı bak 5881233`
+_Uyarıdır, karar değildir._
