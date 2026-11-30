@@ -1,0 +1,365 @@
+{
+ "event": "POST_XI_EVIDENCE",
+ "watch_version": "XI_WATCH_V1.0",
+ "observed_at": "2026-11-30T19:33:56.309825+00:00",
+ "minutes_before_kickoff": 41.06150291666667,
+ "match": {
+  "match_id": "8WsYhJAt",
+  "home": "Casa Pia",
+  "away": "Braga",
+  "kickoff": "2026-11-30T20:15:00Z",
+  "competition": "Liga Portugal",
+  "category": "Portugal"
+ },
+ "xi": {
+  "official": true,
+  "source": "espn",
+  "home": {
+   "formation": "4-3-3",
+   "group": "ESPN starters",
+   "starters": [
+    {
+     "id": "espn:345624",
+     "name": "Mohamed Salah El Boukammiri",
+     "number": "11",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:231196",
+     "name": "Jeremy Livolant",
+     "number": "29",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:156818",
+     "name": "Sebastián Pérez",
+     "number": "24",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:228458",
+     "name": "Patrick Sequeira",
+     "number": "1",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:149660",
+     "name": "André Geraldes",
+     "number": "18",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:367661",
+     "name": "Silvi Clua",
+     "number": "16",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:386143",
+     "name": "Kaly",
+     "number": "3",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:384419",
+     "name": "João Rêgo",
+     "number": "70",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:334530",
+     "name": "Henrique Araújo",
+     "number": "9",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:301593",
+     "name": "David Sousa",
+     "number": "43",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:373713",
+     "name": "Pedro Rosas",
+     "number": "75",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "other_groups": []
+  },
+  "away": {
+   "formation": "4-2-3-1",
+   "group": "ESPN starters",
+   "starters": [
+    {
+     "id": "espn:340560",
+     "name": "Bernardo",
+     "number": "31",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:352651",
+     "name": "Diogo Travassos",
+     "number": "7",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:265984",
+     "name": "Víctor Gómez",
+     "number": "2",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:324930",
+     "name": "Gustaf Lagerbielke",
+     "number": "14",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:322209",
+     "name": "Adrian Leon Barisic",
+     "number": "37",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:303808",
+     "name": "Pau Víctor",
+     "number": "10",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:184423",
+     "name": "Ricardo Horta",
+     "number": "21",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:326029",
+     "name": "Gorby",
+     "number": "29",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:98573",
+     "name": "Gabri Martínez",
+     "number": "77",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:50959",
+     "name": "João Moutinho",
+     "number": "8",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:285434",
+     "name": "Fran Navarro",
+     "number": "9",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "other_groups": []
+  },
+  "reason": "OFFICIAL_11_PLUS_11_ESPN"
+ },
+ "validation": {
+  "validated": true,
+  "matched_share": 0.909,
+  "espn_count": 22,
+  "reason": "FOTMOB_AGREES"
+ },
+ "previous": {
+  "home": null,
+  "away": null
+ },
+ "changes": {
+  "home": null,
+  "away": null
+ },
+ "player_impact": {
+  "version": "PLAYER_IMPACT_V1.0",
+  "home": {
+   "status": "ONCEKI_KADRO_YOK"
+  },
+  "away": {
+   "status": "ONCEKI_KADRO_YOK"
+  }
+ },
+ "missing_players": {
+  "home": [
+   {
+    "player": "André Gomes",
+    "reason": "injury",
+    "likelihood": "Day to day",
+    "market_value_eur": 3335632
+   }
+  ],
+  "away": [
+   {
+    "player": "Carvalho",
+    "reason": "injury",
+    "likelihood": "Late December 2026",
+    "market_value_eur": 2237527
+   },
+   {
+    "player": "Sikou Niakaté",
+    "reason": "injury",
+    "likelihood": "Day to day",
+    "market_value_eur": 3961924
+   }
+  ]
+ },
+ "market": {
+  "quote_count": 395,
+  "phases": [
+   "CURRENT"
+  ],
+  "1x2": {
+   "bookmakers": 20,
+   "consensus_fair": {
+    "HOME": 0.1251,
+    "DRAW": 0.2108,
+    "AWAY": 0.6641
+   },
+   "pinnacle_fair": null,
+   "best_price": {
+    "HOME": {
+     "odds": 7.0,
+     "bookmaker": "Betway",
+     "fair_odds_consensus": 7.994,
+     "ev_vs_consensus": -0.1243
+    },
+    "DRAW": {
+     "odds": 4.5,
+     "bookmaker": "Skybet",
+     "fair_odds_consensus": 4.744,
+     "ev_vs_consensus": -0.0514
+    },
+    "AWAY": {
+     "odds": 1.5,
+     "bookmaker": "Coral",
+     "fair_odds_consensus": 1.506,
+     "ev_vs_consensus": -0.0038
+    }
+   },
+   "median_overround": 0.0748,
+   "devig_method": "power, median across bookmakers",
+   "opening_consensus_fair": null,
+   "movement_pp": null
+  },
+  "main_total_line": "2.5",
+  "totals": {
+   "1.5": {
+    "bookmakers": 20,
+    "consensus_fair": {
+     "OVER": 0.7463,
+     "UNDER": 0.2537
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 1.31,
+      "bookmaker": "BetMGM.uk",
+      "fair_odds_consensus": 1.34,
+      "ev_vs_consensus": -0.0223
+     },
+     "UNDER": {
+      "odds": 3.6,
+      "bookmaker": "Skybet",
+      "fair_odds_consensus": 3.942,
+      "ev_vs_consensus": -0.0867
+     }
+    },
+    "median_overround": 0.0723,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   },
+   "2.5": {
+    "bookmakers": 20,
+    "consensus_fair": {
+     "OVER": 0.4833,
+     "UNDER": 0.5167
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 1.95,
+      "bookmaker": "Coral",
+      "fair_odds_consensus": 2.069,
+      "ev_vs_consensus": -0.0576
+     },
+     "UNDER": {
+      "odds": 1.91,
+      "bookmaker": "William Hill",
+      "fair_odds_consensus": 1.935,
+      "ev_vs_consensus": -0.0131
+     }
+    },
+    "median_overround": 0.0746,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   },
+   "3.5": {
+    "bookmakers": 20,
+    "consensus_fair": {
+     "OVER": 0.2537,
+     "UNDER": 0.7463
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 3.5,
+      "bookmaker": "Betfred",
+      "fair_odds_consensus": 3.942,
+      "ev_vs_consensus": -0.1121
+     },
+     "UNDER": {
+      "odds": 1.33,
+      "bookmaker": "William Hill",
+      "fair_odds_consensus": 1.34,
+      "ev_vs_consensus": -0.0074
+     }
+    },
+    "median_overround": 0.0746,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   }
+  }
+ },
+ "movement_since_scan_pp": {
+  "HOME": 0.24,
+  "DRAW": 0.42,
+  "AWAY": -0.65
+ },
+ "gaps": [
+  "PREVIOUS_XI_UNAVAILABLE:home",
+  "PREVIOUS_XI_UNAVAILABLE:away"
+ ],
+ "decision_authority": "AI_REVIEWER_ONLY",
+ "production_decision": null
+}
