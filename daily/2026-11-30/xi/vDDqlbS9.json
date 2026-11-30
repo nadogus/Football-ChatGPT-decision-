@@ -1,0 +1,981 @@
+{
+ "event": "POST_XI_EVIDENCE",
+ "watch_version": "XI_WATCH_V1.0",
+ "observed_at": "2026-11-30T19:08:55.457085+00:00",
+ "minutes_before_kickoff": 36.07571525,
+ "match": {
+  "match_id": "vDDqlbS9",
+  "home": "Cagliari",
+  "away": "AC Milan",
+  "kickoff": "2026-11-30T19:45:00Z",
+  "competition": "Serie A",
+  "category": "Italy"
+ },
+ "xi": {
+  "official": true,
+  "source": "espn",
+  "home": {
+   "formation": "3-5-2",
+   "group": "ESPN starters",
+   "starters": [
+    {
+     "id": "espn:278987",
+     "name": "Elia Caprile",
+     "number": "1",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:361506",
+     "name": "Juan Rodríguez",
+     "number": "15",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:346596",
+     "name": "Raphael Kofler",
+     "number": "22",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:332684",
+     "name": "Zé Pedro",
+     "number": "2",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:202332",
+     "name": "Harry Winks",
+     "number": "6",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:6729",
+     "name": "Alessandro Romano",
+     "number": "4",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:324705",
+     "name": "Alieu Fadera",
+     "number": "39",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:322913",
+     "name": "Adam Obert",
+     "number": "33",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:272745",
+     "name": "Michel Adopo",
+     "number": "8",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:290545",
+     "name": "Daniel Maldini",
+     "number": "70",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:418819",
+     "name": "Paul Mendy",
+     "number": "31",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "other_groups": []
+  },
+  "away": {
+   "formation": "3-4-2-1",
+   "group": "ESPN starters",
+   "starters": [
+    {
+     "id": "espn:189026",
+     "name": "Mike Maignan",
+     "number": "16",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:324097",
+     "name": "Mario Gila",
+     "number": "34",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:309570",
+     "name": "Koni De Winter",
+     "number": "5",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:388239",
+     "name": "Sankhoun Diawara",
+     "number": "13",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:176203",
+     "name": "Adrien Rabiot",
+     "number": "12",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:307527",
+     "name": "Yunus Musah",
+     "number": "80",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:303973",
+     "name": "Ardon Jashari",
+     "number": "30",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:340678",
+     "name": "Diego Moreira",
+     "number": "22",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:225607",
+     "name": "Christian Pulisic",
+     "number": "11",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:322771",
+     "name": "Omari Hutchinson",
+     "number": "20",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:288896",
+     "name": "Gonçalo Ramos",
+     "number": "9",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "other_groups": []
+  },
+  "reason": "OFFICIAL_11_PLUS_11_ESPN"
+ },
+ "validation": {
+  "validated": true,
+  "matched_share": 1.0,
+  "espn_count": 22,
+  "reason": "FOTMOB_AGREES"
+ },
+ "previous": {
+  "home": {
+   "match_id": "espn:401875056",
+   "date": "2026-11-21T14:00:00+00:00",
+   "competition": "ita.1",
+   "opponent": "Como",
+   "starters": [
+    {
+     "id": "espn:278987",
+     "name": "Elia Caprile",
+     "number": "1",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:346596",
+     "name": "Raphael Kofler",
+     "number": "22",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:186437",
+     "name": "Alessandro Deiola",
+     "number": "14",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:332684",
+     "name": "Zé Pedro",
+     "number": "2",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:333938",
+     "name": "Jacopo Fazzini",
+     "number": "10",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:272745",
+     "name": "Michel Adopo",
+     "number": "8",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:6729",
+     "name": "Alessandro Romano",
+     "number": "4",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:322913",
+     "name": "Adam Obert",
+     "number": "33",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:411232",
+     "name": "Nicola Grandu",
+     "number": "36",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:290545",
+     "name": "Daniel Maldini",
+     "number": "70",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:418819",
+     "name": "Paul Mendy",
+     "number": "31",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "formation": "3-5-2"
+  },
+  "away": {
+   "match_id": "espn:401874989",
+   "date": "2026-11-22T17:00:00+00:00",
+   "competition": "ita.1",
+   "opponent": "Frosinone",
+   "starters": [
+    {
+     "id": "espn:189026",
+     "name": "Mike Maignan",
+     "number": "16",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:309570",
+     "name": "Koni De Winter",
+     "number": "5",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:388239",
+     "name": "Sankhoun Diawara",
+     "number": "13",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:324097",
+     "name": "Mario Gila",
+     "number": "34",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:307527",
+     "name": "Yunus Musah",
+     "number": "80",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:176203",
+     "name": "Adrien Rabiot",
+     "number": "12",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:76762",
+     "name": "Luka Modric",
+     "number": "14",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:345637",
+     "name": "Davide Bartesaghi",
+     "number": "33",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:340678",
+     "name": "Diego Moreira",
+     "number": "22",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:288896",
+     "name": "Gonçalo Ramos",
+     "number": "9",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:225607",
+     "name": "Christian Pulisic",
+     "number": "11",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "formation": "3-5-1-1"
+  }
+ },
+ "changes": {
+  "home": {
+   "count": 3,
+   "out": [
+    "Alessandro Deiola",
+    "Jacopo Fazzini",
+    "Nicola Grandu"
+   ],
+   "in": [
+    "Juan Rodríguez",
+    "Harry Winks",
+    "Alieu Fadera"
+   ],
+   "goalkeeper_changed": false,
+   "goalkeeper": "Elia Caprile",
+   "previous_goalkeeper": "Elia Caprile"
+  },
+  "away": {
+   "count": 2,
+   "out": [
+    "Luka Modric",
+    "Davide Bartesaghi"
+   ],
+   "in": [
+    "Ardon Jashari",
+    "Omari Hutchinson"
+   ],
+   "goalkeeper_changed": false,
+   "goalkeeper": "Mike Maignan",
+   "previous_goalkeeper": "Mike Maignan"
+  }
+ },
+ "player_impact": {
+  "version": "PLAYER_IMPACT_V1.0",
+  "home": {
+   "status": "OK",
+   "history_matches": 10,
+   "out": [
+    {
+     "name": "Alessandro Deiola",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 5,
+       "minutes": 424,
+       "minutes_per_match": 84.8,
+       "per90": {
+        "xg": 0.04,
+        "xa": 0.01,
+        "shots": 0.85,
+        "key_passes": 0.64
+       },
+       "attack_share": 0.03
+      },
+      "10": {
+       "matches_in_data": 10,
+       "appearances": 10,
+       "minutes": 748,
+       "minutes_per_match": 74.8,
+       "per90": {
+        "xg": 0.03,
+        "xa": 0.08,
+        "shots": 0.6,
+        "key_passes": 0.6
+       },
+       "attack_share": 0.048
+      }
+     }
+    },
+    {
+     "name": "Jacopo Fazzini",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 3,
+       "minutes": 179,
+       "minutes_per_match": 35.8,
+       "per90": {
+        "xg": 0.05,
+        "xa": 0.03,
+        "shots": 1.01,
+        "key_passes": 1.01
+       },
+       "attack_share": 0.017
+      },
+      "10": {
+       "matches_in_data": 10,
+       "appearances": 6,
+       "minutes": 303,
+       "minutes_per_match": 30.3,
+       "per90": {
+        "xg": 0.05,
+        "xa": 0.09,
+        "shots": 1.19,
+        "key_passes": 1.49
+       },
+       "attack_share": 0.026
+      }
+     }
+    },
+    {
+     "name": "Nicola Grandu",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 2,
+       "minutes": 143,
+       "minutes_per_match": 28.6,
+       "per90": {
+        "xg": 0.0,
+        "xa": 0.01,
+        "shots": 0.0,
+        "key_passes": 0.0
+       },
+       "attack_share": 0.001
+      },
+      "10": {
+       "matches_in_data": 10,
+       "appearances": 2,
+       "minutes": 143,
+       "minutes_per_match": 14.3,
+       "per90": {
+        "xg": 0.0,
+        "xa": 0.01,
+        "shots": 0.0,
+        "key_passes": 0.0
+       },
+       "attack_share": 0.001
+      }
+     }
+    }
+   ],
+   "in": [
+    {
+     "name": "Juan Rodríguez",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 5,
+       "minutes": 400,
+       "minutes_per_match": 80.0,
+       "per90": {
+        "xg": 0.01,
+        "xa": 0.0,
+        "shots": 0.68,
+        "key_passes": 0.0
+       },
+       "attack_share": 0.009
+      },
+      "10": {
+       "matches_in_data": 10,
+       "appearances": 10,
+       "minutes": 750,
+       "minutes_per_match": 75.0,
+       "per90": {
+        "xg": 0.01,
+        "xa": 0.0,
+        "shots": 0.36,
+        "key_passes": 0.0
+       },
+       "attack_share": 0.005
+      }
+     }
+    },
+    {
+     "name": "Harry Winks",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 1,
+       "minutes": 45,
+       "minutes_per_match": 9.0,
+       "per90": {
+        "xg": 0.0,
+        "xa": 0.0,
+        "shots": 0.0,
+        "key_passes": 0.0
+       },
+       "attack_share": 0.0
+      },
+      "10": {
+       "matches_in_data": 10,
+       "appearances": 6,
+       "minutes": 486,
+       "minutes_per_match": 48.6,
+       "per90": {
+        "xg": 0.04,
+        "xa": 0.01,
+        "shots": 0.56,
+        "key_passes": 0.0
+       },
+       "attack_share": 0.012
+      }
+     }
+    },
+    {
+     "name": "Alieu Fadera",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 4,
+       "minutes": 134,
+       "minutes_per_match": 26.8,
+       "per90": {
+        "xg": 0.07,
+        "xa": 0.62,
+        "shots": 2.01,
+        "key_passes": 2.01
+       },
+       "attack_share": 0.116
+      },
+      "10": {
+       "matches_in_data": 10,
+       "appearances": 9,
+       "minutes": 263,
+       "minutes_per_match": 26.3,
+       "per90": {
+        "xg": 0.08,
+        "xa": 0.44,
+        "shots": 2.05,
+        "key_passes": 2.05
+       },
+       "attack_share": 0.081
+      }
+     }
+    }
+   ],
+   "replacement_gap": [
+    {
+     "out": "Alessandro Deiola",
+     "in": "Juan Rodríguez",
+     "delta_per90": {
+      "xg": -0.02,
+      "xa": -0.08,
+      "shots": -0.24,
+      "key_passes": -0.6
+     },
+     "attack_share_delta": -0.043
+    },
+    {
+     "out": "Jacopo Fazzini",
+     "in": "Harry Winks",
+     "delta_per90": {
+      "xg": -0.01,
+      "xa": -0.08,
+      "shots": -0.63,
+      "key_passes": -1.49
+     },
+     "attack_share_delta": -0.014
+    },
+    {
+     "out": "Nicola Grandu",
+     "in": "Alieu Fadera",
+     "delta_per90": {
+      "xg": 0.08,
+      "xa": 0.43,
+      "shots": 2.05,
+      "key_passes": 2.05
+     },
+     "attack_share_delta": 0.08
+    }
+   ]
+  },
+  "away": {
+   "status": "OK",
+   "history_matches": 10,
+   "out": [
+    {
+     "name": "Luka Modric",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 4,
+       "minutes": 297,
+       "minutes_per_match": 59.4,
+       "per90": {
+        "xg": 0.02,
+        "xa": 0.1,
+        "shots": 0.61,
+        "key_passes": 0.91
+       },
+       "attack_share": 0.033
+      },
+      "10": {
+       "matches_in_data": 10,
+       "appearances": 8,
+       "minutes": 536,
+       "minutes_per_match": 53.6,
+       "per90": {
+        "xg": 0.01,
+        "xa": 0.08,
+        "shots": 0.34,
+        "key_passes": 1.18
+       },
+       "attack_share": 0.019
+      }
+     }
+    },
+    {
+     "name": "Davide Bartesaghi",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 3,
+       "minutes": 119,
+       "minutes_per_match": 23.8,
+       "per90": {
+        "xg": 0.0,
+        "xa": 0.05,
+        "shots": 0.0,
+        "key_passes": 1.51
+       },
+       "attack_share": 0.006
+      },
+      "10": {
+       "matches_in_data": 10,
+       "appearances": 7,
+       "minutes": 402,
+       "minutes_per_match": 40.2,
+       "per90": {
+        "xg": 0.28,
+        "xa": 0.17,
+        "shots": 0.9,
+        "key_passes": 1.79
+       },
+       "attack_share": 0.073
+      }
+     }
+    }
+   ],
+   "in": [
+    {
+     "name": "Ardon Jashari",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 5,
+       "minutes": 217,
+       "minutes_per_match": 43.4,
+       "per90": {
+        "xg": 0.05,
+        "xa": 0.03,
+        "shots": 0.83,
+        "key_passes": 0.41
+       },
+       "attack_share": 0.017
+      },
+      "10": {
+       "matches_in_data": 10,
+       "appearances": 10,
+       "minutes": 592,
+       "minutes_per_match": 59.2,
+       "per90": {
+        "xg": 0.05,
+        "xa": 0.04,
+        "shots": 0.91,
+        "key_passes": 0.76
+       },
+       "attack_share": 0.021
+      }
+     }
+    },
+    {
+     "name": "Omari Hutchinson",
+     "windows": {
+      "5": {
+       "matches_in_data": 5,
+       "appearances": 5,
+       "minutes": 219,
+       "minutes_per_match": 43.8,
+       "per90": {
+        "xg": 0.29,
+        "xa": 0.25,
+        "shots": 2.88,
+        "key_passes": 1.64
+       },
+       "attack_share": 0.114
+      },
+      "10": {
+       "matches_in_data": 10,
+       "appearances": 10,
+       "minutes": 509,
+       "minutes_per_match": 50.9,
+       "per90": {
+        "xg": 0.27,
+        "xa": 0.21,
+        "shots": 1.94,
+        "key_passes": 1.41
+       },
+       "attack_share": 0.097
+      }
+     }
+    }
+   ],
+   "replacement_gap": [
+    {
+     "out": "Luka Modric",
+     "in": "Ardon Jashari",
+     "delta_per90": {
+      "xg": 0.04,
+      "xa": -0.04,
+      "shots": 0.57,
+      "key_passes": -0.42
+     },
+     "attack_share_delta": 0.002
+    },
+    {
+     "out": "Davide Bartesaghi",
+     "in": "Omari Hutchinson",
+     "delta_per90": {
+      "xg": -0.01,
+      "xa": 0.04,
+      "shots": 1.04,
+      "key_passes": -0.38
+     },
+     "attack_share_delta": 0.024
+    }
+   ]
+  }
+ },
+ "missing_players": {
+  "home": [
+   {
+    "player": "Joseph Liteta",
+    "reason": "injury",
+    "likelihood": "Unknown",
+    "market_value_eur": 4563783
+   },
+   {
+    "player": "Mattia Felici",
+    "reason": "injury",
+    "likelihood": "Out for season",
+    "market_value_eur": 1486632
+   }
+  ],
+  "away": [
+   {
+    "player": "Pietro Terracciano",
+    "reason": "injury",
+    "likelihood": "Mid December 2026",
+    "market_value_eur": 578308
+   },
+   {
+    "player": "Matteo Gabbia",
+    "reason": "injury",
+    "likelihood": "Early January 2027",
+    "market_value_eur": 16648271
+   },
+   {
+    "player": "Strahinja Pavlović",
+    "reason": "injury",
+    "likelihood": "About 1-2 weeks",
+    "market_value_eur": 42008094
+   },
+   {
+    "player": "Alexis Saelemaekers",
+    "reason": "injury",
+    "likelihood": "Mid January 2027",
+    "market_value_eur": 19740345
+   },
+   {
+    "player": "Davide Bartesaghi",
+    "reason": "injury",
+    "likelihood": "Mid December 2026",
+    "market_value_eur": 27557181
+   },
+   {
+    "player": "Luka Modrić",
+    "reason": "injury",
+    "likelihood": "About 1-2 weeks",
+    "market_value_eur": 2550801
+   },
+   {
+    "player": "Ruben Loftus-Cheek",
+    "reason": "injury",
+    "likelihood": "Mid December 2026",
+    "market_value_eur": 3848842
+   },
+   {
+    "player": "Samuel Chukwueze",
+    "reason": "injury",
+    "likelihood": "Mid January 2027",
+    "market_value_eur": 17876240
+   }
+  ]
+ },
+ "market": {
+  "quote_count": 401,
+  "phases": [
+   "CURRENT"
+  ],
+  "1x2": {
+   "bookmakers": 20,
+   "consensus_fair": {
+    "HOME": 0.1864,
+    "DRAW": 0.2448,
+    "AWAY": 0.5688
+   },
+   "pinnacle_fair": null,
+   "best_price": {
+    "HOME": {
+     "odds": 5.25,
+     "bookmaker": "10bet",
+     "fair_odds_consensus": 5.365,
+     "ev_vs_consensus": -0.0214
+    },
+    "DRAW": {
+     "odds": 3.85,
+     "bookmaker": "BetUK",
+     "fair_odds_consensus": 4.085,
+     "ev_vs_consensus": -0.0575
+    },
+    "AWAY": {
+     "odds": 1.73,
+     "bookmaker": "10bet",
+     "fair_odds_consensus": 1.758,
+     "ev_vs_consensus": -0.016
+    }
+   },
+   "median_overround": 0.0668,
+   "devig_method": "power, median across bookmakers",
+   "opening_consensus_fair": null,
+   "movement_pp": null
+  },
+  "main_total_line": "2.5",
+  "totals": {
+   "1.5": {
+    "bookmakers": 20,
+    "consensus_fair": {
+     "OVER": 0.7765,
+     "UNDER": 0.2235
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 1.29,
+      "bookmaker": "Unibetuk",
+      "fair_odds_consensus": 1.288,
+      "ev_vs_consensus": 0.0017
+     },
+     "UNDER": {
+      "odds": 4.0,
+      "bookmaker": "Skybet",
+      "fair_odds_consensus": 4.474,
+      "ev_vs_consensus": -0.106
+     }
+    },
+    "median_overround": 0.0667,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   },
+   "2.5": {
+    "bookmakers": 20,
+    "consensus_fair": {
+     "OVER": 0.5222,
+     "UNDER": 0.4778
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 1.84,
+      "bookmaker": "Unibetuk",
+      "fair_odds_consensus": 1.915,
+      "ev_vs_consensus": -0.0392
+     },
+     "UNDER": {
+      "odds": 2.0,
+      "bookmaker": "Midnite",
+      "fair_odds_consensus": 2.093,
+      "ev_vs_consensus": -0.0444
+     }
+    },
+    "median_overround": 0.0645,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   },
+   "3.5": {
+    "bookmakers": 20,
+    "consensus_fair": {
+     "OVER": 0.2917,
+     "UNDER": 0.7083
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 3.2,
+      "bookmaker": "Betano.uk",
+      "fair_odds_consensus": 3.428,
+      "ev_vs_consensus": -0.0666
+     },
+     "UNDER": {
+      "odds": 1.4,
+      "bookmaker": "bet365",
+      "fair_odds_consensus": 1.412,
+      "ev_vs_consensus": -0.0084
+     }
+    },
+    "median_overround": 0.0686,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   }
+  }
+ },
+ "movement_since_scan_pp": {
+  "HOME": -1.02,
+  "DRAW": -0.7,
+  "AWAY": 1.72
+ },
+ "gaps": [],
+ "decision_authority": "AI_REVIEWER_ONLY",
+ "production_decision": null
+}
