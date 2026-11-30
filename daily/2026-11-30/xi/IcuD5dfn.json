@@ -1,0 +1,397 @@
+{
+ "event": "POST_XI_EVIDENCE",
+ "watch_version": "XI_WATCH_V1.0",
+ "observed_at": "2026-11-30T19:18:55.709251+00:00",
+ "minutes_before_kickoff": 56.07151248333333,
+ "match": {
+  "match_id": "IcuD5dfn",
+  "home": "Benfica",
+  "away": "Famalicao",
+  "kickoff": "2026-11-30T20:15:00Z",
+  "competition": "Liga Portugal",
+  "category": "Portugal"
+ },
+ "xi": {
+  "official": true,
+  "source": "espn",
+  "home": {
+   "formation": "4-2-3-1",
+   "group": "ESPN starters",
+   "starters": [
+    {
+     "id": "espn:286109",
+     "name": "Anatoliy Trubin",
+     "number": "1",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:193917",
+     "name": "Clément Lenglet",
+     "number": "2",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:329691",
+     "name": "Tomás Araújo",
+     "number": "44",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:329653",
+     "name": "Samuel Dahl",
+     "number": "26",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:265944",
+     "name": "Alexander Bah",
+     "number": "6",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:361355",
+     "name": "Claudio Echeverri",
+     "number": "30",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:224144",
+     "name": "João Palhinha",
+     "number": "36",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:308603",
+     "name": "Georgiy Sudakov",
+     "number": "10",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:220819",
+     "name": "Vangelis Pavlidis",
+     "number": "14",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:313415",
+     "name": "Andreas Schjelderup",
+     "number": "21",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:339191",
+     "name": "Gianluca Prestianni",
+     "number": "25",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "other_groups": []
+  },
+  "away": {
+   "formation": "4-2-3-1",
+   "group": "ESPN starters",
+   "starters": [
+    {
+     "id": "espn:330458",
+     "name": "Lazar Carevic",
+     "number": "25",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:362592",
+     "name": "Víctor Rofino",
+     "number": "15",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:340623",
+     "name": "Finn van Breemen",
+     "number": "4",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:313915",
+     "name": "Pedro Bondo",
+     "number": "28",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:366785",
+     "name": "Rodrigo Pinheiro",
+     "number": "17",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:370133",
+     "name": "Pedro Santos",
+     "number": "10",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:368008",
+     "name": "Mathias De Amorim",
+     "number": "14",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:261366",
+     "name": "Tom van de Looi",
+     "number": "6",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:304317",
+     "name": "Georgios Koutsias",
+     "number": "70",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:314606",
+     "name": "Sorriso",
+     "number": "7",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:362774",
+     "name": "Roméo Beney",
+     "number": "18",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "other_groups": []
+  },
+  "reason": "OFFICIAL_11_PLUS_11_ESPN"
+ },
+ "validation": {
+  "validated": true,
+  "matched_share": 1.0,
+  "espn_count": 22,
+  "reason": "FOTMOB_AGREES"
+ },
+ "previous": {
+  "home": null,
+  "away": null
+ },
+ "changes": {
+  "home": null,
+  "away": null
+ },
+ "player_impact": {
+  "version": "PLAYER_IMPACT_V1.0",
+  "home": {
+   "status": "ONCEKI_KADRO_YOK"
+  },
+  "away": {
+   "status": "ONCEKI_KADRO_YOK"
+  }
+ },
+ "missing_players": {
+  "home": [
+   {
+    "player": "Fredrik Aursnes",
+    "reason": "injury",
+    "likelihood": "Day to day",
+    "market_value_eur": 14741312
+   },
+   {
+    "player": "Leandro Barreiro",
+    "reason": "injury",
+    "likelihood": "Early July 2027",
+    "market_value_eur": 22180128
+   }
+  ],
+  "away": [
+   {
+    "player": "Tamás Szucs",
+    "reason": "injury",
+    "likelihood": "Day to day",
+    "market_value_eur": 2095480
+   },
+   {
+    "player": "Matheus Mattara",
+    "reason": "injury",
+    "likelihood": "Day to day",
+    "market_value_eur": null
+   }
+  ]
+ },
+ "market": {
+  "quote_count": 401,
+  "phases": [
+   "CURRENT"
+  ],
+  "1x2": {
+   "bookmakers": 20,
+   "consensus_fair": {
+    "HOME": 0.8549,
+    "DRAW": 0.0967,
+    "AWAY": 0.0484
+   },
+   "pinnacle_fair": null,
+   "best_price": {
+    "HOME": {
+     "odds": 1.2,
+     "bookmaker": "Coral",
+     "fair_odds_consensus": 1.17,
+     "ev_vs_consensus": 0.0259
+    },
+    "DRAW": {
+     "odds": 9.0,
+     "bookmaker": "Skybet",
+     "fair_odds_consensus": 10.341,
+     "ev_vs_consensus": -0.1297
+    },
+    "AWAY": {
+     "odds": 17.0,
+     "bookmaker": "10bet",
+     "fair_odds_consensus": 20.661,
+     "ev_vs_consensus": -0.1772
+    }
+   },
+   "median_overround": 0.0703,
+   "devig_method": "power, median across bookmakers",
+   "opening_consensus_fair": null,
+   "movement_pp": null
+  },
+  "main_total_line": "3.25",
+  "totals": {
+   "1.5": {
+    "bookmakers": 20,
+    "consensus_fair": {
+     "OVER": 0.8877,
+     "UNDER": 0.1123
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 1.13,
+      "bookmaker": "Betway",
+      "fair_odds_consensus": 1.127,
+      "ev_vs_consensus": 0.0031
+     },
+     "UNDER": {
+      "odds": 8.0,
+      "bookmaker": "Skybet",
+      "fair_odds_consensus": 8.905,
+      "ev_vs_consensus": -0.1016
+     }
+    },
+    "median_overround": 0.0678,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   },
+   "2.5": {
+    "bookmakers": 20,
+    "consensus_fair": {
+     "OVER": 0.6899,
+     "UNDER": 0.3101
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 1.4,
+      "bookmaker": "Coral",
+      "fair_odds_consensus": 1.449,
+      "ev_vs_consensus": -0.0341
+     },
+     "UNDER": {
+      "odds": 3.25,
+      "bookmaker": "William Hill",
+      "fair_odds_consensus": 3.225,
+      "ev_vs_consensus": 0.0078
+     }
+    },
+    "median_overround": 0.0705,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   },
+   "3.25": {
+    "bookmakers": 3,
+    "consensus_fair": {
+     "OVER": 0.5274,
+     "UNDER": 0.4726
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 1.83,
+      "bookmaker": "bet365",
+      "fair_odds_consensus": 1.896,
+      "ev_vs_consensus": -0.0349
+     },
+     "UNDER": {
+      "odds": 2.03,
+      "bookmaker": "bet365",
+      "fair_odds_consensus": 2.116,
+      "ev_vs_consensus": -0.0406
+     }
+    },
+    "median_overround": 0.065,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   },
+   "3.5": {
+    "bookmakers": 20,
+    "consensus_fair": {
+     "OVER": 0.4612,
+     "UNDER": 0.5388
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 2.05,
+      "bookmaker": "Unibetuk",
+      "fair_odds_consensus": 2.168,
+      "ev_vs_consensus": -0.0545
+     },
+     "UNDER": {
+      "odds": 1.91,
+      "bookmaker": "Skybet",
+      "fair_odds_consensus": 1.856,
+      "ev_vs_consensus": 0.0291
+     }
+    },
+    "median_overround": 0.078,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   }
+  }
+ },
+ "movement_since_scan_pp": {
+  "HOME": 1.08,
+  "DRAW": -1.0,
+  "AWAY": -0.08
+ },
+ "gaps": [
+  "PREVIOUS_XI_UNAVAILABLE:home",
+  "PREVIOUS_XI_UNAVAILABLE:away"
+ ],
+ "decision_authority": "AI_REVIEWER_ONLY",
+ "production_decision": null
+}
