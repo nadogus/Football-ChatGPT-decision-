@@ -1,0 +1,459 @@
+{
+ "event": "POST_XI_EVIDENCE",
+ "watch_version": "XI_WATCH_V1.0",
+ "observed_at": "2026-12-06T19:01:44.673518+00:00",
+ "minutes_before_kickoff": 58.255441366666666,
+ "match": {
+  "match_id": "tUkaf7Sj",
+  "home": "Atl. Madrid",
+  "away": "Betis",
+  "kickoff": "2026-12-06T20:00:00Z",
+  "competition": "LaLiga",
+  "category": "Spain"
+ },
+ "xi": {
+  "official": true,
+  "source": "espn",
+  "home": {
+   "formation": "4-4-2",
+   "group": "ESPN starters",
+   "starters": [
+    {
+     "id": "espn:149622",
+     "name": "Jan Oblak",
+     "number": "13",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:332613",
+     "name": "Marc Pubill",
+     "number": "18",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:368593",
+     "name": "Daniel Martinez",
+     "number": "30",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:257786",
+     "name": "Dávid Hancko",
+     "number": "17",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:206474",
+     "name": "Marcos Llorente",
+     "number": "14",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:336634",
+     "name": "Pablo Barrios",
+     "number": "8",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:323838",
+     "name": "Giuliano Simeone",
+     "number": "20",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:297373",
+     "name": "Álex Baena",
+     "number": "10",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:290802",
+     "name": "Johnny Cardoso",
+     "number": "5",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:273499",
+     "name": "Jonathan David",
+     "number": "15",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:274197",
+     "name": "Lee Kang-In",
+     "number": "7",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "other_groups": []
+  },
+  "away": {
+   "formation": "4-2-3-1",
+   "group": "ESPN starters",
+   "starters": [
+    {
+     "id": "espn:283892",
+     "name": "Álvaro Valles",
+     "number": "1",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:178978",
+     "name": "Héctor Bellerín",
+     "number": "2",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:145078",
+     "name": "Marc Bartra",
+     "number": "5",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:301526",
+     "name": "Natan",
+     "number": "4",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:213050",
+     "name": "Fran García",
+     "number": "11",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:143564",
+     "name": "Isco",
+     "number": "22",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:300912",
+     "name": "Abde Ezzalzouli",
+     "number": "10",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:227714",
+     "name": "Pablo Fornals",
+     "number": "8",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:322908",
+     "name": "Nelson Deossa",
+     "number": "18",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:242008",
+     "name": "Marc Roca",
+     "number": "21",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:336809",
+     "name": "Cucho Hernández",
+     "number": "9",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "other_groups": []
+  },
+  "reason": "OFFICIAL_11_PLUS_11_ESPN"
+ },
+ "validation": {
+  "validated": false,
+  "reason": "NO_SECOND_SOURCE(fotmob:None)"
+ },
+ "previous": {
+  "home": null,
+  "away": {
+   "match_id": "espn:401882796",
+   "date": "2026-11-28T13:00:00+00:00",
+   "competition": "esp.1",
+   "opponent": "Rayo Vallecano",
+   "starters": [
+    {
+     "id": "espn:283892",
+     "name": "Álvaro Valles",
+     "number": "1",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:301526",
+     "name": "Natan",
+     "number": "4",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:145078",
+     "name": "Marc Bartra",
+     "number": "5",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:269655",
+     "name": "Junior Firpo",
+     "number": "23",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:178978",
+     "name": "Héctor Bellerín",
+     "number": "2",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:143564",
+     "name": "Isco",
+     "number": "22",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:242008",
+     "name": "Marc Roca",
+     "number": "21",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:227714",
+     "name": "Pablo Fornals",
+     "number": "8",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:336809",
+     "name": "Cucho Hernández",
+     "number": "9",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:300912",
+     "name": "Abde Ezzalzouli",
+     "number": "10",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:281558",
+     "name": "Antony",
+     "number": "7",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "formation": "4-2-3-1"
+  }
+ },
+ "changes": {
+  "home": null,
+  "away": {
+   "count": 2,
+   "out": [
+    "Junior Firpo",
+    "Antony"
+   ],
+   "in": [
+    "Fran García",
+    "Nelson Deossa"
+   ],
+   "goalkeeper_changed": false,
+   "goalkeeper": "Álvaro Valles",
+   "previous_goalkeeper": "Álvaro Valles"
+  }
+ },
+ "player_impact": null,
+ "missing_players": {},
+ "market": {
+  "quote_count": 419,
+  "phases": [
+   "CURRENT"
+  ],
+  "1x2": {
+   "bookmakers": 20,
+   "consensus_fair": {
+    "HOME": 0.6284,
+    "DRAW": 0.2118,
+    "AWAY": 0.1599
+   },
+   "pinnacle_fair": null,
+   "best_price": {
+    "HOME": {
+     "odds": 1.58,
+     "bookmaker": "10bet",
+     "fair_odds_consensus": 1.591,
+     "ev_vs_consensus": -0.0071
+    },
+    "DRAW": {
+     "odds": 4.4,
+     "bookmaker": "10bet",
+     "fair_odds_consensus": 4.721,
+     "ev_vs_consensus": -0.0681
+    },
+    "AWAY": {
+     "odds": 6.0,
+     "bookmaker": "Betfred",
+     "fair_odds_consensus": 6.254,
+     "ev_vs_consensus": -0.0406
+    }
+   },
+   "median_overround": 0.0667,
+   "devig_method": "power, median across bookmakers",
+   "opening_consensus_fair": null,
+   "movement_pp": null
+  },
+  "main_total_line": "2.75",
+  "totals": {
+   "1.5": {
+    "bookmakers": 20,
+    "consensus_fair": {
+     "OVER": 0.8299,
+     "UNDER": 0.1701
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 1.2,
+      "bookmaker": "10bet",
+      "fair_odds_consensus": 1.205,
+      "ev_vs_consensus": -0.0041
+     },
+     "UNDER": {
+      "odds": 5.0,
+      "bookmaker": "Skybet",
+      "fair_odds_consensus": 5.879,
+      "ev_vs_consensus": -0.1495
+     }
+    },
+    "median_overround": 0.0721,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   },
+   "2.5": {
+    "bookmakers": 20,
+    "consensus_fair": {
+     "OVER": 0.5935,
+     "UNDER": 0.4065
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 1.63,
+      "bookmaker": "7BetUK",
+      "fair_odds_consensus": 1.685,
+      "ev_vs_consensus": -0.0326
+     },
+     "UNDER": {
+      "odds": 2.38,
+      "bookmaker": "Skybet",
+      "fair_odds_consensus": 2.46,
+      "ev_vs_consensus": -0.0325
+     }
+    },
+    "median_overround": 0.0694,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   },
+   "2.75": {
+    "bookmakers": 3,
+    "consensus_fair": {
+     "OVER": 0.5336,
+     "UNDER": 0.4664
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 1.78,
+      "bookmaker": "bet365",
+      "fair_odds_consensus": 1.874,
+      "ev_vs_consensus": -0.0502
+     },
+     "UNDER": {
+      "odds": 2.03,
+      "bookmaker": "bet365",
+      "fair_odds_consensus": 2.144,
+      "ev_vs_consensus": -0.0532
+     }
+    },
+    "median_overround": 0.065,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   },
+   "3.5": {
+    "bookmakers": 20,
+    "consensus_fair": {
+     "OVER": 0.3577,
+     "UNDER": 0.6423
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 2.63,
+      "bookmaker": "bet365",
+      "fair_odds_consensus": 2.796,
+      "ev_vs_consensus": -0.0592
+     },
+     "UNDER": {
+      "odds": 1.53,
+      "bookmaker": "William Hill",
+      "fair_odds_consensus": 1.557,
+      "ev_vs_consensus": -0.0173
+     }
+    },
+    "median_overround": 0.0713,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   }
+  }
+ },
+ "movement_since_scan_pp": {
+  "HOME": -2.29,
+  "DRAW": 0.94,
+  "AWAY": 1.36
+ },
+ "gaps": [
+  "FOTMOB_UNRESOLVED:HTTPError: HTTP Error 401: Unauthorized",
+  "XI_SINGLE_SOURCE:ESPN_ONLY",
+  "PREVIOUS_XI_UNAVAILABLE:home",
+  "MISSING_PLAYERS_SOURCE_EMPTY",
+  "PLAYER_IMPACT_NO_FOTMOB_DETAILS"
+ ],
+ "decision_authority": "AI_REVIEWER_ONLY",
+ "production_decision": null
+}
