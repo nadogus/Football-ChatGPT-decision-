@@ -1,6 +1,6 @@
 # Karar defteri raporu
 
-Oluşturuldu: 2026-12-05 14:39 UTC
+Oluşturuldu: 2026-12-06 14:39 UTC
 
 | ölçüt | değer |
 |---|---|
