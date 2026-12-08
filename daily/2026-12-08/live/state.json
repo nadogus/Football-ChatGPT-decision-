@@ -1,0 +1,53 @@
+{
+ "resolved": {
+  "6u9uFl3B": "5836983",
+  "vg7mDSXN": "5836984",
+  "ERF8As8k": "5836986",
+  "Eo62WOU8": "5836989",
+  "bF5XGAYb": "5836982",
+  "I1X2FIEi": "5836988"
+ },
+ "alerts": {},
+ "errors": [
+  {
+   "t": "2026-12-08T20:02:26.821909+00:00",
+   "match": "lShJ76eo",
+   "reason": "LOW_MATCH_SCORE"
+  },
+  {
+   "t": "2026-12-08T20:02:26.821909+00:00",
+   "match": "nuEG8Lx2",
+   "reason": "LOW_MATCH_SCORE"
+  },
+  {
+   "t": "2026-12-08T20:02:26.821909+00:00",
+   "fotmob_id": "5836983",
+   "reason": "HTTPError: HTTP Error 401: Unauthorized"
+  },
+  {
+   "t": "2026-12-08T20:02:26.821909+00:00",
+   "fotmob_id": "5836984",
+   "reason": "HTTPError: HTTP Error 401: Unauthorized"
+  },
+  {
+   "t": "2026-12-08T20:02:26.821909+00:00",
+   "fotmob_id": "5836986",
+   "reason": "HTTPError: HTTP Error 401: Unauthorized"
+  },
+  {
+   "t": "2026-12-08T20:02:26.821909+00:00",
+   "fotmob_id": "5836989",
+   "reason": "HTTPError: HTTP Error 401: Unauthorized"
+  },
+  {
+   "t": "2026-12-08T20:02:26.821909+00:00",
+   "fotmob_id": "5836982",
+   "reason": "HTTPError: HTTP Error 401: Unauthorized"
+  },
+  {
+   "t": "2026-12-08T20:02:26.821909+00:00",
+   "fotmob_id": "5836988",
+   "reason": "HTTPError: HTTP Error 401: Unauthorized"
+  }
+ ]
+}
