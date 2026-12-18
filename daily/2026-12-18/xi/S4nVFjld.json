@@ -1,0 +1,564 @@
+{
+ "event": "POST_XI_EVIDENCE",
+ "watch_version": "XI_WATCH_V1.0",
+ "observed_at": "2026-12-18T18:52:49.472213+00:00",
+ "minutes_before_kickoff": 37.17546311666667,
+ "match": {
+  "match_id": "S4nVFjld",
+  "home": "Bayern Munich",
+  "away": "Werder Bremen",
+  "kickoff": "2026-12-18T19:30:00Z",
+  "competition": "Bundesliga",
+  "category": "Germany"
+ },
+ "xi": {
+  "official": true,
+  "source": "espn",
+  "home": {
+   "formation": "4-2-3-1",
+   "group": "ESPN starters",
+   "starters": [
+    {
+     "id": "espn:323790",
+     "name": "Jonas Urbig",
+     "number": "40",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:157688",
+     "name": "Kim Min-Jae",
+     "number": "3",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:402841",
+     "name": "Lennart Karl",
+     "number": "42",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:236721",
+     "name": "Alphonso Davies",
+     "number": "19",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:324660",
+     "name": "Tom Bischof",
+     "number": "8",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:286831",
+     "name": "Michael Olise",
+     "number": "17",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:257390",
+     "name": "Luis Díaz",
+     "number": "14",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:120829",
+     "name": "Nathaniel Brown",
+     "number": "11",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:276329",
+     "name": "Josip Stanisic",
+     "number": "44",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:222793",
+     "name": "Dayot Upamecano",
+     "number": "2",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:178980",
+     "name": "Serge Gnabry",
+     "number": "7",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "other_groups": []
+  },
+  "away": {
+   "formation": "4-2-3-1",
+   "group": "ESPN starters",
+   "starters": [
+    {
+     "id": "espn:282646",
+     "name": "Karl Hein",
+     "number": "1",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:275844",
+     "name": "Amos Pieper",
+     "number": "5",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:334374",
+     "name": "Arthur",
+     "number": "13",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:399865",
+     "name": "Mick Schmetgens",
+     "number": "33",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:305821",
+     "name": "Oskar Wójcik",
+     "number": "3",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:270389",
+     "name": "Senne Lynen",
+     "number": "14",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:305853",
+     "name": "Marco Grüll",
+     "number": "17",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:312112",
+     "name": "Eren Dinkci",
+     "number": "18",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:340639",
+     "name": "Justin Njinmah",
+     "number": "11",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:261363",
+     "name": "Ludovit Reis",
+     "number": "15",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:170257",
+     "name": "Niclas Füllkrug",
+     "number": "10",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "other_groups": []
+  },
+  "reason": "OFFICIAL_11_PLUS_11_ESPN"
+ },
+ "validation": {
+  "validated": false,
+  "reason": "NO_SECOND_SOURCE(fotmob:None)"
+ },
+ "previous": {
+  "home": {
+   "match_id": "espn:401884707",
+   "date": "2026-12-13T16:30:00+00:00",
+   "competition": "ger.1",
+   "opponent": "TSG Hoffenheim",
+   "starters": [
+    {
+     "id": "espn:113733",
+     "name": "Sven Ulreich",
+     "number": "26",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:188052",
+     "name": "Jonathan Tah",
+     "number": "4",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:222793",
+     "name": "Dayot Upamecano",
+     "number": "2",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:97111",
+     "name": "Hiroki Ito",
+     "number": "21",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:276329",
+     "name": "Josip Stanisic",
+     "number": "44",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:120829",
+     "name": "Nathaniel Brown",
+     "number": "11",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:359370",
+     "name": "Aleksandar Pavlovic",
+     "number": "45",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:324660",
+     "name": "Tom Bischof",
+     "number": "8",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:3104145",
+     "name": "Noah Codjo-Evora",
+     "number": "36",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:257390",
+     "name": "Luis Díaz",
+     "number": "14",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:402841",
+     "name": "Lennart Karl",
+     "number": "42",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "formation": "4-2-3-1"
+  },
+  "away": {
+   "match_id": "espn:401884702",
+   "date": "2026-12-13T18:30:00+00:00",
+   "competition": "ger.1",
+   "opponent": "Bayer Leverkusen",
+   "starters": [
+    {
+     "id": "espn:282646",
+     "name": "Karl Hein",
+     "number": "1",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:232477",
+     "name": "Marco Friedl",
+     "number": "32",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:275844",
+     "name": "Amos Pieper",
+     "number": "5",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:399865",
+     "name": "Mick Schmetgens",
+     "number": "33",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:334374",
+     "name": "Arthur",
+     "number": "13",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:371689",
+     "name": "Chuki",
+     "number": "20",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:297292",
+     "name": "Youri Regeer",
+     "number": "44",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:261363",
+     "name": "Ludovit Reis",
+     "number": "15",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:170257",
+     "name": "Niclas Füllkrug",
+     "number": "10",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:305853",
+     "name": "Marco Grüll",
+     "number": "17",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:312112",
+     "name": "Eren Dinkci",
+     "number": "18",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "formation": "4-2-3-1"
+  }
+ },
+ "changes": {
+  "home": {
+   "count": 5,
+   "out": [
+    "Sven Ulreich",
+    "Jonathan Tah",
+    "Hiroki Ito",
+    "Aleksandar Pavlovic",
+    "Noah Codjo-Evora"
+   ],
+   "in": [
+    "Jonas Urbig",
+    "Kim Min-Jae",
+    "Alphonso Davies",
+    "Michael Olise",
+    "Serge Gnabry"
+   ],
+   "goalkeeper_changed": false,
+   "goalkeeper": null,
+   "previous_goalkeeper": "Sven Ulreich"
+  },
+  "away": {
+   "count": 3,
+   "out": [
+    "Marco Friedl",
+    "Chuki",
+    "Youri Regeer"
+   ],
+   "in": [
+    "Oskar Wójcik",
+    "Senne Lynen",
+    "Justin Njinmah"
+   ],
+   "goalkeeper_changed": false,
+   "goalkeeper": "Karl Hein",
+   "previous_goalkeeper": "Karl Hein"
+  }
+ },
+ "player_impact": null,
+ "missing_players": {},
+ "market": {
+  "quote_count": 436,
+  "phases": [
+   "CURRENT"
+  ],
+  "1x2": {
+   "bookmakers": 20,
+   "consensus_fair": {
+    "HOME": 0.784,
+    "DRAW": 0.1247,
+    "AWAY": 0.0913
+   },
+   "pinnacle_fair": null,
+   "best_price": {
+    "HOME": {
+     "odds": 1.3,
+     "bookmaker": "10bet",
+     "fair_odds_consensus": 1.276,
+     "ev_vs_consensus": 0.0192
+    },
+    "DRAW": {
+     "odds": 7.5,
+     "bookmaker": "Skybet",
+     "fair_odds_consensus": 8.019,
+     "ev_vs_consensus": -0.0647
+    },
+    "AWAY": {
+     "odds": 9.5,
+     "bookmaker": "7BetUK",
+     "fair_odds_consensus": 10.953,
+     "ev_vs_consensus": -0.1326
+    }
+   },
+   "median_overround": 0.0697,
+   "devig_method": "power, median across bookmakers",
+   "opening_consensus_fair": null,
+   "movement_pp": null
+  },
+  "main_total_line": "4.25",
+  "totals": {
+   "1.5": {
+    "bookmakers": 18,
+    "consensus_fair": {
+     "OVER": 0.942,
+     "UNDER": 0.058
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 1.07,
+      "bookmaker": "10bet",
+      "fair_odds_consensus": 1.062,
+      "ev_vs_consensus": 0.0079
+     },
+     "UNDER": {
+      "odds": 14.0,
+      "bookmaker": "Skybet",
+      "fair_odds_consensus": 17.241,
+      "ev_vs_consensus": -0.188
+     }
+    },
+    "median_overround": 0.0615,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   },
+   "2.5": {
+    "bookmakers": 20,
+    "consensus_fair": {
+     "OVER": 0.822,
+     "UNDER": 0.178
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 1.25,
+      "bookmaker": "Unibetuk",
+      "fair_odds_consensus": 1.217,
+      "ev_vs_consensus": 0.0275
+     },
+     "UNDER": {
+      "odds": 5.0,
+      "bookmaker": "Skybet",
+      "fair_odds_consensus": 5.618,
+      "ev_vs_consensus": -0.11
+     }
+    },
+    "median_overround": 0.0648,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   },
+   "3.5": {
+    "bookmakers": 20,
+    "consensus_fair": {
+     "OVER": 0.6284,
+     "UNDER": 0.3716
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 1.65,
+      "bookmaker": "Unibetuk",
+      "fair_odds_consensus": 1.591,
+      "ev_vs_consensus": 0.0369
+     },
+     "UNDER": {
+      "odds": 2.6,
+      "bookmaker": "Skybet",
+      "fair_odds_consensus": 2.691,
+      "ev_vs_consensus": -0.0338
+     }
+    },
+    "median_overround": 0.0685,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   },
+   "4.25": {
+    "bookmakers": 3,
+    "consensus_fair": {
+     "OVER": 0.4779,
+     "UNDER": 0.5221
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 2.0,
+      "bookmaker": "bet365",
+      "fair_odds_consensus": 2.092,
+      "ev_vs_consensus": -0.0442
+     },
+     "UNDER": {
+      "odds": 1.85,
+      "bookmaker": "bet365",
+      "fair_odds_consensus": 1.915,
+      "ev_vs_consensus": -0.0341
+     }
+    },
+    "median_overround": 0.0684,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   }
+  }
+ },
+ "movement_since_scan_pp": {
+  "HOME": 4.7,
+  "DRAW": -2.24,
+  "AWAY": -2.46
+ },
+ "gaps": [
+  "FOTMOB_UNRESOLVED:HTTPError: HTTP Error 403: Forbidden",
+  "XI_SINGLE_SOURCE:ESPN_ONLY",
+  "MISSING_PLAYERS_SOURCE_EMPTY",
+  "PLAYER_IMPACT_NO_FOTMOB_DETAILS"
+ ],
+ "decision_authority": "AI_REVIEWER_ONLY",
+ "production_decision": null
+}
