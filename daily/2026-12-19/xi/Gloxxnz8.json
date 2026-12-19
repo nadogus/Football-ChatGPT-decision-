@@ -1,0 +1,522 @@
+{
+ "event": "POST_XI_EVIDENCE",
+ "watch_version": "XI_WATCH_V1.0",
+ "observed_at": "2026-12-19T13:20:17.869276+00:00",
+ "minutes_before_kickoff": 39.702178733333334,
+ "match": {
+  "match_id": "Gloxxnz8",
+  "home": "Sassuolo",
+  "away": "Parma",
+  "kickoff": "2026-12-19T14:00:00Z",
+  "competition": "Serie A",
+  "category": "Italy"
+ },
+ "xi": {
+  "official": true,
+  "source": "espn",
+  "home": {
+   "formation": "4-3-3",
+   "group": "ESPN starters",
+   "starters": [
+    {
+     "id": "espn:272873",
+     "name": "Jay Idzes",
+     "number": "21",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:284212",
+     "name": "Kristian Thorstvedt",
+     "number": "42",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:173817",
+     "name": "Domenico Berardi",
+     "number": "10",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:286929",
+     "name": "Sebastiano Esposito",
+     "number": "94",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:259838",
+     "name": "Arijanet Muric",
+     "number": "49",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:292199",
+     "name": "Ignace van der Brempt",
+     "number": "20",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:272719",
+     "name": "Armand Laurienté",
+     "number": "45",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:194766",
+     "name": "Duje Caleta-Car",
+     "number": "15",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:347018",
+     "name": "Sulemana",
+     "number": "55",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:135743",
+     "name": "Nemanja Matic",
+     "number": "18",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:304217",
+     "name": "Rafael Obrador",
+     "number": "33",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "other_groups": []
+  },
+  "away": {
+   "formation": "3-5-2",
+   "group": "ESPN starters",
+   "starters": [
+    {
+     "id": "espn:366510",
+     "name": "Giovanni Daffara",
+     "number": "30",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:366526",
+     "name": "Mariano Troilo",
+     "number": "37",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:288540",
+     "name": "Abdoulaye Ndiaye",
+     "number": "3",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:272694",
+     "name": "Enrico Del Prato",
+     "number": "15",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:276653",
+     "name": "Adrián Bernabé",
+     "number": "10",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:316609",
+     "name": "Mandela Keita",
+     "number": "16",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:253569",
+     "name": "Pontus Almqvist",
+     "number": "11",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:286764",
+     "name": "Hans Nicolussi Caviglia",
+     "number": "41",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:261274",
+     "name": "Emanuele Valeri",
+     "number": "14",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:413818",
+     "name": "Simone Lontani",
+     "number": "76",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:361749",
+     "name": "Nesta Elphege",
+     "number": "23",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "other_groups": []
+  },
+  "reason": "OFFICIAL_11_PLUS_11_ESPN"
+ },
+ "validation": {
+  "validated": false,
+  "reason": "NO_SECOND_SOURCE(fotmob:None)"
+ },
+ "previous": {
+  "home": {
+   "match_id": "espn:401874982",
+   "date": "2026-12-12T17:00:00+00:00",
+   "competition": "ita.1",
+   "opponent": "Lecce",
+   "starters": [
+    {
+     "id": "espn:259838",
+     "name": "Arijanet Muric",
+     "number": "49",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:194766",
+     "name": "Duje Caleta-Car",
+     "number": "15",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:272873",
+     "name": "Jay Idzes",
+     "number": "21",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:304217",
+     "name": "Rafael Obrador",
+     "number": "33",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:292199",
+     "name": "Ignace van der Brempt",
+     "number": "20",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:135743",
+     "name": "Nemanja Matic",
+     "number": "18",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:284212",
+     "name": "Kristian Thorstvedt",
+     "number": "42",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:347018",
+     "name": "Sulemana",
+     "number": "55",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:286929",
+     "name": "Sebastiano Esposito",
+     "number": "94",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:272719",
+     "name": "Armand Laurienté",
+     "number": "45",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:173817",
+     "name": "Domenico Berardi",
+     "number": "10",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "formation": "4-3-3"
+  },
+  "away": {
+   "match_id": "espn:401874761",
+   "date": "2026-12-13T17:00:00+00:00",
+   "competition": "ita.1",
+   "opponent": "Fiorentina",
+   "starters": [
+    {
+     "id": "espn:366510",
+     "name": "Giovanni Daffara",
+     "number": "30",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:366526",
+     "name": "Mariano Troilo",
+     "number": "37",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:288540",
+     "name": "Abdoulaye Ndiaye",
+     "number": "3",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:272694",
+     "name": "Enrico Del Prato",
+     "number": "15",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:316609",
+     "name": "Mandela Keita",
+     "number": "16",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:276653",
+     "name": "Adrián Bernabé",
+     "number": "10",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:286764",
+     "name": "Hans Nicolussi Caviglia",
+     "number": "41",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:261274",
+     "name": "Emanuele Valeri",
+     "number": "14",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:253569",
+     "name": "Pontus Almqvist",
+     "number": "11",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:310860",
+     "name": "Matija Frigan",
+     "number": "20",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:361749",
+     "name": "Nesta Elphege",
+     "number": "23",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "formation": "3-5-2"
+  }
+ },
+ "changes": {
+  "home": {
+   "count": 0,
+   "out": [],
+   "in": [],
+   "goalkeeper_changed": false,
+   "goalkeeper": null,
+   "previous_goalkeeper": "Arijanet Muric"
+  },
+  "away": {
+   "count": 1,
+   "out": [
+    "Matija Frigan"
+   ],
+   "in": [
+    "Simone Lontani"
+   ],
+   "goalkeeper_changed": false,
+   "goalkeeper": "Giovanni Daffara",
+   "previous_goalkeeper": "Giovanni Daffara"
+  }
+ },
+ "player_impact": null,
+ "missing_players": {},
+ "market": {
+  "quote_count": 412,
+  "phases": [
+   "CURRENT"
+  ],
+  "1x2": {
+   "bookmakers": 20,
+   "consensus_fair": {
+    "HOME": 0.5538,
+    "DRAW": 0.2465,
+    "AWAY": 0.1997
+   },
+   "pinnacle_fair": null,
+   "best_price": {
+    "HOME": {
+     "odds": 1.8,
+     "bookmaker": "Betfred",
+     "fair_odds_consensus": 1.806,
+     "ev_vs_consensus": -0.0032
+    },
+    "DRAW": {
+     "odds": 3.8,
+     "bookmaker": "Skybet",
+     "fair_odds_consensus": 4.057,
+     "ev_vs_consensus": -0.0633
+    },
+    "AWAY": {
+     "odds": 4.85,
+     "bookmaker": "10bet",
+     "fair_odds_consensus": 5.008,
+     "ev_vs_consensus": -0.0315
+    }
+   },
+   "median_overround": 0.0679,
+   "devig_method": "power, median across bookmakers",
+   "opening_consensus_fair": null,
+   "movement_pp": null
+  },
+  "main_total_line": "2.5",
+  "totals": {
+   "1.5": {
+    "bookmakers": 20,
+    "consensus_fair": {
+     "OVER": 0.7765,
+     "UNDER": 0.2235
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 1.29,
+      "bookmaker": "10bet",
+      "fair_odds_consensus": 1.288,
+      "ev_vs_consensus": 0.0017
+     },
+     "UNDER": {
+      "odds": 4.0,
+      "bookmaker": "Betfair",
+      "fair_odds_consensus": 4.474,
+      "ev_vs_consensus": -0.106
+     }
+    },
+    "median_overround": 0.0667,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   },
+   "2.5": {
+    "bookmakers": 20,
+    "consensus_fair": {
+     "OVER": 0.5219,
+     "UNDER": 0.4781
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 1.87,
+      "bookmaker": "Parimatch.uk",
+      "fair_odds_consensus": 1.916,
+      "ev_vs_consensus": -0.024
+     },
+     "UNDER": {
+      "odds": 2.0,
+      "bookmaker": "SpreadEX",
+      "fair_odds_consensus": 2.092,
+      "ev_vs_consensus": -0.0438
+     }
+    },
+    "median_overround": 0.0677,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   },
+   "3.5": {
+    "bookmakers": 20,
+    "consensus_fair": {
+     "OVER": 0.2917,
+     "UNDER": 0.7083
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 3.25,
+      "bookmaker": "Parimatch.uk",
+      "fair_odds_consensus": 3.428,
+      "ev_vs_consensus": -0.052
+     },
+     "UNDER": {
+      "odds": 1.4,
+      "bookmaker": "SpreadEX",
+      "fair_odds_consensus": 1.412,
+      "ev_vs_consensus": -0.0084
+     }
+    },
+    "median_overround": 0.0665,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   }
+  }
+ },
+ "movement_since_scan_pp": {
+  "HOME": 1.59,
+  "DRAW": -0.7,
+  "AWAY": -0.89
+ },
+ "gaps": [
+  "FOTMOB_UNRESOLVED:HTTPError: HTTP Error 403: Forbidden",
+  "XI_SINGLE_SOURCE:ESPN_ONLY",
+  "MISSING_PLAYERS_SOURCE_EMPTY",
+  "PLAYER_IMPACT_NO_FOTMOB_DETAILS"
+ ],
+ "decision_authority": "AI_REVIEWER_ONLY",
+ "production_decision": null
+}
