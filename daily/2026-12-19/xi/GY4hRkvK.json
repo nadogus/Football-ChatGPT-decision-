@@ -1,0 +1,556 @@
+{
+ "event": "POST_XI_EVIDENCE",
+ "watch_version": "XI_WATCH_V1.0",
+ "observed_at": "2026-12-19T17:37:19.940730+00:00",
+ "minutes_before_kickoff": 22.6676545,
+ "match": {
+  "match_id": "GY4hRkvK",
+  "home": "Alverca",
+  "away": "Gil Vicente",
+  "kickoff": "2026-12-19T18:00:00Z",
+  "competition": "Liga Portugal",
+  "category": "Portugal"
+ },
+ "xi": {
+  "official": true,
+  "source": "espn",
+  "home": {
+   "formation": "3-4-3",
+   "group": "ESPN starters",
+   "starters": [
+    {
+     "id": "espn:302601",
+     "name": "Matheus Mendes",
+     "number": "31",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:120708",
+     "name": "Sergi Gómez",
+     "number": "21",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:360071",
+     "name": "Julián Martinez",
+     "number": "3",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:364697",
+     "name": "Steven Baseya",
+     "number": "14",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:304380",
+     "name": "Ian Luccas",
+     "number": "25",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:399003",
+     "name": "Davy Gui",
+     "number": "6",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:380857",
+     "name": "Isaac James",
+     "number": "12",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:381436",
+     "name": "Diogo Spencer",
+     "number": "20",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:329667",
+     "name": "Dawda Camara",
+     "number": "19",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:260804",
+     "name": "André Vidigal",
+     "number": "7",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:321359",
+     "name": "Chiquinho",
+     "number": "10",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "other_groups": []
+  },
+  "away": {
+   "formation": "4-2-3-1",
+   "group": "ESPN starters",
+   "starters": [
+    {
+     "id": "espn:266667",
+     "name": "Lucão",
+     "number": "30",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:183070",
+     "name": "Buatu",
+     "number": "39",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:354375",
+     "name": "Antonio Espigares",
+     "number": "3",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:402224",
+     "name": "David Moreira",
+     "number": "45",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:400593",
+     "name": "José Silva",
+     "number": "2",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:332042",
+     "name": "Santi García",
+     "number": "10",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:407341",
+     "name": "Agustín Moreira",
+     "number": "27",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:338296",
+     "name": "Zé Carlos",
+     "number": "6",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:382870",
+     "name": "Walace França",
+     "number": "9",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:405552",
+     "name": "Gil Martins",
+     "number": "20",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:172285",
+     "name": "Murilo",
+     "number": "77",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "other_groups": []
+  },
+  "reason": "OFFICIAL_11_PLUS_11_ESPN"
+ },
+ "validation": {
+  "validated": false,
+  "reason": "NO_SECOND_SOURCE(fotmob:None)"
+ },
+ "previous": {
+  "home": {
+   "match_id": "espn:401885367",
+   "date": "2026-12-13T18:00:00+00:00",
+   "competition": "por.1",
+   "opponent": "Vitória de Guimaraes",
+   "starters": [
+    {
+     "id": "espn:302601",
+     "name": "Matheus Mendes",
+     "number": "31",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:120708",
+     "name": "Sergi Gómez",
+     "number": "21",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:360071",
+     "name": "Julián Martinez",
+     "number": "3",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:364697",
+     "name": "Steven Baseya",
+     "number": "14",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:399003",
+     "name": "Davy Gui",
+     "number": "6",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:304380",
+     "name": "Ian Luccas",
+     "number": "25",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:380857",
+     "name": "Isaac James",
+     "number": "12",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:381436",
+     "name": "Diogo Spencer",
+     "number": "20",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:329667",
+     "name": "Dawda Camara",
+     "number": "19",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:321359",
+     "name": "Chiquinho",
+     "number": "10",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:314864",
+     "name": "Lucas Figueiredo",
+     "number": "22",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "formation": "3-4-3"
+  },
+  "away": {
+   "match_id": "espn:401885372",
+   "date": "2026-12-12T20:30:00+00:00",
+   "competition": "por.1",
+   "opponent": "Sporting CP",
+   "starters": [
+    {
+     "id": "espn:266667",
+     "name": "Lucão",
+     "number": "30",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:183070",
+     "name": "Buatu",
+     "number": "39",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:354375",
+     "name": "Antonio Espigares",
+     "number": "3",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:402224",
+     "name": "David Moreira",
+     "number": "45",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:169400",
+     "name": "Ricardo Esgaio",
+     "number": "47",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:338296",
+     "name": "Zé Carlos",
+     "number": "6",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:364640",
+     "name": "Diogo Prioste",
+     "number": "86",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:332042",
+     "name": "Santi García",
+     "number": "10",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:223292",
+     "name": "Mohamed Kaba",
+     "number": "99",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:405552",
+     "name": "Gil Martins",
+     "number": "20",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:172285",
+     "name": "Murilo",
+     "number": "77",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "formation": "4-3-3"
+  }
+ },
+ "changes": {
+  "home": {
+   "count": 1,
+   "out": [
+    "Lucas Figueiredo"
+   ],
+   "in": [
+    "André Vidigal"
+   ],
+   "goalkeeper_changed": false,
+   "goalkeeper": "Matheus Mendes",
+   "previous_goalkeeper": "Matheus Mendes"
+  },
+  "away": {
+   "count": 3,
+   "out": [
+    "Ricardo Esgaio",
+    "Diogo Prioste",
+    "Mohamed Kaba"
+   ],
+   "in": [
+    "José Silva",
+    "Agustín Moreira",
+    "Walace França"
+   ],
+   "goalkeeper_changed": false,
+   "goalkeeper": "Lucão",
+   "previous_goalkeeper": "Lucão"
+  }
+ },
+ "player_impact": null,
+ "missing_players": {},
+ "market": {
+  "quote_count": 388,
+  "phases": [
+   "CURRENT"
+  ],
+  "1x2": {
+   "bookmakers": 20,
+   "consensus_fair": {
+    "HOME": 0.4052,
+    "DRAW": 0.2965,
+    "AWAY": 0.2983
+   },
+   "pinnacle_fair": null,
+   "best_price": {
+    "HOME": {
+     "odds": 2.4,
+     "bookmaker": "Unibetuk",
+     "fair_odds_consensus": 2.468,
+     "ev_vs_consensus": -0.0275
+    },
+    "DRAW": {
+     "odds": 3.25,
+     "bookmaker": "Unibetuk",
+     "fair_odds_consensus": 3.373,
+     "ev_vs_consensus": -0.0364
+    },
+    "AWAY": {
+     "odds": 3.3,
+     "bookmaker": "SpreadEX",
+     "fair_odds_consensus": 3.352,
+     "ev_vs_consensus": -0.0156
+    }
+   },
+   "median_overround": 0.0803,
+   "devig_method": "power, median across bookmakers",
+   "opening_consensus_fair": null,
+   "movement_pp": null
+  },
+  "main_total_line": "2.25",
+  "totals": {
+   "1.5": {
+    "bookmakers": 20,
+    "consensus_fair": {
+     "OVER": 0.7037,
+     "UNDER": 0.2963
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 1.42,
+      "bookmaker": "Unibetuk",
+      "fair_odds_consensus": 1.421,
+      "ev_vs_consensus": -0.0007
+     },
+     "UNDER": {
+      "odds": 3.0,
+      "bookmaker": "William Hill",
+      "fair_odds_consensus": 3.375,
+      "ev_vs_consensus": -0.1111
+     }
+    },
+    "median_overround": 0.0743,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   },
+   "2.25": {
+    "bookmakers": 3,
+    "consensus_fair": {
+     "OVER": 0.5,
+     "UNDER": 0.5
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 1.98,
+      "bookmaker": "bet365",
+      "fair_odds_consensus": 2.0,
+      "ev_vs_consensus": -0.01
+     },
+     "UNDER": {
+      "odds": 1.91,
+      "bookmaker": "10bet",
+      "fair_odds_consensus": 2.0,
+      "ev_vs_consensus": -0.045
+     }
+    },
+    "median_overround": 0.07,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   },
+   "2.5": {
+    "bookmakers": 20,
+    "consensus_fair": {
+     "OVER": 0.4219,
+     "UNDER": 0.5781
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 2.2,
+      "bookmaker": "Unibetuk",
+      "fair_odds_consensus": 2.37,
+      "ev_vs_consensus": -0.0718
+     },
+     "UNDER": {
+      "odds": 1.7,
+      "bookmaker": "William Hill",
+      "fair_odds_consensus": 1.73,
+      "ev_vs_consensus": -0.0172
+     }
+    },
+    "median_overround": 0.0734,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   },
+   "3.5": {
+    "bookmakers": 20,
+    "consensus_fair": {
+     "OVER": 0.2072,
+     "UNDER": 0.7928
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 4.2,
+      "bookmaker": "Skybet",
+      "fair_odds_consensus": 4.826,
+      "ev_vs_consensus": -0.1298
+     },
+     "UNDER": {
+      "odds": 1.25,
+      "bookmaker": "Unibetuk",
+      "fair_odds_consensus": 1.261,
+      "ev_vs_consensus": -0.009
+     }
+    },
+    "median_overround": 0.0738,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   }
+  }
+ },
+ "movement_since_scan_pp": {
+  "HOME": 0.75,
+  "DRAW": 0.27,
+  "AWAY": -1.03
+ },
+ "gaps": [
+  "FOTMOB_UNRESOLVED:HTTPError: HTTP Error 403: Forbidden",
+  "XI_SINGLE_SOURCE:ESPN_ONLY",
+  "MISSING_PLAYERS_SOURCE_EMPTY",
+  "PLAYER_IMPACT_NO_FOTMOB_DETAILS"
+ ],
+ "decision_authority": "AI_REVIEWER_ONLY",
+ "production_decision": null
+}
