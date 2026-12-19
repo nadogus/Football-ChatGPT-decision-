@@ -1,0 +1,536 @@
+{
+ "event": "POST_XI_EVIDENCE",
+ "watch_version": "XI_WATCH_V1.0",
+ "observed_at": "2026-12-19T13:40:17.386748+00:00",
+ "minutes_before_kickoff": 49.71022086666667,
+ "match": {
+  "match_id": "44W2Uk3k",
+  "home": "Augsburg",
+  "away": "Paderborn",
+  "kickoff": "2026-12-19T14:30:00Z",
+  "competition": "Bundesliga",
+  "category": "Germany"
+ },
+ "xi": {
+  "official": true,
+  "source": "espn",
+  "home": {
+   "formation": "3-4-2-1",
+   "group": "ESPN starters",
+   "starters": [
+    {
+     "id": "espn:228507",
+     "name": "Finn Dahmen",
+     "number": "1",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:266657",
+     "name": "Yannik Keitel",
+     "number": "14",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:370703",
+     "name": "Juma Bah",
+     "number": "35",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:345106",
+     "name": "Calvin Brackelmann",
+     "number": "2",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:228503",
+     "name": "Alexis Claude-Maurice",
+     "number": "20",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:207623",
+     "name": "Marius Wolf",
+     "number": "27",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:399214",
+     "name": "Hennes Behrens",
+     "number": "16",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:333837",
+     "name": "Anton Kade",
+     "number": "30",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:308908",
+     "name": "Fabian Rieder",
+     "number": "32",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:282885",
+     "name": "Han-Noah Massengo",
+     "number": "4",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:146804",
+     "name": "Michael Gregoritsch",
+     "number": "11",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "other_groups": []
+  },
+  "away": {
+   "formation": "3-4-2-1",
+   "group": "ESPN starters",
+   "starters": [
+    {
+     "id": "espn:319415",
+     "name": "Nahuel Nicolas Noll",
+     "number": "15",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:371806",
+     "name": "Tjark Scheller",
+     "number": "25",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:245940",
+     "name": "Felix Götze",
+     "number": "20",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:366828",
+     "name": "Jonah Sticker",
+     "number": "3",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:220823",
+     "name": "Tom Baack",
+     "number": "6",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:366370",
+     "name": "Jano Horst",
+     "number": "21",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:332543",
+     "name": "Stefano Marino",
+     "number": "30",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:251639",
+     "name": "Raphael Obermair",
+     "number": "23",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:338837",
+     "name": "Santiago Castaneda",
+     "number": "5",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:386466",
+     "name": "Deniz Zeitler",
+     "number": "38",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:231764",
+     "name": "Steffen Tigges",
+     "number": "27",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "other_groups": []
+  },
+  "reason": "OFFICIAL_11_PLUS_11_ESPN"
+ },
+ "validation": {
+  "validated": false,
+  "reason": "NO_SECOND_SOURCE(fotmob:None)"
+ },
+ "previous": {
+  "home": {
+   "match_id": "espn:401884709",
+   "date": "2026-12-12T14:30:00+00:00",
+   "competition": "ger.1",
+   "opponent": "Borussia Dortmund",
+   "starters": [
+    {
+     "id": "espn:228507",
+     "name": "Finn Dahmen",
+     "number": "1",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:297165",
+     "name": "Chrislain Matsima",
+     "number": "5",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:345106",
+     "name": "Calvin Brackelmann",
+     "number": "2",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:370703",
+     "name": "Juma Bah",
+     "number": "35",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:308908",
+     "name": "Fabian Rieder",
+     "number": "32",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:306928",
+     "name": "Robin Fellhauer",
+     "number": "19",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:399214",
+     "name": "Hennes Behrens",
+     "number": "16",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:207623",
+     "name": "Marius Wolf",
+     "number": "27",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:332689",
+     "name": "Rodrigo Ribeiro",
+     "number": "9",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:359207",
+     "name": "Mert Kömür",
+     "number": "10",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:333837",
+     "name": "Anton Kade",
+     "number": "30",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "formation": "3-4-2-1"
+  },
+  "away": {
+   "match_id": "espn:401884701",
+   "date": "2026-12-12T14:30:00+00:00",
+   "competition": "ger.1",
+   "opponent": "SV Elversberg",
+   "starters": [
+    {
+     "id": "espn:319415",
+     "name": "Nahuel Nicolas Noll",
+     "number": "15",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:371806",
+     "name": "Tjark Scheller",
+     "number": "25",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:364892",
+     "name": "Mattes Hansen",
+     "number": "22",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:245940",
+     "name": "Felix Götze",
+     "number": "20",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:338837",
+     "name": "Santiago Castaneda",
+     "number": "5",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:220823",
+     "name": "Tom Baack",
+     "number": "6",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:406466",
+     "name": "Ruben Müller",
+     "number": "2",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:3098337",
+     "name": "Clemens Lippmann",
+     "number": "29",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:366370",
+     "name": "Jano Horst",
+     "number": "21",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:231764",
+     "name": "Steffen Tigges",
+     "number": "27",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:332543",
+     "name": "Stefano Marino",
+     "number": "30",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "formation": "3-1-4-2"
+  }
+ },
+ "changes": {
+  "home": {
+   "count": 4,
+   "out": [
+    "Chrislain Matsima",
+    "Robin Fellhauer",
+    "Rodrigo Ribeiro",
+    "Mert Kömür"
+   ],
+   "in": [
+    "Yannik Keitel",
+    "Alexis Claude-Maurice",
+    "Han-Noah Massengo",
+    "Michael Gregoritsch"
+   ],
+   "goalkeeper_changed": false,
+   "goalkeeper": "Finn Dahmen",
+   "previous_goalkeeper": "Finn Dahmen"
+  },
+  "away": {
+   "count": 3,
+   "out": [
+    "Mattes Hansen",
+    "Ruben Müller",
+    "Clemens Lippmann"
+   ],
+   "in": [
+    "Jonah Sticker",
+    "Raphael Obermair",
+    "Deniz Zeitler"
+   ],
+   "goalkeeper_changed": false,
+   "goalkeeper": "Nahuel Nicolas Noll",
+   "previous_goalkeeper": "Nahuel Nicolas Noll"
+  }
+ },
+ "player_impact": null,
+ "missing_players": {},
+ "market": {
+  "quote_count": 411,
+  "phases": [
+   "CURRENT"
+  ],
+  "1x2": {
+   "bookmakers": 20,
+   "consensus_fair": {
+    "HOME": 0.6506,
+    "DRAW": 0.1826,
+    "AWAY": 0.1667
+   },
+   "pinnacle_fair": null,
+   "best_price": {
+    "HOME": {
+     "odds": 1.53,
+     "bookmaker": "Coral",
+     "fair_odds_consensus": 1.537,
+     "ev_vs_consensus": -0.0046
+    },
+    "DRAW": {
+     "odds": 5.0,
+     "bookmaker": "Coral",
+     "fair_odds_consensus": 5.476,
+     "ev_vs_consensus": -0.087
+    },
+    "AWAY": {
+     "odds": 6.2,
+     "bookmaker": "10bet",
+     "fair_odds_consensus": 5.999,
+     "ev_vs_consensus": 0.0335
+    }
+   },
+   "median_overround": 0.0672,
+   "devig_method": "power, median across bookmakers",
+   "opening_consensus_fair": null,
+   "movement_pp": null
+  },
+  "main_total_line": "3.5",
+  "totals": {
+   "1.5": {
+    "bookmakers": 20,
+    "consensus_fair": {
+     "OVER": 0.9094,
+     "UNDER": 0.0906
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 1.1,
+      "bookmaker": "Unibetuk",
+      "fair_odds_consensus": 1.1,
+      "ev_vs_consensus": 0.0003
+     },
+     "UNDER": {
+      "odds": 9.0,
+      "bookmaker": "Skybet",
+      "fair_odds_consensus": 11.038,
+      "ev_vs_consensus": -0.1846
+     }
+    },
+    "median_overround": 0.0686,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   },
+   "2.5": {
+    "bookmakers": 20,
+    "consensus_fair": {
+     "OVER": 0.73,
+     "UNDER": 0.27
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 1.36,
+      "bookmaker": "bet365",
+      "fair_odds_consensus": 1.37,
+      "ev_vs_consensus": -0.0072
+     },
+     "UNDER": {
+      "odds": 3.5,
+      "bookmaker": "Skybet",
+      "fair_odds_consensus": 3.704,
+      "ev_vs_consensus": -0.055
+     }
+    },
+    "median_overround": 0.0633,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   },
+   "3.5": {
+    "bookmakers": 20,
+    "consensus_fair": {
+     "OVER": 0.517,
+     "UNDER": 0.483
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 1.91,
+      "bookmaker": "bet365",
+      "fair_odds_consensus": 1.934,
+      "ev_vs_consensus": -0.0125
+     },
+     "UNDER": {
+      "odds": 2.0,
+      "bookmaker": "William Hill",
+      "fair_odds_consensus": 2.07,
+      "ev_vs_consensus": -0.034
+     }
+    },
+    "median_overround": 0.0684,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   }
+  }
+ },
+ "movement_since_scan_pp": {
+  "HOME": 1.17,
+  "DRAW": -0.45,
+  "AWAY": -0.73
+ },
+ "gaps": [
+  "FOTMOB_UNRESOLVED:HTTPError: HTTP Error 403: Forbidden",
+  "XI_SINGLE_SOURCE:ESPN_ONLY",
+  "MISSING_PLAYERS_SOURCE_EMPTY",
+  "PLAYER_IMPACT_NO_FOTMOB_DETAILS"
+ ],
+ "decision_authority": "AI_REVIEWER_ONLY",
+ "production_decision": null
+}
