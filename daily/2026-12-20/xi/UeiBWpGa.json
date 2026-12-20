@@ -1,0 +1,552 @@
+{
+ "event": "POST_XI_EVIDENCE",
+ "watch_version": "XI_WATCH_V1.0",
+ "observed_at": "2026-12-20T19:31:21.637659+00:00",
+ "minutes_before_kickoff": 58.63937235,
+ "match": {
+  "match_id": "UeiBWpGa",
+  "home": "Santa Clara",
+  "away": "Vitoria Guimaraes",
+  "kickoff": "2026-12-20T20:30:00Z",
+  "competition": "Liga Portugal",
+  "category": "Portugal"
+ },
+ "xi": {
+  "official": true,
+  "source": "espn",
+  "home": {
+   "formation": "4-2-3-1",
+   "group": "ESPN starters",
+   "starters": [
+    {
+     "id": "espn:236200",
+     "name": "Lucas França",
+     "number": "1",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:3100806",
+     "name": "Emanuel Moreira",
+     "number": "21",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:383095",
+     "name": "Henrique Silva",
+     "number": "3",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:256866",
+     "name": "Guilherme Romão",
+     "number": "5",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:412880",
+     "name": "Tiago Duarte",
+     "number": "80",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:364653",
+     "name": "João Gonçalves",
+     "number": "17",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:306663",
+     "name": "Pedro Ferreira",
+     "number": "6",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:403567",
+     "name": "Djé",
+     "number": "8",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:215726",
+     "name": "Gonçalo Paciência",
+     "number": "9",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:382869",
+     "name": "Sorriso",
+     "number": "99",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:338644",
+     "name": "Brenner",
+     "number": "10",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "other_groups": []
+  },
+  "away": {
+   "formation": "4-2-3-1",
+   "group": "ESPN starters",
+   "starters": [
+    {
+     "id": "espn:312523",
+     "name": "Oliwier Zych",
+     "number": "48",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:327899",
+     "name": "Ahmed Sidibé",
+     "number": "5",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:275239",
+     "name": "Toni Borevkovic",
+     "number": "21",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:3113930",
+     "name": "Tomás Ferreira Rodrigues",
+     "number": "72",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:362062",
+     "name": "Tony Strata",
+     "number": "23",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:206714",
+     "name": "Samu",
+     "number": "20",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:345751",
+     "name": "Gonçalo Nogueira",
+     "number": "8",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:333208",
+     "name": "Lohann Doucet",
+     "number": "44",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:322491",
+     "name": "Alioune Ndoye",
+     "number": "24",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:252095",
+     "name": "Oumar Camara",
+     "number": "7",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:351586",
+     "name": "Gustavo da Silva",
+     "number": "11",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "other_groups": []
+  },
+  "reason": "OFFICIAL_11_PLUS_11_ESPN"
+ },
+ "validation": {
+  "validated": false,
+  "reason": "NO_SECOND_SOURCE(fotmob:None)"
+ },
+ "previous": {
+  "home": {
+   "match_id": "espn:401885373",
+   "date": "2026-12-12T15:30:00+00:00",
+   "competition": "por.1",
+   "opponent": "Estoril",
+   "starters": [
+    {
+     "id": "espn:236200",
+     "name": "Lucas França",
+     "number": "1",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:3100806",
+     "name": "Emanuel Moreira",
+     "number": "21",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:141692",
+     "name": "Pedro Pacheco",
+     "number": "4",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:256866",
+     "name": "Guilherme Romão",
+     "number": "5",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:412880",
+     "name": "Tiago Duarte",
+     "number": "80",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:403567",
+     "name": "Djé",
+     "number": "8",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:306663",
+     "name": "Pedro Ferreira",
+     "number": "6",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:318190",
+     "name": "Daniel Borges",
+     "number": "41",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:215726",
+     "name": "Gonçalo Paciência",
+     "number": "9",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:338644",
+     "name": "Brenner",
+     "number": "10",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:298067",
+     "name": "Vinícius Lopes",
+     "number": "70",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "formation": "4-2-3-1"
+  },
+  "away": {
+   "match_id": "espn:401885367",
+   "date": "2026-12-13T18:00:00+00:00",
+   "competition": "por.1",
+   "opponent": "Alverca",
+   "starters": [
+    {
+     "id": "espn:312523",
+     "name": "Oliwier Zych",
+     "number": "48",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:327899",
+     "name": "Ahmed Sidibé",
+     "number": "5",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:275239",
+     "name": "Toni Borevkovic",
+     "number": "21",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:3113930",
+     "name": "Tomás Ferreira Rodrigues",
+     "number": "72",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:362062",
+     "name": "Tony Strata",
+     "number": "23",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:206714",
+     "name": "Samu",
+     "number": "20",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:333208",
+     "name": "Lohann Doucet",
+     "number": "44",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:345751",
+     "name": "Gonçalo Nogueira",
+     "number": "8",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:322491",
+     "name": "Alioune Ndoye",
+     "number": "24",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:252095",
+     "name": "Oumar Camara",
+     "number": "7",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:351586",
+     "name": "Gustavo da Silva",
+     "number": "11",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "formation": "4-2-3-1"
+  }
+ },
+ "changes": {
+  "home": {
+   "count": 3,
+   "out": [
+    "Pedro Pacheco",
+    "Daniel Borges",
+    "Vinícius Lopes"
+   ],
+   "in": [
+    "Henrique Silva",
+    "João Gonçalves",
+    "Sorriso"
+   ],
+   "goalkeeper_changed": false,
+   "goalkeeper": "Lucas França",
+   "previous_goalkeeper": "Lucas França"
+  },
+  "away": {
+   "count": 0,
+   "out": [],
+   "in": [],
+   "goalkeeper_changed": false,
+   "goalkeeper": "Oliwier Zych",
+   "previous_goalkeeper": "Oliwier Zych"
+  }
+ },
+ "player_impact": null,
+ "missing_players": {},
+ "market": {
+  "quote_count": 386,
+  "phases": [
+   "CURRENT"
+  ],
+  "1x2": {
+   "bookmakers": 20,
+   "consensus_fair": {
+    "HOME": 0.3598,
+    "DRAW": 0.2917,
+    "AWAY": 0.3485
+   },
+   "pinnacle_fair": null,
+   "best_price": {
+    "HOME": {
+     "odds": 2.7,
+     "bookmaker": "Ladbrokes",
+     "fair_odds_consensus": 2.779,
+     "ev_vs_consensus": -0.0285
+    },
+    "DRAW": {
+     "odds": 3.3,
+     "bookmaker": "bet365",
+     "fair_odds_consensus": 3.428,
+     "ev_vs_consensus": -0.0374
+    },
+    "AWAY": {
+     "odds": 2.8,
+     "bookmaker": "Unibetuk",
+     "fair_odds_consensus": 2.869,
+     "ev_vs_consensus": -0.0242
+    }
+   },
+   "median_overround": 0.0727,
+   "devig_method": "power, median across bookmakers",
+   "opening_consensus_fair": null,
+   "movement_pp": null
+  },
+  "main_total_line": "2.25",
+  "totals": {
+   "1.5": {
+    "bookmakers": 20,
+    "consensus_fair": {
+     "OVER": 0.7055,
+     "UNDER": 0.2945
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 1.42,
+      "bookmaker": "Unibetuk",
+      "fair_odds_consensus": 1.417,
+      "ev_vs_consensus": 0.0018
+     },
+     "UNDER": {
+      "odds": 3.25,
+      "bookmaker": "William Hill",
+      "fair_odds_consensus": 3.396,
+      "ev_vs_consensus": -0.0429
+     }
+    },
+    "median_overround": 0.0773,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   },
+   "2.25": {
+    "bookmakers": 3,
+    "consensus_fair": {
+     "OVER": 0.5,
+     "UNDER": 0.5
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 1.93,
+      "bookmaker": "bet365",
+      "fair_odds_consensus": 2.0,
+      "ev_vs_consensus": -0.035
+     },
+     "UNDER": {
+      "odds": 1.93,
+      "bookmaker": "bet365",
+      "fair_odds_consensus": 2.0,
+      "ev_vs_consensus": -0.035
+     }
+    },
+    "median_overround": 0.07,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   },
+   "2.5": {
+    "bookmakers": 20,
+    "consensus_fair": {
+     "OVER": 0.429,
+     "UNDER": 0.571
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 2.2,
+      "bookmaker": "Unibetuk",
+      "fair_odds_consensus": 2.331,
+      "ev_vs_consensus": -0.0562
+     },
+     "UNDER": {
+      "odds": 1.7,
+      "bookmaker": "William Hill",
+      "fair_odds_consensus": 1.751,
+      "ev_vs_consensus": -0.0293
+     }
+    },
+    "median_overround": 0.075,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   },
+   "3.5": {
+    "bookmakers": 20,
+    "consensus_fair": {
+     "OVER": 0.2095,
+     "UNDER": 0.7905
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 4.2,
+      "bookmaker": "Parimatch.uk",
+      "fair_odds_consensus": 4.773,
+      "ev_vs_consensus": -0.1201
+     },
+     "UNDER": {
+      "odds": 1.25,
+      "bookmaker": "Unibetuk",
+      "fair_odds_consensus": 1.265,
+      "ev_vs_consensus": -0.0119
+     }
+    },
+    "median_overround": 0.0697,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   }
+  }
+ },
+ "movement_since_scan_pp": {
+  "HOME": -1.08,
+  "DRAW": -0.2,
+  "AWAY": 1.28
+ },
+ "gaps": [
+  "FOTMOB_UNRESOLVED:HTTPError: HTTP Error 403: Forbidden",
+  "XI_SINGLE_SOURCE:ESPN_ONLY",
+  "MISSING_PLAYERS_SOURCE_EMPTY",
+  "PLAYER_IMPACT_NO_FOTMOB_DETAILS"
+ ],
+ "decision_authority": "AI_REVIEWER_ONLY",
+ "production_decision": null
+}
