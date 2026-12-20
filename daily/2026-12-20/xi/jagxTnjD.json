@@ -1,0 +1,463 @@
+{
+ "event": "POST_XI_EVIDENCE",
+ "watch_version": "XI_WATCH_V1.0",
+ "observed_at": "2026-12-20T14:46:09.908334+00:00",
+ "minutes_before_kickoff": 28.8348611,
+ "match": {
+  "match_id": "jagxTnjD",
+  "home": "Celta Vigo",
+  "away": "Atl. Madrid",
+  "kickoff": "2026-12-20T15:15:00Z",
+  "competition": "LaLiga",
+  "category": "Spain"
+ },
+ "xi": {
+  "official": true,
+  "source": "espn",
+  "home": {
+   "formation": "3-4-3",
+   "group": "ESPN starters",
+   "starters": [
+    {
+     "id": "espn:144720",
+     "name": "Andrei Radu",
+     "number": "13",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:195790",
+     "name": "Carl Starfelt",
+     "number": "2",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:376147",
+     "name": "Javi Rodríguez",
+     "number": "20",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:384643",
+     "name": "Yoel Lago",
+     "number": "18",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:414293",
+     "name": "Hugo Burcio",
+     "number": "30",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:297829",
+     "name": "Ilaix Moriba",
+     "number": "6",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:331586",
+     "name": "Javi Rueda",
+     "number": "17",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:298343",
+     "name": "Sergio Carreira",
+     "number": "5",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:138448",
+     "name": "Pablo Durán",
+     "number": "11",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:415036",
+     "name": "Ángel Arcos",
+     "number": "31",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:188391",
+     "name": "Hugo Álvarez",
+     "number": "23",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "other_groups": []
+  },
+  "away": {
+   "formation": "4-4-2",
+   "group": "ESPN starters",
+   "starters": [
+    {
+     "id": "espn:149622",
+     "name": "Jan Oblak",
+     "number": "13",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:166396",
+     "name": "Alejandro Grimaldo",
+     "number": "22",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:206474",
+     "name": "Marcos Llorente",
+     "number": "14",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:257786",
+     "name": "Dávid Hancko",
+     "number": "17",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:96970",
+     "name": "Cristian Romero",
+     "number": "21",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:290802",
+     "name": "Johnny Cardoso",
+     "number": "5",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:140791",
+     "name": "Koke",
+     "number": "6",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:336634",
+     "name": "Pablo Barrios",
+     "number": "8",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:323838",
+     "name": "Giuliano Simeone",
+     "number": "20",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:328289",
+     "name": "Arnau Ortiz",
+     "number": "16",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:274197",
+     "name": "Lee Kang-In",
+     "number": "7",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "other_groups": []
+  },
+  "reason": "OFFICIAL_11_PLUS_11_ESPN"
+ },
+ "validation": {
+  "validated": false,
+  "reason": "NO_SECOND_SOURCE(fotmob:None)"
+ },
+ "previous": {
+  "home": {
+   "match_id": "espn:401882772",
+   "date": "2026-12-14T20:00:00+00:00",
+   "competition": "esp.1",
+   "opponent": "Espanyol",
+   "starters": [
+    {
+     "id": "espn:144720",
+     "name": "Andrei Radu",
+     "number": "13",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:384643",
+     "name": "Yoel Lago",
+     "number": "18",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:146127",
+     "name": "Marcos Alonso",
+     "number": "3",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:376147",
+     "name": "Javi Rodríguez",
+     "number": "20",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:414293",
+     "name": "Hugo Burcio",
+     "number": "30",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:240235",
+     "name": "Aleix Febas",
+     "number": "14",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:231838",
+     "name": "Javi Galán",
+     "number": "22",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:331586",
+     "name": "Javi Rueda",
+     "number": "17",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:138448",
+     "name": "Pablo Durán",
+     "number": "11",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:188391",
+     "name": "Hugo Álvarez",
+     "number": "23",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:279904",
+     "name": "Ferran Jutglà",
+     "number": "9",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "formation": "3-4-3"
+  },
+  "away": null
+ },
+ "changes": {
+  "home": {
+   "count": 4,
+   "out": [
+    "Marcos Alonso",
+    "Aleix Febas",
+    "Javi Galán",
+    "Ferran Jutglà"
+   ],
+   "in": [
+    "Carl Starfelt",
+    "Ilaix Moriba",
+    "Sergio Carreira",
+    "Ángel Arcos"
+   ],
+   "goalkeeper_changed": false,
+   "goalkeeper": "Andrei Radu",
+   "previous_goalkeeper": "Andrei Radu"
+  },
+  "away": null
+ },
+ "player_impact": null,
+ "missing_players": {},
+ "market": {
+  "quote_count": 397,
+  "phases": [
+   "CURRENT"
+  ],
+  "1x2": {
+   "bookmakers": 20,
+   "consensus_fair": {
+    "HOME": 0.2274,
+    "DRAW": 0.2769,
+    "AWAY": 0.4957
+   },
+   "pinnacle_fair": null,
+   "best_price": {
+    "HOME": {
+     "odds": 4.33,
+     "bookmaker": "10bet",
+     "fair_odds_consensus": 4.398,
+     "ev_vs_consensus": -0.0154
+    },
+    "DRAW": {
+     "odds": 3.5,
+     "bookmaker": "bet365",
+     "fair_odds_consensus": 3.611,
+     "ev_vs_consensus": -0.0309
+    },
+    "AWAY": {
+     "odds": 2.0,
+     "bookmaker": "William Hill",
+     "fair_odds_consensus": 2.017,
+     "ev_vs_consensus": -0.0086
+    }
+   },
+   "median_overround": 0.0691,
+   "devig_method": "power, median across bookmakers",
+   "opening_consensus_fair": null,
+   "movement_pp": null
+  },
+  "main_total_line": "2.25",
+  "totals": {
+   "1.5": {
+    "bookmakers": 20,
+    "consensus_fair": {
+     "OVER": 0.7037,
+     "UNDER": 0.2963
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 1.42,
+      "bookmaker": "Unibetuk",
+      "fair_odds_consensus": 1.421,
+      "ev_vs_consensus": -0.0007
+     },
+     "UNDER": {
+      "odds": 3.25,
+      "bookmaker": "William Hill",
+      "fair_odds_consensus": 3.375,
+      "ev_vs_consensus": -0.037
+     }
+    },
+    "median_overround": 0.0691,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   },
+   "2.25": {
+    "bookmakers": 3,
+    "consensus_fair": {
+     "OVER": 0.4881,
+     "UNDER": 0.5119
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 1.98,
+      "bookmaker": "bet365",
+      "fair_odds_consensus": 2.049,
+      "ev_vs_consensus": -0.0336
+     },
+     "UNDER": {
+      "odds": 1.88,
+      "bookmaker": "bet365",
+      "fair_odds_consensus": 1.954,
+      "ev_vs_consensus": -0.0376
+     }
+    },
+    "median_overround": 0.07,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   },
+   "2.5": {
+    "bookmakers": 20,
+    "consensus_fair": {
+     "OVER": 0.427,
+     "UNDER": 0.573
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 2.2,
+      "bookmaker": "Betfair",
+      "fair_odds_consensus": 2.342,
+      "ev_vs_consensus": -0.0606
+     },
+     "UNDER": {
+      "odds": 1.7,
+      "bookmaker": "William Hill",
+      "fair_odds_consensus": 1.745,
+      "ev_vs_consensus": -0.0259
+     }
+    },
+    "median_overround": 0.0712,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   },
+   "3.5": {
+    "bookmakers": 20,
+    "consensus_fair": {
+     "OVER": 0.2039,
+     "UNDER": 0.7961
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 4.2,
+      "bookmaker": "10bet",
+      "fair_odds_consensus": 4.904,
+      "ev_vs_consensus": -0.1436
+     },
+     "UNDER": {
+      "odds": 1.25,
+      "bookmaker": "William Hill",
+      "fair_odds_consensus": 1.256,
+      "ev_vs_consensus": -0.0049
+     }
+    },
+    "median_overround": 0.0697,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   }
+  }
+ },
+ "movement_since_scan_pp": {
+  "HOME": -2.04,
+  "DRAW": -0.6,
+  "AWAY": 2.64
+ },
+ "gaps": [
+  "FOTMOB_UNRESOLVED:HTTPError: HTTP Error 403: Forbidden",
+  "XI_SINGLE_SOURCE:ESPN_ONLY",
+  "PREVIOUS_XI_UNAVAILABLE:away",
+  "MISSING_PLAYERS_SOURCE_EMPTY",
+  "PLAYER_IMPACT_NO_FOTMOB_DETAILS"
+ ],
+ "decision_authority": "AI_REVIEWER_ONLY",
+ "production_decision": null
+}

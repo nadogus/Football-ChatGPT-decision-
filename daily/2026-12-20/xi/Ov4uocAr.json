@@ -1,0 +1,463 @@
+{
+ "event": "POST_XI_EVIDENCE",
+ "watch_version": "XI_WATCH_V1.0",
+ "observed_at": "2026-12-20T14:46:09.908334+00:00",
+ "minutes_before_kickoff": 13.834861100000001,
+ "match": {
+  "match_id": "Ov4uocAr",
+  "home": "St. Truiden",
+  "away": "Kortrijk",
+  "kickoff": "2026-12-20T15:00:00Z",
+  "competition": "Jupiler Pro League",
+  "category": "Belgium"
+ },
+ "xi": {
+  "official": true,
+  "source": "espn",
+  "home": {
+   "formation": "4-2-3-1",
+   "group": "ESPN starters",
+   "starters": [
+    {
+     "id": "espn:327161",
+     "name": "Leo Brian Kokubo",
+     "number": "16",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:363541",
+     "name": "Robert-Jan Vanwesemael",
+     "number": "60",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:202728",
+     "name": "Shogo Taniguchi",
+     "number": "5",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:328492",
+     "name": "Kota Takai",
+     "number": "4",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:251089",
+     "name": "Joederik Pupe",
+     "number": "23",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:291750",
+     "name": "Nathanaël Mbuku",
+     "number": "11",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:241304",
+     "name": "Abdoulage Sissako",
+     "number": "8",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:336494",
+     "name": "Nelson Ishiwatari",
+     "number": "18",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:417984",
+     "name": "Shion Shinkawa",
+     "number": "99",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:330042",
+     "name": "Ilias Sebaoui",
+     "number": "10",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:322244",
+     "name": "Samed Bazdar",
+     "number": "9",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "other_groups": []
+  },
+  "away": {
+   "formation": "4-3-3",
+   "group": "ESPN starters",
+   "starters": [
+    {
+     "id": "espn:238233",
+     "name": "Marko Ilic",
+     "number": "31",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:386389",
+     "name": "Axel Drouhin",
+     "number": "21",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:355866",
+     "name": "Harrison Murray-Campbell",
+     "number": "4",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:326895",
+     "name": "Matthew Anderson",
+     "number": "3",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:324658",
+     "name": "Rudy Kohon",
+     "number": "36",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:303751",
+     "name": "Jamie Roche",
+     "number": "24",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:3135529",
+     "name": "Anthony Philips",
+     "number": "70",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:195532",
+     "name": "Brecht Dejaegere",
+     "number": "19",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:260236",
+     "name": "Goduine Koyalipou",
+     "number": "10",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:355120",
+     "name": "Ken Masui",
+     "number": "71",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:366835",
+     "name": "Shandre Campbell",
+     "number": "11",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "other_groups": []
+  },
+  "reason": "OFFICIAL_11_PLUS_11_ESPN"
+ },
+ "validation": {
+  "validated": false,
+  "reason": "NO_SECOND_SOURCE(fotmob:None)"
+ },
+ "previous": {
+  "home": null,
+  "away": {
+   "match_id": "espn:401878923",
+   "date": "2026-12-12T15:00:00+00:00",
+   "competition": "bel.1",
+   "opponent": "Lommel SK",
+   "starters": [
+    {
+     "id": "espn:379459",
+     "name": "Tristen Alliet",
+     "number": "77",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:355866",
+     "name": "Harrison Murray-Campbell",
+     "number": "4",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:363950",
+     "name": "James Willy Ndjeungoue",
+     "number": "5",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:386389",
+     "name": "Axel Drouhin",
+     "number": "21",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:303751",
+     "name": "Jamie Roche",
+     "number": "24",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:195532",
+     "name": "Brecht Dejaegere",
+     "number": "19",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:326895",
+     "name": "Matthew Anderson",
+     "number": "3",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:402525",
+     "name": "Mohamed Fofana",
+     "number": "15",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:260236",
+     "name": "Goduine Koyalipou",
+     "number": "10",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:355120",
+     "name": "Ken Masui",
+     "number": "71",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:214764",
+     "name": "Thierry Ambrose",
+     "number": "68",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "formation": "3-4-3"
+  }
+ },
+ "changes": {
+  "home": null,
+  "away": {
+   "count": 4,
+   "out": [
+    "Tristen Alliet",
+    "James Willy Ndjeungoue",
+    "Mohamed Fofana",
+    "Thierry Ambrose"
+   ],
+   "in": [
+    "Marko Ilic",
+    "Rudy Kohon",
+    "Anthony Philips",
+    "Shandre Campbell"
+   ],
+   "goalkeeper_changed": true,
+   "goalkeeper": "Marko Ilic",
+   "previous_goalkeeper": "Tristen Alliet"
+  }
+ },
+ "player_impact": null,
+ "missing_players": {},
+ "market": {
+  "quote_count": 407,
+  "phases": [
+   "CURRENT"
+  ],
+  "1x2": {
+   "bookmakers": 20,
+   "consensus_fair": {
+    "HOME": 0.7167,
+    "DRAW": 0.1644,
+    "AWAY": 0.1189
+   },
+   "pinnacle_fair": null,
+   "best_price": {
+    "HOME": {
+     "odds": 1.4,
+     "bookmaker": "Coral",
+     "fair_odds_consensus": 1.395,
+     "ev_vs_consensus": 0.0034
+    },
+    "DRAW": {
+     "odds": 5.4,
+     "bookmaker": "10bet",
+     "fair_odds_consensus": 6.083,
+     "ev_vs_consensus": -0.1122
+    },
+    "AWAY": {
+     "odds": 7.0,
+     "bookmaker": "Midnite",
+     "fair_odds_consensus": 8.41,
+     "ev_vs_consensus": -0.1677
+    }
+   },
+   "median_overround": 0.0947,
+   "devig_method": "power, median across bookmakers",
+   "opening_consensus_fair": null,
+   "movement_pp": null
+  },
+  "main_total_line": "3.25",
+  "totals": {
+   "1.5": {
+    "bookmakers": 20,
+    "consensus_fair": {
+     "OVER": 0.8835,
+     "UNDER": 0.1165
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 1.14,
+      "bookmaker": "Unibetuk",
+      "fair_odds_consensus": 1.132,
+      "ev_vs_consensus": 0.0072
+     },
+     "UNDER": {
+      "odds": 7.5,
+      "bookmaker": "Skybet",
+      "fair_odds_consensus": 8.584,
+      "ev_vs_consensus": -0.1262
+     }
+    },
+    "median_overround": 0.0748,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   },
+   "2.5": {
+    "bookmakers": 20,
+    "consensus_fair": {
+     "OVER": 0.6827,
+     "UNDER": 0.3173
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 1.45,
+      "bookmaker": "Unibetuk",
+      "fair_odds_consensus": 1.465,
+      "ev_vs_consensus": -0.0101
+     },
+     "UNDER": {
+      "odds": 3.0,
+      "bookmaker": "10bet",
+      "fair_odds_consensus": 3.152,
+      "ev_vs_consensus": -0.0481
+     }
+    },
+    "median_overround": 0.0779,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   },
+   "3.25": {
+    "bookmakers": 3,
+    "consensus_fair": {
+     "OVER": 0.5212,
+     "UNDER": 0.4788
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 1.83,
+      "bookmaker": "bet365",
+      "fair_odds_consensus": 1.919,
+      "ev_vs_consensus": -0.0462
+     },
+     "UNDER": {
+      "odds": 2.0,
+      "bookmaker": "10bet",
+      "fair_odds_consensus": 2.089,
+      "ev_vs_consensus": -0.0424
+     }
+    },
+    "median_overround": 0.065,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   },
+   "3.5": {
+    "bookmakers": 20,
+    "consensus_fair": {
+     "OVER": 0.4478,
+     "UNDER": 0.5522
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 2.15,
+      "bookmaker": "Unibetuk",
+      "fair_odds_consensus": 2.233,
+      "ev_vs_consensus": -0.0372
+     },
+     "UNDER": {
+      "odds": 1.8,
+      "bookmaker": "10bet",
+      "fair_odds_consensus": 1.811,
+      "ev_vs_consensus": -0.006
+     }
+    },
+    "median_overround": 0.076,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   }
+  }
+ },
+ "movement_since_scan_pp": {
+  "HOME": 3.4,
+  "DRAW": -1.16,
+  "AWAY": -2.23
+ },
+ "gaps": [
+  "FOTMOB_UNRESOLVED:HTTPError: HTTP Error 403: Forbidden",
+  "XI_SINGLE_SOURCE:ESPN_ONLY",
+  "PREVIOUS_XI_UNAVAILABLE:home",
+  "MISSING_PLAYERS_SOURCE_EMPTY",
+  "PLAYER_IMPACT_NO_FOTMOB_DETAILS"
+ ],
+ "decision_authority": "AI_REVIEWER_ONLY",
+ "production_decision": null
+}
