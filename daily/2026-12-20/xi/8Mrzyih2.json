@@ -1,0 +1,526 @@
+{
+ "event": "POST_XI_EVIDENCE",
+ "watch_version": "XI_WATCH_V1.0",
+ "observed_at": "2026-12-20T15:16:09.633442+00:00",
+ "minutes_before_kickoff": 43.839442633333334,
+ "match": {
+  "match_id": "8Mrzyih2",
+  "home": "Besiktas",
+  "away": "Rizespor",
+  "kickoff": "2026-12-20T16:00:00Z",
+  "competition": "Super Lig",
+  "category": "Turkey"
+ },
+ "xi": {
+  "official": true,
+  "source": "espn",
+  "home": {
+   "formation": "4-1-4-1",
+   "group": "ESPN starters",
+   "starters": [
+    {
+     "id": "espn:205750",
+     "name": "Alexander Nübel",
+     "number": "1",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:280711",
+     "name": "Emir Han Topcu",
+     "number": "53",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:283682",
+     "name": "Tiago Djaló",
+     "number": "35",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:225563",
+     "name": "Salih Özcan",
+     "number": "6",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:345243",
+     "name": "Kassoum Ouattara",
+     "number": "11",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:216420",
+     "name": "Amir Murillo",
+     "number": "62",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:272700",
+     "name": "Orkun Kökçü",
+     "number": "10",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:319985",
+     "name": "Junior Olaitan",
+     "number": "15",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:384290",
+     "name": "Ilhan Fakili",
+     "number": "29",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:217476",
+     "name": "Václav Cerný",
+     "number": "18",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:235677",
+     "name": "Dusan Vlahovic",
+     "number": "28",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "other_groups": []
+  },
+  "away": {
+   "formation": "4-1-4-1",
+   "group": "ESPN starters",
+   "starters": [
+    {
+     "id": "espn:261595",
+     "name": "Yahia Fofana",
+     "number": "75",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:373422",
+     "name": "Siaka Bakayoko",
+     "number": "21",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:245506",
+     "name": "Tayyib Talha Sanuc",
+     "number": "5",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:218618",
+     "name": "Taylan Antalyali",
+     "number": "14",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:388794",
+     "name": "Zakaria Ariss",
+     "number": "17",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:306808",
+     "name": "Mithat Pala",
+     "number": "54",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:228546",
+     "name": "Moussa Diakité",
+     "number": "6",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:299572",
+     "name": "Ibrahim Olawoyin",
+     "number": "10",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:365404",
+     "name": "Emrecan Bulut",
+     "number": "99",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:328463",
+     "name": "Adedire Mebude",
+     "number": "11",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:286948",
+     "name": "Gennaro Borrelli",
+     "number": "29",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "other_groups": []
+  },
+  "reason": "OFFICIAL_11_PLUS_11_ESPN"
+ },
+ "validation": {
+  "validated": false,
+  "reason": "NO_SECOND_SOURCE(fotmob:None)"
+ },
+ "previous": {
+  "home": {
+   "match_id": "espn:401888228",
+   "date": "2026-12-14T17:00:00+00:00",
+   "competition": "tur.1",
+   "opponent": "Gaziantep FK",
+   "starters": [
+    {
+     "id": "espn:205750",
+     "name": "Alexander Nübel",
+     "number": "1",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:346213",
+     "name": "Yasin Ozcan",
+     "number": "58",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:283682",
+     "name": "Tiago Djaló",
+     "number": "35",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:225563",
+     "name": "Salih Özcan",
+     "number": "6",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:345243",
+     "name": "Kassoum Ouattara",
+     "number": "11",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:216420",
+     "name": "Amir Murillo",
+     "number": "62",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:272700",
+     "name": "Orkun Kökçü",
+     "number": "10",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:319985",
+     "name": "Junior Olaitan",
+     "number": "15",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:384290",
+     "name": "Ilhan Fakili",
+     "number": "29",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:217476",
+     "name": "Václav Cerný",
+     "number": "18",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:235677",
+     "name": "Dusan Vlahovic",
+     "number": "28",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "formation": "4-1-4-1"
+  },
+  "away": {
+   "match_id": "espn:401888225",
+   "date": "2026-12-13T13:00:00+00:00",
+   "competition": "tur.1",
+   "opponent": "Istanbul Basaksehir",
+   "starters": [
+    {
+     "id": "espn:261595",
+     "name": "Yahia Fofana",
+     "number": "75",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:266162",
+     "name": "Modibo Sagnan",
+     "number": "93",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:373422",
+     "name": "Siaka Bakayoko",
+     "number": "21",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:388794",
+     "name": "Zakaria Ariss",
+     "number": "17",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:306808",
+     "name": "Mithat Pala",
+     "number": "54",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:228546",
+     "name": "Moussa Diakité",
+     "number": "6",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:218618",
+     "name": "Taylan Antalyali",
+     "number": "14",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:365404",
+     "name": "Emrecan Bulut",
+     "number": "99",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:328463",
+     "name": "Adedire Mebude",
+     "number": "11",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:299572",
+     "name": "Ibrahim Olawoyin",
+     "number": "10",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:286948",
+     "name": "Gennaro Borrelli",
+     "number": "29",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "formation": "4-4-2"
+  }
+ },
+ "changes": {
+  "home": {
+   "count": 1,
+   "out": [
+    "Yasin Ozcan"
+   ],
+   "in": [
+    "Emir Han Topcu"
+   ],
+   "goalkeeper_changed": false,
+   "goalkeeper": "Alexander Nübel",
+   "previous_goalkeeper": "Alexander Nübel"
+  },
+  "away": {
+   "count": 1,
+   "out": [
+    "Modibo Sagnan"
+   ],
+   "in": [
+    "Tayyib Talha Sanuc"
+   ],
+   "goalkeeper_changed": false,
+   "goalkeeper": "Yahia Fofana",
+   "previous_goalkeeper": "Yahia Fofana"
+  }
+ },
+ "player_impact": null,
+ "missing_players": {},
+ "market": {
+  "quote_count": 412,
+  "phases": [
+   "CURRENT"
+  ],
+  "1x2": {
+   "bookmakers": 20,
+   "consensus_fair": {
+    "HOME": 0.7443,
+    "DRAW": 0.1512,
+    "AWAY": 0.1045
+   },
+   "pinnacle_fair": null,
+   "best_price": {
+    "HOME": {
+     "odds": 1.35,
+     "bookmaker": "Coral",
+     "fair_odds_consensus": 1.344,
+     "ev_vs_consensus": 0.0048
+    },
+    "DRAW": {
+     "odds": 5.8,
+     "bookmaker": "SpreadEX",
+     "fair_odds_consensus": 6.614,
+     "ev_vs_consensus": -0.123
+    },
+    "AWAY": {
+     "odds": 8.5,
+     "bookmaker": "Betfair",
+     "fair_odds_consensus": 9.569,
+     "ev_vs_consensus": -0.1118
+    }
+   },
+   "median_overround": 0.0907,
+   "devig_method": "power, median across bookmakers",
+   "opening_consensus_fair": null,
+   "movement_pp": null
+  },
+  "main_total_line": "3.5",
+  "totals": {
+   "1.5": {
+    "bookmakers": 20,
+    "consensus_fair": {
+     "OVER": 0.9002,
+     "UNDER": 0.0998
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 1.1,
+      "bookmaker": "William Hill",
+      "fair_odds_consensus": 1.111,
+      "ev_vs_consensus": -0.0098
+     },
+     "UNDER": {
+      "odds": 8.5,
+      "bookmaker": "Skybet",
+      "fair_odds_consensus": 10.02,
+      "ev_vs_consensus": -0.1517
+     }
+    },
+    "median_overround": 0.0743,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   },
+   "2.5": {
+    "bookmakers": 20,
+    "consensus_fair": {
+     "OVER": 0.7181,
+     "UNDER": 0.2819
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 1.37,
+      "bookmaker": "Unibetuk",
+      "fair_odds_consensus": 1.393,
+      "ev_vs_consensus": -0.0162
+     },
+     "UNDER": {
+      "odds": 3.3,
+      "bookmaker": "Betfair",
+      "fair_odds_consensus": 3.547,
+      "ev_vs_consensus": -0.0697
+     }
+    },
+    "median_overround": 0.0741,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   },
+   "3.5": {
+    "bookmakers": 20,
+    "consensus_fair": {
+     "OVER": 0.4923,
+     "UNDER": 0.5077
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 1.93,
+      "bookmaker": "Unibetuk",
+      "fair_odds_consensus": 2.031,
+      "ev_vs_consensus": -0.0499
+     },
+     "UNDER": {
+      "odds": 1.91,
+      "bookmaker": "William Hill",
+      "fair_odds_consensus": 1.97,
+      "ev_vs_consensus": -0.0303
+     }
+    },
+    "median_overround": 0.0728,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   }
+  }
+ },
+ "movement_since_scan_pp": {
+  "HOME": 0.07,
+  "DRAW": 0.08,
+  "AWAY": -0.15
+ },
+ "gaps": [
+  "FOTMOB_UNRESOLVED:HTTPError: HTTP Error 403: Forbidden",
+  "XI_SINGLE_SOURCE:ESPN_ONLY",
+  "MISSING_PLAYERS_SOURCE_EMPTY",
+  "PLAYER_IMPACT_NO_FOTMOB_DETAILS"
+ ],
+ "decision_authority": "AI_REVIEWER_ONLY",
+ "production_decision": null
+}
