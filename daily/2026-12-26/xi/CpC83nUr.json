@@ -1,0 +1,554 @@
+{
+ "event": "POST_XI_EVIDENCE",
+ "watch_version": "XI_WATCH_V1.0",
+ "observed_at": "2026-12-26T14:29:07.014405+00:00",
+ "minutes_before_kickoff": 30.88309325,
+ "match": {
+  "match_id": "CpC83nUr",
+  "home": "Everton",
+  "away": "Sunderland",
+  "kickoff": "2026-12-26T15:00:00Z",
+  "competition": "Premier League",
+  "category": "England"
+ },
+ "xi": {
+  "official": true,
+  "source": "espn",
+  "home": {
+   "formation": "4-2-3-1",
+   "group": "ESPN starters",
+   "starters": [
+    {
+     "id": "espn:159443",
+     "name": "Jordan Pickford",
+     "number": "1",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:286965",
+     "name": "Jarrad Branthwaite",
+     "number": "4",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:155226",
+     "name": "James Tarkowski",
+     "number": "6",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:262594",
+     "name": "Vitaliy Mykolenko",
+     "number": "16",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:311963",
+     "name": "Merlin Röhl",
+     "number": "34",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:252389",
+     "name": "Kiernan Dewsbury-Hall",
+     "number": "8",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:282978",
+     "name": "Hayden Hackney",
+     "number": "30",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:378458",
+     "name": "Harrison Armstrong",
+     "number": "45",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:301166",
+     "name": "Thierno Barry",
+     "number": "11",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:172850",
+     "name": "Jack Grealish",
+     "number": "10",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:340640",
+     "name": "Tyler Dibling",
+     "number": "20",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "other_groups": []
+  },
+  "away": {
+   "formation": "5-4-1",
+   "group": "ESPN starters",
+   "starters": [
+    {
+     "id": "espn:301449",
+     "name": "Robin Roefs",
+     "number": "22",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:250543",
+     "name": "Kevin Danso",
+     "number": "4",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:191574",
+     "name": "Luke O'Nien",
+     "number": "13",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:214188",
+     "name": "Nordi Mukiele",
+     "number": "20",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:230081",
+     "name": "Reinildo Mandava",
+     "number": "17",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:290207",
+     "name": "Trai Hume",
+     "number": "32",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:410687",
+     "name": "Jules Ahoka",
+     "number": "29",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:340240",
+     "name": "Noah Sadiki",
+     "number": "27",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:324991",
+     "name": "Habib Diarra",
+     "number": "19",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:318090",
+     "name": "Nilson Angulo",
+     "number": "10",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:387460",
+     "name": "Tymur Tutierov",
+     "number": "57",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "other_groups": []
+  },
+  "reason": "OFFICIAL_11_PLUS_11_ESPN"
+ },
+ "validation": {
+  "validated": false,
+  "reason": "NO_SECOND_SOURCE(fotmob:None)"
+ },
+ "previous": {
+  "home": {
+   "match_id": "espn:401879198",
+   "date": "2026-12-20T14:00:00+00:00",
+   "competition": "eng.1",
+   "opponent": "Nottingham Forest",
+   "starters": [
+    {
+     "id": "espn:159443",
+     "name": "Jordan Pickford",
+     "number": "1",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:286965",
+     "name": "Jarrad Branthwaite",
+     "number": "4",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:155226",
+     "name": "James Tarkowski",
+     "number": "6",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:262594",
+     "name": "Vitaliy Mykolenko",
+     "number": "16",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:311963",
+     "name": "Merlin Röhl",
+     "number": "34",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:252389",
+     "name": "Kiernan Dewsbury-Hall",
+     "number": "8",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:282978",
+     "name": "Hayden Hackney",
+     "number": "30",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:276220",
+     "name": "James Garner",
+     "number": "37",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:301166",
+     "name": "Thierno Barry",
+     "number": "11",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:368864",
+     "name": "Tyrique George",
+     "number": "19",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:340640",
+     "name": "Tyler Dibling",
+     "number": "20",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "formation": "4-2-3-1"
+  },
+  "away": {
+   "match_id": "espn:401878738",
+   "date": "2026-12-20T14:00:00+00:00",
+   "competition": "eng.1",
+   "opponent": "Crystal Palace",
+   "starters": [
+    {
+     "id": "espn:301449",
+     "name": "Robin Roefs",
+     "number": "22",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:191574",
+     "name": "Luke O'Nien",
+     "number": "13",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:214188",
+     "name": "Nordi Mukiele",
+     "number": "20",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:250543",
+     "name": "Kevin Danso",
+     "number": "4",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:410687",
+     "name": "Jules Ahoka",
+     "number": "29",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:324991",
+     "name": "Habib Diarra",
+     "number": "19",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:290207",
+     "name": "Trai Hume",
+     "number": "32",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:230081",
+     "name": "Reinildo Mandava",
+     "number": "17",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:166473",
+     "name": "Thomas Meunier",
+     "number": "12",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:318090",
+     "name": "Nilson Angulo",
+     "number": "10",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:387460",
+     "name": "Tymur Tutierov",
+     "number": "57",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "formation": "3-1-4-2"
+  }
+ },
+ "changes": {
+  "home": {
+   "count": 2,
+   "out": [
+    "James Garner",
+    "Tyrique George"
+   ],
+   "in": [
+    "Harrison Armstrong",
+    "Jack Grealish"
+   ],
+   "goalkeeper_changed": false,
+   "goalkeeper": "Jordan Pickford",
+   "previous_goalkeeper": "Jordan Pickford"
+  },
+  "away": {
+   "count": 1,
+   "out": [
+    "Thomas Meunier"
+   ],
+   "in": [
+    "Noah Sadiki"
+   ],
+   "goalkeeper_changed": false,
+   "goalkeeper": "Robin Roefs",
+   "previous_goalkeeper": "Robin Roefs"
+  }
+ },
+ "player_impact": null,
+ "missing_players": {},
+ "market": {
+  "quote_count": 397,
+  "phases": [
+   "CURRENT"
+  ],
+  "1x2": {
+   "bookmakers": 20,
+   "consensus_fair": {
+    "HOME": 0.5372,
+    "DRAW": 0.2631,
+    "AWAY": 0.1996
+   },
+   "pinnacle_fair": null,
+   "best_price": {
+    "HOME": {
+     "odds": 1.86,
+     "bookmaker": "10bet",
+     "fair_odds_consensus": 1.862,
+     "ev_vs_consensus": -0.0008
+    },
+    "DRAW": {
+     "odds": 3.6,
+     "bookmaker": "Unibetuk",
+     "fair_odds_consensus": 3.801,
+     "ev_vs_consensus": -0.0528
+    },
+    "AWAY": {
+     "odds": 4.75,
+     "bookmaker": "SpreadEX",
+     "fair_odds_consensus": 5.01,
+     "ev_vs_consensus": -0.0519
+    }
+   },
+   "median_overround": 0.0681,
+   "devig_method": "power, median across bookmakers",
+   "opening_consensus_fair": null,
+   "movement_pp": null
+  },
+  "main_total_line": "2.25",
+  "totals": {
+   "1.5": {
+    "bookmakers": 20,
+    "consensus_fair": {
+     "OVER": 0.7388,
+     "UNDER": 0.2612
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 1.37,
+      "bookmaker": "Unibetuk",
+      "fair_odds_consensus": 1.354,
+      "ev_vs_consensus": 0.0122
+     },
+     "UNDER": {
+      "odds": 3.4,
+      "bookmaker": "William Hill",
+      "fair_odds_consensus": 3.828,
+      "ev_vs_consensus": -0.1119
+     }
+    },
+    "median_overround": 0.0673,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   },
+   "2.25": {
+    "bookmakers": 3,
+    "consensus_fair": {
+     "OVER": 0.5221,
+     "UNDER": 0.4779
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 1.8,
+      "bookmaker": "bet365",
+      "fair_odds_consensus": 1.915,
+      "ev_vs_consensus": -0.0602
+     },
+     "UNDER": {
+      "odds": 2.05,
+      "bookmaker": "bet365",
+      "fair_odds_consensus": 2.092,
+      "ev_vs_consensus": -0.0203
+     }
+    },
+    "median_overround": 0.0684,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   },
+   "2.5": {
+    "bookmakers": 20,
+    "consensus_fair": {
+     "OVER": 0.463,
+     "UNDER": 0.537
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 2.1,
+      "bookmaker": "Unibetuk",
+      "fair_odds_consensus": 2.16,
+      "ev_vs_consensus": -0.0277
+     },
+     "UNDER": {
+      "odds": 1.8,
+      "bookmaker": "William Hill",
+      "fair_odds_consensus": 1.862,
+      "ev_vs_consensus": -0.0334
+     }
+    },
+    "median_overround": 0.0714,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   },
+   "3.5": {
+    "bookmakers": 20,
+    "consensus_fair": {
+     "OVER": 0.2423,
+     "UNDER": 0.7577
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 3.75,
+      "bookmaker": "bet365",
+      "fair_odds_consensus": 4.127,
+      "ev_vs_consensus": -0.0914
+     },
+     "UNDER": {
+      "odds": 1.3,
+      "bookmaker": "William Hill",
+      "fair_odds_consensus": 1.32,
+      "ev_vs_consensus": -0.015
+     }
+    },
+    "median_overround": 0.0667,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   }
+  }
+ },
+ "movement_since_scan_pp": {
+  "HOME": 2.85,
+  "DRAW": -0.82,
+  "AWAY": -2.04
+ },
+ "gaps": [
+  "FOTMOB_UNRESOLVED:HTTPError: HTTP Error 403: Forbidden",
+  "XI_SINGLE_SOURCE:ESPN_ONLY",
+  "MISSING_PLAYERS_SOURCE_EMPTY",
+  "PLAYER_IMPACT_NO_FOTMOB_DETAILS"
+ ],
+ "decision_authority": "AI_REVIEWER_ONLY",
+ "production_decision": null
+}

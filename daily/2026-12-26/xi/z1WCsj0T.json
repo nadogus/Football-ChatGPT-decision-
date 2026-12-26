@@ -1,0 +1,558 @@
+{
+ "event": "POST_XI_EVIDENCE",
+ "watch_version": "XI_WATCH_V1.0",
+ "observed_at": "2026-12-26T14:29:07.014405+00:00",
+ "minutes_before_kickoff": 30.88309325,
+ "match": {
+  "match_id": "z1WCsj0T",
+  "home": "Preston",
+  "away": "Derby",
+  "kickoff": "2026-12-26T15:00:00Z",
+  "competition": "Championship",
+  "category": "England"
+ },
+ "xi": {
+  "official": true,
+  "source": "espn",
+  "home": {
+   "formation": "3-4-2-1",
+   "group": "ESPN starters",
+   "starters": [
+    {
+     "id": "espn:143638",
+     "name": "Lee Nicholls",
+     "number": "21",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:10176",
+     "name": "Andrew Hughes",
+     "number": "16",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:308243",
+     "name": "Odeluga Offiah",
+     "number": "24",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:261431",
+     "name": "Lewis Gibson",
+     "number": "19",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:306013",
+     "name": "Alfie Devine",
+     "number": "7",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:307126",
+     "name": "Andy Moran",
+     "number": "23",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:313009",
+     "name": "Thierry Small",
+     "number": "11",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:173744",
+     "name": "Brad Potts",
+     "number": "44",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:328022",
+     "name": "Stanley Mills",
+     "number": "17",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:223046",
+     "name": "Jordan Thompson",
+     "number": "15",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:268606",
+     "name": "Delano Burgzorg",
+     "number": "37",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "other_groups": []
+  },
+  "away": {
+   "formation": "4-2-3-1",
+   "group": "ESPN starters",
+   "starters": [
+    {
+     "id": "espn:286810",
+     "name": "Jacob Widell Zetterström",
+     "number": "1",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:218482",
+     "name": "Ryan Nyambe",
+     "number": "24",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:147255",
+     "name": "Jack Robinson",
+     "number": "14",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:135369",
+     "name": "Shane Duffy",
+     "number": "25",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:243581",
+     "name": "Dion Sanderson",
+     "number": "28",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:320881",
+     "name": "Oscar Fraulo",
+     "number": "29",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:255765",
+     "name": "Rhian Brewster",
+     "number": "10",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:192991",
+     "name": "Ryan Hedges",
+     "number": "26",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:191596",
+     "name": "Alex Mowatt",
+     "number": "20",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:223547",
+     "name": "Sammie Szmodics",
+     "number": "11",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:209626",
+     "name": "Lars Jorgen Salvesen",
+     "number": "15",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "other_groups": []
+  },
+  "reason": "OFFICIAL_11_PLUS_11_ESPN"
+ },
+ "validation": {
+  "validated": false,
+  "reason": "NO_SECOND_SOURCE(fotmob:None)"
+ },
+ "previous": {
+  "home": {
+   "match_id": "espn:401880080",
+   "date": "2026-12-19T12:30:00+00:00",
+   "competition": "eng.2",
+   "opponent": "Swansea City",
+   "starters": [
+    {
+     "id": "espn:143638",
+     "name": "Lee Nicholls",
+     "number": "21",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:261431",
+     "name": "Lewis Gibson",
+     "number": "19",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:10176",
+     "name": "Andrew Hughes",
+     "number": "16",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:308243",
+     "name": "Odeluga Offiah",
+     "number": "24",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:223046",
+     "name": "Jordan Thompson",
+     "number": "15",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:184165",
+     "name": "Greg Docherty",
+     "number": "5",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:313009",
+     "name": "Thierry Small",
+     "number": "11",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:328022",
+     "name": "Stanley Mills",
+     "number": "17",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:268606",
+     "name": "Delano Burgzorg",
+     "number": "37",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:307126",
+     "name": "Andy Moran",
+     "number": "23",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:306013",
+     "name": "Alfie Devine",
+     "number": "7",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "formation": "3-4-2-1"
+  },
+  "away": {
+   "match_id": "espn:401880085",
+   "date": "2026-12-19T15:00:00+00:00",
+   "competition": "eng.2",
+   "opponent": "Lincoln City",
+   "starters": [
+    {
+     "id": "espn:286810",
+     "name": "Jacob Widell Zetterström",
+     "number": "1",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:135369",
+     "name": "Shane Duffy",
+     "number": "25",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:223451",
+     "name": "Matthew Clarke",
+     "number": "5",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:243581",
+     "name": "Dion Sanderson",
+     "number": "28",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:192991",
+     "name": "Ryan Hedges",
+     "number": "26",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:308509",
+     "name": "Joe Ward",
+     "number": "23",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:191596",
+     "name": "Alex Mowatt",
+     "number": "20",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:330607",
+     "name": "Bobby Clark",
+     "number": "8",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:320881",
+     "name": "Oscar Fraulo",
+     "number": "29",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:194823",
+     "name": "Carlton Morris",
+     "number": "9",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:223547",
+     "name": "Sammie Szmodics",
+     "number": "11",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "formation": "5-3-2"
+  }
+ },
+ "changes": {
+  "home": {
+   "count": 1,
+   "out": [
+    "Greg Docherty"
+   ],
+   "in": [
+    "Brad Potts"
+   ],
+   "goalkeeper_changed": false,
+   "goalkeeper": "Lee Nicholls",
+   "previous_goalkeeper": "Lee Nicholls"
+  },
+  "away": {
+   "count": 4,
+   "out": [
+    "Matthew Clarke",
+    "Joe Ward",
+    "Bobby Clark",
+    "Carlton Morris"
+   ],
+   "in": [
+    "Ryan Nyambe",
+    "Jack Robinson",
+    "Rhian Brewster",
+    "Lars Jorgen Salvesen"
+   ],
+   "goalkeeper_changed": false,
+   "goalkeeper": "Jacob Widell Zetterström",
+   "previous_goalkeeper": "Jacob Widell Zetterström"
+  }
+ },
+ "player_impact": null,
+ "missing_players": {},
+ "market": {
+  "quote_count": 400,
+  "phases": [
+   "CURRENT"
+  ],
+  "1x2": {
+   "bookmakers": 20,
+   "consensus_fair": {
+    "HOME": 0.397,
+    "DRAW": 0.2882,
+    "AWAY": 0.3147
+   },
+   "pinnacle_fair": null,
+   "best_price": {
+    "HOME": {
+     "odds": 2.52,
+     "bookmaker": "10bet",
+     "fair_odds_consensus": 2.519,
+     "ev_vs_consensus": 0.0004
+    },
+    "DRAW": {
+     "odds": 3.3,
+     "bookmaker": "Coral",
+     "fair_odds_consensus": 3.47,
+     "ev_vs_consensus": -0.0489
+    },
+    "AWAY": {
+     "odds": 3.1,
+     "bookmaker": "bet365",
+     "fair_odds_consensus": 3.178,
+     "ev_vs_consensus": -0.0244
+    }
+   },
+   "median_overround": 0.0703,
+   "devig_method": "power, median across bookmakers",
+   "opening_consensus_fair": null,
+   "movement_pp": null
+  },
+  "main_total_line": "2.25",
+  "totals": {
+   "1.5": {
+    "bookmakers": 20,
+    "consensus_fair": {
+     "OVER": 0.7355,
+     "UNDER": 0.2645
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 1.38,
+      "bookmaker": "10bet",
+      "fair_odds_consensus": 1.36,
+      "ev_vs_consensus": 0.015
+     },
+     "UNDER": {
+      "odds": 3.5,
+      "bookmaker": "Betway",
+      "fair_odds_consensus": 3.781,
+      "ev_vs_consensus": -0.0742
+     }
+    },
+    "median_overround": 0.0648,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   },
+   "2.25": {
+    "bookmakers": 3,
+    "consensus_fair": {
+     "OVER": 0.5274,
+     "UNDER": 0.4726
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 1.83,
+      "bookmaker": "10bet",
+      "fair_odds_consensus": 1.896,
+      "ev_vs_consensus": -0.0349
+     },
+     "UNDER": {
+      "odds": 2.03,
+      "bookmaker": "bet365",
+      "fair_odds_consensus": 2.116,
+      "ev_vs_consensus": -0.0406
+     }
+    },
+    "median_overround": 0.07,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   },
+   "2.5": {
+    "bookmakers": 20,
+    "consensus_fair": {
+     "OVER": 0.4594,
+     "UNDER": 0.5406
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 2.1,
+      "bookmaker": "10bet",
+      "fair_odds_consensus": 2.177,
+      "ev_vs_consensus": -0.0353
+     },
+     "UNDER": {
+      "odds": 1.8,
+      "bookmaker": "William Hill",
+      "fair_odds_consensus": 1.85,
+      "ev_vs_consensus": -0.0269
+     }
+    },
+    "median_overround": 0.0671,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   },
+   "3.5": {
+    "bookmakers": 20,
+    "consensus_fair": {
+     "OVER": 0.2332,
+     "UNDER": 0.7668
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 3.8,
+      "bookmaker": "10bet",
+      "fair_odds_consensus": 4.288,
+      "ev_vs_consensus": -0.1138
+     },
+     "UNDER": {
+      "odds": 1.3,
+      "bookmaker": "Unibetuk",
+      "fair_odds_consensus": 1.304,
+      "ev_vs_consensus": -0.0032
+     }
+    },
+    "median_overround": 0.067,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   }
+  }
+ },
+ "movement_since_scan_pp": {
+  "HOME": 4.4,
+  "DRAW": 0.01,
+  "AWAY": -4.42
+ },
+ "gaps": [
+  "FOTMOB_UNRESOLVED:HTTPError: HTTP Error 403: Forbidden",
+  "XI_SINGLE_SOURCE:ESPN_ONLY",
+  "MISSING_PLAYERS_SOURCE_EMPTY",
+  "PLAYER_IMPACT_NO_FOTMOB_DETAILS"
+ ],
+ "decision_authority": "AI_REVIEWER_ONLY",
+ "production_decision": null
+}

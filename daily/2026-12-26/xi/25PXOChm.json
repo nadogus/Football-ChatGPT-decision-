@@ -1,0 +1,552 @@
+{
+ "event": "POST_XI_EVIDENCE",
+ "watch_version": "XI_WATCH_V1.0",
+ "observed_at": "2026-12-26T14:29:07.014405+00:00",
+ "minutes_before_kickoff": 30.88309325,
+ "match": {
+  "match_id": "25PXOChm",
+  "home": "Kortrijk",
+  "away": "Cercle Brugge KSV",
+  "kickoff": "2026-12-26T15:00:00Z",
+  "competition": "Jupiler Pro League",
+  "category": "Belgium"
+ },
+ "xi": {
+  "official": true,
+  "source": "espn",
+  "home": {
+   "formation": "4-3-3",
+   "group": "ESPN starters",
+   "starters": [
+    {
+     "id": "espn:238233",
+     "name": "Marko Ilic",
+     "number": "31",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:363950",
+     "name": "James Willy Ndjeungoue",
+     "number": "5",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:386389",
+     "name": "Axel Drouhin",
+     "number": "21",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:326895",
+     "name": "Matthew Anderson",
+     "number": "3",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:402525",
+     "name": "Mohamed Fofana",
+     "number": "15",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:303751",
+     "name": "Jamie Roche",
+     "number": "24",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:3135529",
+     "name": "Anthony Philips",
+     "number": "70",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:195532",
+     "name": "Brecht Dejaegere",
+     "number": "19",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:387116",
+     "name": "Sixtus Ogbuehi",
+     "number": "90",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:387363",
+     "name": "Lenn De Smet",
+     "number": "14",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:355120",
+     "name": "Ken Masui",
+     "number": "71",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "other_groups": []
+  },
+  "away": {
+   "formation": "4-2-3-1",
+   "group": "ESPN starters",
+   "starters": [
+    {
+     "id": "espn:325600",
+     "name": "Yann Lienard",
+     "number": "21",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:375498",
+     "name": "Yago Lincoln Rocha Santos",
+     "number": "3",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:384108",
+     "name": "Emmanuel Kakou",
+     "number": "5",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:356912",
+     "name": "Geoffrey Kondo",
+     "number": "24",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:290547",
+     "name": "Gary Magnée",
+     "number": "15",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:185286",
+     "name": "Abdoul Ouattara",
+     "number": "7",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:177363",
+     "name": "Hannes Van Der Bruggen",
+     "number": "28",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:272404",
+     "name": "Luke Le Roux",
+     "number": "18",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:346520",
+     "name": "Steve Ngoura",
+     "number": "9",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:372031",
+     "name": "Charles Herrmann",
+     "number": "11",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:362144",
+     "name": "Babatunde Akinsola",
+     "number": "30",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "other_groups": []
+  },
+  "reason": "OFFICIAL_11_PLUS_11_ESPN"
+ },
+ "validation": {
+  "validated": false,
+  "reason": "NO_SECOND_SOURCE(fotmob:None)"
+ },
+ "previous": {
+  "home": {
+   "match_id": "espn:401878909",
+   "date": "2026-12-20T15:00:00+00:00",
+   "competition": "bel.1",
+   "opponent": "Sint-Truidense",
+   "starters": [
+    {
+     "id": "espn:238233",
+     "name": "Marko Ilic",
+     "number": "31",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:355866",
+     "name": "Harrison Murray-Campbell",
+     "number": "4",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:303751",
+     "name": "Jamie Roche",
+     "number": "24",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:386389",
+     "name": "Axel Drouhin",
+     "number": "21",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:3135529",
+     "name": "Anthony Philips",
+     "number": "70",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:195532",
+     "name": "Brecht Dejaegere",
+     "number": "19",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:326895",
+     "name": "Matthew Anderson",
+     "number": "3",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:324658",
+     "name": "Rudy Kohon",
+     "number": "36",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:260236",
+     "name": "Goduine Koyalipou",
+     "number": "10",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:355120",
+     "name": "Ken Masui",
+     "number": "71",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:366835",
+     "name": "Shandre Campbell",
+     "number": "11",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "formation": "3-4-2-1"
+  },
+  "away": {
+   "match_id": "espn:401878908",
+   "date": "2026-12-20T17:30:00+00:00",
+   "competition": "bel.1",
+   "opponent": "Union St.-Gilloise",
+   "starters": [
+    {
+     "id": "espn:93197",
+     "name": "Yann Sommer",
+     "number": "1",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:191222",
+     "name": "Brandon Mechele",
+     "number": "44",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:297788",
+     "name": "Lee Han-Beom",
+     "number": "3",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:363068",
+     "name": "Joaquin Seys",
+     "number": "65",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:351373",
+     "name": "Kyriani Sabbe",
+     "number": "64",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:380662",
+     "name": "Cheveyo Tsawa",
+     "number": "16",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:193849",
+     "name": "Hans Vanaken",
+     "number": "20",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:351301",
+     "name": "Jorne Spileers",
+     "number": "58",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:335201",
+     "name": "Nicolo Tresoldi",
+     "number": "7",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:324419",
+     "name": "Felix Lemarechal",
+     "number": "80",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:78836",
+     "name": "Carlos Forbs",
+     "number": "9",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "formation": "4-2-3-1"
+  }
+ },
+ "changes": {
+  "home": {
+   "count": 4,
+   "out": [
+    "Harrison Murray-Campbell",
+    "Rudy Kohon",
+    "Goduine Koyalipou",
+    "Shandre Campbell"
+   ],
+   "in": [
+    "James Willy Ndjeungoue",
+    "Mohamed Fofana",
+    "Sixtus Ogbuehi",
+    "Lenn De Smet"
+   ],
+   "goalkeeper_changed": false,
+   "goalkeeper": "Marko Ilic",
+   "previous_goalkeeper": "Marko Ilic"
+  },
+  "away": {
+   "count": 11,
+   "out": [
+    "Yann Sommer",
+    "Brandon Mechele",
+    "Lee Han-Beom",
+    "Joaquin Seys",
+    "Kyriani Sabbe",
+    "Cheveyo Tsawa",
+    "Hans Vanaken",
+    "Jorne Spileers",
+    "Nicolo Tresoldi",
+    "Felix Lemarechal",
+    "Carlos Forbs"
+   ],
+   "in": [
+    "Yann Lienard",
+    "Yago Lincoln Rocha Santos",
+    "Emmanuel Kakou",
+    "Geoffrey Kondo",
+    "Gary Magnée",
+    "Abdoul Ouattara",
+    "Hannes Van Der Bruggen",
+    "Luke Le Roux",
+    "Steve Ngoura",
+    "Charles Herrmann",
+    "Babatunde Akinsola"
+   ],
+   "goalkeeper_changed": true,
+   "goalkeeper": "Yann Lienard",
+   "previous_goalkeeper": "Yann Sommer"
+  }
+ },
+ "player_impact": null,
+ "missing_players": {},
+ "market": {
+  "quote_count": 406,
+  "phases": [
+   "CURRENT"
+  ],
+  "1x2": {
+   "bookmakers": 20,
+   "consensus_fair": {
+    "HOME": 0.3335,
+    "DRAW": 0.2687,
+    "AWAY": 0.3977
+   },
+   "pinnacle_fair": null,
+   "best_price": {
+    "HOME": {
+     "odds": 2.88,
+     "bookmaker": "SpreadEX",
+     "fair_odds_consensus": 2.999,
+     "ev_vs_consensus": -0.0395
+    },
+    "DRAW": {
+     "odds": 3.6,
+     "bookmaker": "bet365",
+     "fair_odds_consensus": 3.722,
+     "ev_vs_consensus": -0.0327
+    },
+    "AWAY": {
+     "odds": 2.44,
+     "bookmaker": "10bet",
+     "fair_odds_consensus": 2.514,
+     "ev_vs_consensus": -0.0296
+    }
+   },
+   "median_overround": 0.0884,
+   "devig_method": "power, median across bookmakers",
+   "opening_consensus_fair": null,
+   "movement_pp": null
+  },
+  "main_total_line": "2.5",
+  "totals": {
+   "1.5": {
+    "bookmakers": 20,
+    "consensus_fair": {
+     "OVER": 0.7916,
+     "UNDER": 0.2084
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 1.27,
+      "bookmaker": "Unibetuk",
+      "fair_odds_consensus": 1.263,
+      "ev_vs_consensus": 0.0053
+     },
+     "UNDER": {
+      "odds": 4.0,
+      "bookmaker": "William Hill",
+      "fair_odds_consensus": 4.798,
+      "ev_vs_consensus": -0.1664
+     }
+    },
+    "median_overround": 0.077,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   },
+   "2.5": {
+    "bookmakers": 20,
+    "consensus_fair": {
+     "OVER": 0.5306,
+     "UNDER": 0.4694
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 1.83,
+      "bookmaker": "SpreadEX",
+      "fair_odds_consensus": 1.885,
+      "ev_vs_consensus": -0.029
+     },
+     "UNDER": {
+      "odds": 2.0,
+      "bookmaker": "10bet",
+      "fair_odds_consensus": 2.13,
+      "ev_vs_consensus": -0.0612
+     }
+    },
+    "median_overround": 0.078,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   },
+   "3.5": {
+    "bookmakers": 20,
+    "consensus_fair": {
+     "OVER": 0.294,
+     "UNDER": 0.706
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 3.1,
+      "bookmaker": "Parimatch.uk",
+      "fair_odds_consensus": 3.401,
+      "ev_vs_consensus": -0.0886
+     },
+     "UNDER": {
+      "odds": 1.4,
+      "bookmaker": "William Hill",
+      "fair_odds_consensus": 1.416,
+      "ev_vs_consensus": -0.0116
+     }
+    },
+    "median_overround": 0.0801,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   }
+  }
+ },
+ "movement_since_scan_pp": {
+  "HOME": -2.22,
+  "DRAW": 0.02,
+  "AWAY": 2.19
+ },
+ "gaps": [
+  "FOTMOB_UNRESOLVED:HTTPError: HTTP Error 403: Forbidden",
+  "XI_SINGLE_SOURCE:ESPN_ONLY",
+  "MISSING_PLAYERS_SOURCE_EMPTY",
+  "PLAYER_IMPACT_NO_FOTMOB_DETAILS"
+ ],
+ "decision_authority": "AI_REVIEWER_ONLY",
+ "production_decision": null
+}

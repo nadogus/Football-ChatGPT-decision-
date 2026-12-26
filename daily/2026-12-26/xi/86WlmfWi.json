@@ -1,0 +1,560 @@
+{
+ "event": "POST_XI_EVIDENCE",
+ "watch_version": "XI_WATCH_V1.0",
+ "observed_at": "2026-12-26T14:29:07.014405+00:00",
+ "minutes_before_kickoff": 30.88309325,
+ "match": {
+  "match_id": "86WlmfWi",
+  "home": "Charlton",
+  "away": "Southampton",
+  "kickoff": "2026-12-26T15:00:00Z",
+  "competition": "Championship",
+  "category": "England"
+ },
+ "xi": {
+  "official": true,
+  "source": "espn",
+  "home": {
+   "formation": "4-2-3-1",
+   "group": "ESPN starters",
+   "starters": [
+    {
+     "id": "espn:280554",
+     "name": "Arthur Okonkwo",
+     "number": "13",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:296469",
+     "name": "Billy Koumetio",
+     "number": "12",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:274062",
+     "name": "Kayne Ramsay",
+     "number": "2",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:262796",
+     "name": "Joshua Edwards",
+     "number": "3",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:186298",
+     "name": "Lloyd Jones",
+     "number": "5",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:243713",
+     "name": "Sonny Carey",
+     "number": "14",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:243354",
+     "name": "Joe Rankin-Costello",
+     "number": "26",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:243543",
+     "name": "Conor Coventry",
+     "number": "6",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:237985",
+     "name": "Matthew Godden",
+     "number": "24",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:336361",
+     "name": "Tyreece Campbell",
+     "number": "7",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:212520",
+     "name": "Karlan Grant",
+     "number": "9",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "other_groups": []
+  },
+  "away": {
+   "formation": "4-2-3-1",
+   "group": "ESPN starters",
+   "starters": [
+    {
+     "id": "espn:305926",
+     "name": "Daniel Peretz",
+     "number": "1",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:249172",
+     "name": "Mads Roerslev",
+     "number": "2",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:152475",
+     "name": "Jack Stephens",
+     "number": "5",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:251399",
+     "name": "Ryan Manning",
+     "number": "3",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:274893",
+     "name": "Keven Schlotterbeck",
+     "number": "13",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:343995",
+     "name": "Léo Scienza",
+     "number": "7",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:251631",
+     "name": "Finn Azaz",
+     "number": "10",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:296615",
+     "name": "Lewis Dobbin",
+     "number": "11",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:328052",
+     "name": "Cameron Bragg",
+     "number": "26",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:386434",
+     "name": "Caspar Jander",
+     "number": "8",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:205024",
+     "name": "Cyle Larin",
+     "number": "9",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "other_groups": []
+  },
+  "reason": "OFFICIAL_11_PLUS_11_ESPN"
+ },
+ "validation": {
+  "validated": false,
+  "reason": "NO_SECOND_SOURCE(fotmob:None)"
+ },
+ "previous": {
+  "home": {
+   "match_id": "espn:401880083",
+   "date": "2026-12-19T12:30:00+00:00",
+   "competition": "eng.2",
+   "opponent": "Millwall",
+   "starters": [
+    {
+     "id": "espn:280554",
+     "name": "Arthur Okonkwo",
+     "number": "13",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:296469",
+     "name": "Billy Koumetio",
+     "number": "12",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:367427",
+     "name": "Tyler Bindon",
+     "number": "44",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:289548",
+     "name": "Ivan Mesik",
+     "number": "18",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:260748",
+     "name": "Dan McNamara",
+     "number": "20",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:243713",
+     "name": "Sonny Carey",
+     "number": "14",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:243543",
+     "name": "Conor Coventry",
+     "number": "6",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:243354",
+     "name": "Joe Rankin-Costello",
+     "number": "26",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:237985",
+     "name": "Matthew Godden",
+     "number": "24",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:212520",
+     "name": "Karlan Grant",
+     "number": "9",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:336361",
+     "name": "Tyreece Campbell",
+     "number": "7",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "formation": "4-2-3-1"
+  },
+  "away": {
+   "match_id": "espn:401880081",
+   "date": "2026-12-19T15:00:00+00:00",
+   "competition": "eng.2",
+   "opponent": "Blackburn Rovers",
+   "starters": [
+    {
+     "id": "espn:305926",
+     "name": "Daniel Peretz",
+     "number": "1",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:274893",
+     "name": "Keven Schlotterbeck",
+     "number": "13",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:152475",
+     "name": "Jack Stephens",
+     "number": "5",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:300103",
+     "name": "Welington",
+     "number": "34",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:251399",
+     "name": "Ryan Manning",
+     "number": "3",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:251631",
+     "name": "Finn Azaz",
+     "number": "10",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:163111",
+     "name": "James Ward-Prowse",
+     "number": "30",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:328052",
+     "name": "Cameron Bragg",
+     "number": "26",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:205024",
+     "name": "Cyle Larin",
+     "number": "9",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:296615",
+     "name": "Lewis Dobbin",
+     "number": "11",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:333631",
+     "name": "Kuryu Matsuki",
+     "number": "27",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "formation": "4-2-3-1"
+  }
+ },
+ "changes": {
+  "home": {
+   "count": 3,
+   "out": [
+    "Tyler Bindon",
+    "Ivan Mesik",
+    "Dan McNamara"
+   ],
+   "in": [
+    "Kayne Ramsay",
+    "Joshua Edwards",
+    "Lloyd Jones"
+   ],
+   "goalkeeper_changed": false,
+   "goalkeeper": "Arthur Okonkwo",
+   "previous_goalkeeper": "Arthur Okonkwo"
+  },
+  "away": {
+   "count": 3,
+   "out": [
+    "Welington",
+    "James Ward-Prowse",
+    "Kuryu Matsuki"
+   ],
+   "in": [
+    "Mads Roerslev",
+    "Léo Scienza",
+    "Caspar Jander"
+   ],
+   "goalkeeper_changed": false,
+   "goalkeeper": "Daniel Peretz",
+   "previous_goalkeeper": "Daniel Peretz"
+  }
+ },
+ "player_impact": null,
+ "missing_players": {},
+ "market": {
+  "quote_count": 410,
+  "phases": [
+   "CURRENT"
+  ],
+  "1x2": {
+   "bookmakers": 20,
+   "consensus_fair": {
+    "HOME": 0.2504,
+    "DRAW": 0.2396,
+    "AWAY": 0.51
+   },
+   "pinnacle_fair": null,
+   "best_price": {
+    "HOME": {
+     "odds": 3.9,
+     "bookmaker": "Betfair",
+     "fair_odds_consensus": 3.994,
+     "ev_vs_consensus": -0.0234
+    },
+    "DRAW": {
+     "odds": 4.0,
+     "bookmaker": "10bet",
+     "fair_odds_consensus": 4.174,
+     "ev_vs_consensus": -0.0416
+    },
+    "AWAY": {
+     "odds": 1.91,
+     "bookmaker": "Midnite",
+     "fair_odds_consensus": 1.961,
+     "ev_vs_consensus": -0.0259
+    }
+   },
+   "median_overround": 0.067,
+   "devig_method": "power, median across bookmakers",
+   "opening_consensus_fair": null,
+   "movement_pp": null
+  },
+  "main_total_line": "3",
+  "totals": {
+   "1.5": {
+    "bookmakers": 20,
+    "consensus_fair": {
+     "OVER": 0.846,
+     "UNDER": 0.154
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 1.19,
+      "bookmaker": "Unibetuk",
+      "fair_odds_consensus": 1.182,
+      "ev_vs_consensus": 0.0067
+     },
+     "UNDER": {
+      "odds": 5.5,
+      "bookmaker": "Skybet",
+      "fair_odds_consensus": 6.494,
+      "ev_vs_consensus": -0.153
+     }
+    },
+    "median_overround": 0.0769,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   },
+   "2.5": {
+    "bookmakers": 20,
+    "consensus_fair": {
+     "OVER": 0.6212,
+     "UNDER": 0.3788
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 1.58,
+      "bookmaker": "Unibetuk",
+      "fair_odds_consensus": 1.61,
+      "ev_vs_consensus": -0.0185
+     },
+     "UNDER": {
+      "odds": 2.5,
+      "bookmaker": "Skybet",
+      "fair_odds_consensus": 2.64,
+      "ev_vs_consensus": -0.053
+     }
+    },
+    "median_overround": 0.0738,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   },
+   "3": {
+    "bookmakers": 3,
+    "consensus_fair": {
+     "OVER": 0.5,
+     "UNDER": 0.5
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 1.9,
+      "bookmaker": "bet365",
+      "fair_odds_consensus": 2.0,
+      "ev_vs_consensus": -0.05
+     },
+     "UNDER": {
+      "odds": 1.95,
+      "bookmaker": "bet365",
+      "fair_odds_consensus": 2.0,
+      "ev_vs_consensus": -0.025
+     }
+    },
+    "median_overround": 0.0695,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   },
+   "3.5": {
+    "bookmakers": 20,
+    "consensus_fair": {
+     "OVER": 0.3894,
+     "UNDER": 0.6106
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 2.4,
+      "bookmaker": "7BetUK",
+      "fair_odds_consensus": 2.568,
+      "ev_vs_consensus": -0.0654
+     },
+     "UNDER": {
+      "odds": 1.6,
+      "bookmaker": "Unibetuk",
+      "fair_odds_consensus": 1.638,
+      "ev_vs_consensus": -0.023
+     }
+    },
+    "median_overround": 0.0717,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   }
+  }
+ },
+ "movement_since_scan_pp": {
+  "HOME": -0.19,
+  "DRAW": -0.41,
+  "AWAY": 0.59
+ },
+ "gaps": [
+  "FOTMOB_UNRESOLVED:HTTPError: HTTP Error 403: Forbidden",
+  "XI_SINGLE_SOURCE:ESPN_ONLY",
+  "MISSING_PLAYERS_SOURCE_EMPTY",
+  "PLAYER_IMPACT_NO_FOTMOB_DETAILS"
+ ],
+ "decision_authority": "AI_REVIEWER_ONLY",
+ "production_decision": null
+}

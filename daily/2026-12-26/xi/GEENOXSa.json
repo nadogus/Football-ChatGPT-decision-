@@ -1,0 +1,526 @@
+{
+ "event": "POST_XI_EVIDENCE",
+ "watch_version": "XI_WATCH_V1.0",
+ "observed_at": "2026-12-26T14:29:07.014405+00:00",
+ "minutes_before_kickoff": 30.88309325,
+ "match": {
+  "match_id": "GEENOXSa",
+  "home": "Cardiff",
+  "away": "Millwall",
+  "kickoff": "2026-12-26T15:00:00Z",
+  "competition": "Championship",
+  "category": "England"
+ },
+ "xi": {
+  "official": true,
+  "source": "espn",
+  "home": {
+   "formation": "4-1-4-1",
+   "group": "ESPN starters",
+   "starters": [
+    {
+     "id": "espn:243429",
+     "name": "Nathan Trott",
+     "number": "1",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:302640",
+     "name": "Joel Bagan",
+     "number": "3",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:212257",
+     "name": "Krystian Bielik",
+     "number": "5",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:223360",
+     "name": "David Turnbull",
+     "number": "14",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:359218",
+     "name": "Calum Scanlon",
+     "number": "23",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:347306",
+     "name": "Joel Colwill",
+     "number": "27",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:378638",
+     "name": "Jack Moylan",
+     "number": "8",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:313225",
+     "name": "Rubin Colwill",
+     "number": "10",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:222154",
+     "name": "Chris Willock",
+     "number": "16",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:367502",
+     "name": "Cian Ashford",
+     "number": "45",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:320915",
+     "name": "Yousef Salech",
+     "number": "9",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "other_groups": []
+  },
+  "away": {
+   "formation": "4-2-3-1",
+   "group": "ESPN starters",
+   "starters": [
+    {
+     "id": "espn:272911",
+     "name": "Lukas Jensen",
+     "number": "1",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:353201",
+     "name": "Tristan Crama",
+     "number": "4",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:190963",
+     "name": "Jake Cooper",
+     "number": "5",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:267300",
+     "name": "Jordi Osei-Tutu",
+     "number": "2",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:146223",
+     "name": "Ryan Leonard",
+     "number": "18",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:225522",
+     "name": "Casper de Norre",
+     "number": "24",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:310173",
+     "name": "Camiel Neghli",
+     "number": "10",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:205701",
+     "name": "Mark Sykes",
+     "number": "17",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:314178",
+     "name": "Mathis Servais",
+     "number": "8",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:328018",
+     "name": "Jenson Metcalfe",
+     "number": "14",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:315189",
+     "name": "Taïryk Arconte",
+     "number": "7",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "other_groups": []
+  },
+  "reason": "OFFICIAL_11_PLUS_11_ESPN"
+ },
+ "validation": {
+  "validated": false,
+  "reason": "NO_SECOND_SOURCE(fotmob:None)"
+ },
+ "previous": {
+  "home": {
+   "match_id": "espn:401880087",
+   "date": "2026-12-19T12:30:00+00:00",
+   "competition": "eng.2",
+   "opponent": "Bristol City",
+   "starters": [
+    {
+     "id": "espn:243429",
+     "name": "Nathan Trott",
+     "number": "1",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:302640",
+     "name": "Joel Bagan",
+     "number": "3",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:212257",
+     "name": "Krystian Bielik",
+     "number": "5",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:223360",
+     "name": "David Turnbull",
+     "number": "14",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:359218",
+     "name": "Calum Scanlon",
+     "number": "23",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:347306",
+     "name": "Joel Colwill",
+     "number": "27",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:378638",
+     "name": "Jack Moylan",
+     "number": "8",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:313225",
+     "name": "Rubin Colwill",
+     "number": "10",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:222154",
+     "name": "Chris Willock",
+     "number": "16",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:367502",
+     "name": "Cian Ashford",
+     "number": "45",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:320915",
+     "name": "Yousef Salech",
+     "number": "9",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "formation": "4-1-4-1"
+  },
+  "away": {
+   "match_id": "espn:401880083",
+   "date": "2026-12-19T12:30:00+00:00",
+   "competition": "eng.2",
+   "opponent": "Charlton Athletic",
+   "starters": [
+    {
+     "id": "espn:272911",
+     "name": "Lukas Jensen",
+     "number": "1",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:190963",
+     "name": "Jake Cooper",
+     "number": "5",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:308572",
+     "name": "Caleb Taylor",
+     "number": "6",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:267300",
+     "name": "Jordi Osei-Tutu",
+     "number": "2",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:205701",
+     "name": "Mark Sykes",
+     "number": "17",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:225522",
+     "name": "Casper de Norre",
+     "number": "24",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:328018",
+     "name": "Jenson Metcalfe",
+     "number": "14",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:281730",
+     "name": "Luke Cundle",
+     "number": "25",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:310173",
+     "name": "Camiel Neghli",
+     "number": "10",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:315189",
+     "name": "Taïryk Arconte",
+     "number": "7",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:207538",
+     "name": "Lyndon Dykes",
+     "number": "13",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "formation": "4-4-2"
+  }
+ },
+ "changes": {
+  "home": {
+   "count": 0,
+   "out": [],
+   "in": [],
+   "goalkeeper_changed": false,
+   "goalkeeper": "Nathan Trott",
+   "previous_goalkeeper": "Nathan Trott"
+  },
+  "away": {
+   "count": 3,
+   "out": [
+    "Caleb Taylor",
+    "Luke Cundle",
+    "Lyndon Dykes"
+   ],
+   "in": [
+    "Tristan Crama",
+    "Ryan Leonard",
+    "Mathis Servais"
+   ],
+   "goalkeeper_changed": false,
+   "goalkeeper": "Lukas Jensen",
+   "previous_goalkeeper": "Lukas Jensen"
+  }
+ },
+ "player_impact": null,
+ "missing_players": {},
+ "market": {
+  "quote_count": 416,
+  "phases": [
+   "CURRENT"
+  ],
+  "1x2": {
+   "bookmakers": 20,
+   "consensus_fair": {
+    "HOME": 0.5083,
+    "DRAW": 0.2273,
+    "AWAY": 0.2644
+   },
+   "pinnacle_fair": null,
+   "best_price": {
+    "HOME": {
+     "odds": 1.94,
+     "bookmaker": "10bet",
+     "fair_odds_consensus": 1.967,
+     "ev_vs_consensus": -0.0139
+    },
+    "DRAW": {
+     "odds": 4.2,
+     "bookmaker": "Coral",
+     "fair_odds_consensus": 4.399,
+     "ev_vs_consensus": -0.0453
+    },
+    "AWAY": {
+     "odds": 3.6,
+     "bookmaker": "Betfair",
+     "fair_odds_consensus": 3.782,
+     "ev_vs_consensus": -0.0482
+    }
+   },
+   "median_overround": 0.068,
+   "devig_method": "power, median across bookmakers",
+   "opening_consensus_fair": null,
+   "movement_pp": null
+  },
+  "main_total_line": "3.5",
+  "totals": {
+   "1.5": {
+    "bookmakers": 20,
+    "consensus_fair": {
+     "OVER": 0.8946,
+     "UNDER": 0.1054
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 1.13,
+      "bookmaker": "10bet",
+      "fair_odds_consensus": 1.118,
+      "ev_vs_consensus": 0.0109
+     },
+     "UNDER": {
+      "odds": 7.5,
+      "bookmaker": "Betfair",
+      "fair_odds_consensus": 9.488,
+      "ev_vs_consensus": -0.2095
+     }
+    },
+    "median_overround": 0.0629,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   },
+   "2.5": {
+    "bookmakers": 20,
+    "consensus_fair": {
+     "OVER": 0.7083,
+     "UNDER": 0.2917
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 1.4,
+      "bookmaker": "bet365",
+      "fair_odds_consensus": 1.412,
+      "ev_vs_consensus": -0.0084
+     },
+     "UNDER": {
+      "odds": 3.1,
+      "bookmaker": "Betfair",
+      "fair_odds_consensus": 3.428,
+      "ev_vs_consensus": -0.0957
+     }
+    },
+    "median_overround": 0.0686,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   },
+   "3.5": {
+    "bookmakers": 20,
+    "consensus_fair": {
+     "OVER": 0.4881,
+     "UNDER": 0.5119
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 2.0,
+      "bookmaker": "SpreadEX",
+      "fair_odds_consensus": 2.049,
+      "ev_vs_consensus": -0.0238
+     },
+     "UNDER": {
+      "odds": 1.91,
+      "bookmaker": "bet365",
+      "fair_odds_consensus": 1.954,
+      "ev_vs_consensus": -0.0223
+     }
+    },
+    "median_overround": 0.07,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   }
+  }
+ },
+ "movement_since_scan_pp": {
+  "HOME": 2.85,
+  "DRAW": -0.9,
+  "AWAY": -1.95
+ },
+ "gaps": [
+  "FOTMOB_UNRESOLVED:HTTPError: HTTP Error 403: Forbidden",
+  "XI_SINGLE_SOURCE:ESPN_ONLY",
+  "MISSING_PLAYERS_SOURCE_EMPTY",
+  "PLAYER_IMPACT_NO_FOTMOB_DETAILS"
+ ],
+ "decision_authority": "AI_REVIEWER_ONLY",
+ "production_decision": null
+}

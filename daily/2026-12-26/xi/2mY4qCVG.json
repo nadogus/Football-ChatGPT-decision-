@@ -1,0 +1,558 @@
+{
+ "event": "POST_XI_EVIDENCE",
+ "watch_version": "XI_WATCH_V1.0",
+ "observed_at": "2026-12-26T14:29:07.014405+00:00",
+ "minutes_before_kickoff": 30.88309325,
+ "match": {
+  "match_id": "2mY4qCVG",
+  "home": "Portsmouth",
+  "away": "Watford",
+  "kickoff": "2026-12-26T15:00:00Z",
+  "competition": "Championship",
+  "category": "England"
+ },
+ "xi": {
+  "official": true,
+  "source": "espn",
+  "home": {
+   "formation": "4-2-3-1",
+   "group": "ESPN starters",
+   "starters": [
+    {
+     "id": "espn:258885",
+     "name": "Nicolas Schmid",
+     "number": "1",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:369506",
+     "name": "Madiodio Dia",
+     "number": "55",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:212275",
+     "name": "Regan Poole",
+     "number": "5",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:338292",
+     "name": "Terry Devlin",
+     "number": "24",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:293335",
+     "name": "Zak Swanson",
+     "number": "22",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:275674",
+     "name": "Abu Kamara",
+     "number": "11",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:363973",
+     "name": "Eoin Kenny",
+     "number": "32",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:272343",
+     "name": "Odin Bailey",
+     "number": "27",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:324002",
+     "name": "Iyad Mohamed",
+     "number": "37",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:307595",
+     "name": "Rocco Robert Shein",
+     "number": "19",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:255481",
+     "name": "Tyrese Shade",
+     "number": "17",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "other_groups": []
+  },
+  "away": {
+   "formation": "4-2-3-1",
+   "group": "ESPN starters",
+   "starters": [
+    {
+     "id": "espn:245626",
+     "name": "Federico Ravaglia",
+     "number": "1",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:406061",
+     "name": "Branimir Mlacic",
+     "number": "29",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:281721",
+     "name": "Matthew Pollock",
+     "number": "6",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:291914",
+     "name": "Omar-Haktab Traoré",
+     "number": "23",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:313891",
+     "name": "Kévin Keben",
+     "number": "4",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:330242",
+     "name": "Iker Bravo",
+     "number": "17",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:268986",
+     "name": "Edo Kayembe",
+     "number": "39",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:289365",
+     "name": "Hector Kyprianou",
+     "number": "5",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:308737",
+     "name": "Edoardo Bove",
+     "number": "8",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:324213",
+     "name": "Rocco Vata",
+     "number": "11",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:259143",
+     "name": "Myron Boadu",
+     "number": "10",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "other_groups": []
+  },
+  "reason": "OFFICIAL_11_PLUS_11_ESPN"
+ },
+ "validation": {
+  "validated": false,
+  "reason": "NO_SECOND_SOURCE(fotmob:None)"
+ },
+ "previous": {
+  "home": {
+   "match_id": "espn:401880084",
+   "date": "2026-12-19T15:00:00+00:00",
+   "competition": "eng.2",
+   "opponent": "Middlesbrough",
+   "starters": [
+    {
+     "id": "espn:258885",
+     "name": "Nicolas Schmid",
+     "number": "1",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:369506",
+     "name": "Madiodio Dia",
+     "number": "55",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:212275",
+     "name": "Regan Poole",
+     "number": "5",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:293335",
+     "name": "Zak Swanson",
+     "number": "22",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:338292",
+     "name": "Terry Devlin",
+     "number": "24",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:272343",
+     "name": "Odin Bailey",
+     "number": "27",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:324002",
+     "name": "Iyad Mohamed",
+     "number": "37",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:199193",
+     "name": "Ebrima Adams",
+     "number": "38",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:255481",
+     "name": "Tyrese Shade",
+     "number": "17",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:320459",
+     "name": "Adrian Segecic",
+     "number": "10",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:275674",
+     "name": "Abu Kamara",
+     "number": "11",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "formation": "4-2-3-1"
+  },
+  "away": {
+   "match_id": "espn:401880079",
+   "date": "2026-12-19T12:30:00+00:00",
+   "competition": "eng.2",
+   "opponent": "Bolton Wanderers",
+   "starters": [
+    {
+     "id": "espn:245626",
+     "name": "Federico Ravaglia",
+     "number": "1",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:406061",
+     "name": "Branimir Mlacic",
+     "number": "29",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:281721",
+     "name": "Matthew Pollock",
+     "number": "6",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:268986",
+     "name": "Edo Kayembe",
+     "number": "39",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:243552",
+     "name": "Jeremy Ngakia",
+     "number": "2",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:330242",
+     "name": "Iker Bravo",
+     "number": "17",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:289365",
+     "name": "Hector Kyprianou",
+     "number": "5",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:308737",
+     "name": "Edoardo Bove",
+     "number": "8",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:259143",
+     "name": "Myron Boadu",
+     "number": "10",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:225549",
+     "name": "Stephy Mavididi",
+     "number": "45",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:296530",
+     "name": "Kwadwo Baah",
+     "number": "14",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "formation": "4-2-3-1"
+  }
+ },
+ "changes": {
+  "home": {
+   "count": 2,
+   "out": [
+    "Ebrima Adams",
+    "Adrian Segecic"
+   ],
+   "in": [
+    "Eoin Kenny",
+    "Rocco Robert Shein"
+   ],
+   "goalkeeper_changed": false,
+   "goalkeeper": "Nicolas Schmid",
+   "previous_goalkeeper": "Nicolas Schmid"
+  },
+  "away": {
+   "count": 3,
+   "out": [
+    "Jeremy Ngakia",
+    "Stephy Mavididi",
+    "Kwadwo Baah"
+   ],
+   "in": [
+    "Omar-Haktab Traoré",
+    "Kévin Keben",
+    "Rocco Vata"
+   ],
+   "goalkeeper_changed": false,
+   "goalkeeper": "Federico Ravaglia",
+   "previous_goalkeeper": "Federico Ravaglia"
+  }
+ },
+ "player_impact": null,
+ "missing_players": {},
+ "market": {
+  "quote_count": 398,
+  "phases": [
+   "CURRENT"
+  ],
+  "1x2": {
+   "bookmakers": 20,
+   "consensus_fair": {
+    "HOME": 0.4723,
+    "DRAW": 0.2785,
+    "AWAY": 0.2492
+   },
+   "pinnacle_fair": null,
+   "best_price": {
+    "HOME": {
+     "odds": 2.05,
+     "bookmaker": "Coral",
+     "fair_odds_consensus": 2.117,
+     "ev_vs_consensus": -0.0318
+    },
+    "DRAW": {
+     "odds": 3.5,
+     "bookmaker": "10bet",
+     "fair_odds_consensus": 3.591,
+     "ev_vs_consensus": -0.0252
+    },
+    "AWAY": {
+     "odds": 3.95,
+     "bookmaker": "10bet",
+     "fair_odds_consensus": 4.013,
+     "ev_vs_consensus": -0.0157
+    }
+   },
+   "median_overround": 0.0691,
+   "devig_method": "power, median across bookmakers",
+   "opening_consensus_fair": null,
+   "movement_pp": null
+  },
+  "main_total_line": "2.25",
+  "totals": {
+   "1.5": {
+    "bookmakers": 20,
+    "consensus_fair": {
+     "OVER": 0.7192,
+     "UNDER": 0.2808
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 1.4,
+      "bookmaker": "Unibetuk",
+      "fair_odds_consensus": 1.39,
+      "ev_vs_consensus": 0.0069
+     },
+     "UNDER": {
+      "odds": 3.3,
+      "bookmaker": "Betfair",
+      "fair_odds_consensus": 3.561,
+      "ev_vs_consensus": -0.0734
+     }
+    },
+    "median_overround": 0.0708,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   },
+   "2.25": {
+    "bookmakers": 3,
+    "consensus_fair": {
+     "OVER": 0.5137,
+     "UNDER": 0.4863
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 1.88,
+      "bookmaker": "bet365",
+      "fair_odds_consensus": 1.947,
+      "ev_vs_consensus": -0.0342
+     },
+     "UNDER": {
+      "odds": 1.98,
+      "bookmaker": "bet365",
+      "fair_odds_consensus": 2.056,
+      "ev_vs_consensus": -0.0371
+     }
+    },
+    "median_overround": 0.07,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   },
+   "2.5": {
+    "bookmakers": 20,
+    "consensus_fair": {
+     "OVER": 0.4478,
+     "UNDER": 0.5522
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 2.1,
+      "bookmaker": "Betfred",
+      "fair_odds_consensus": 2.233,
+      "ev_vs_consensus": -0.0596
+     },
+     "UNDER": {
+      "odds": 1.75,
+      "bookmaker": "Betfair",
+      "fair_odds_consensus": 1.811,
+      "ev_vs_consensus": -0.0336
+     }
+    },
+    "median_overround": 0.075,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   },
+   "3.5": {
+    "bookmakers": 20,
+    "consensus_fair": {
+     "OVER": 0.2235,
+     "UNDER": 0.7765
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 4.0,
+      "bookmaker": "bet365",
+      "fair_odds_consensus": 4.474,
+      "ev_vs_consensus": -0.106
+     },
+     "UNDER": {
+      "odds": 1.29,
+      "bookmaker": "Betway",
+      "fair_odds_consensus": 1.288,
+      "ev_vs_consensus": 0.0017
+     }
+    },
+    "median_overround": 0.068,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   }
+  }
+ },
+ "movement_since_scan_pp": {
+  "HOME": -2.95,
+  "DRAW": 0.93,
+  "AWAY": 2.02
+ },
+ "gaps": [
+  "FOTMOB_UNRESOLVED:HTTPError: HTTP Error 403: Forbidden",
+  "XI_SINGLE_SOURCE:ESPN_ONLY",
+  "MISSING_PLAYERS_SOURCE_EMPTY",
+  "PLAYER_IMPACT_NO_FOTMOB_DETAILS"
+ ],
+ "decision_authority": "AI_REVIEWER_ONLY",
+ "production_decision": null
+}

@@ -1,0 +1,550 @@
+{
+ "event": "POST_XI_EVIDENCE",
+ "watch_version": "XI_WATCH_V1.0",
+ "observed_at": "2026-12-26T14:29:07.014405+00:00",
+ "minutes_before_kickoff": 30.88309325,
+ "match": {
+  "match_id": "lSCVMBcC",
+  "home": "Stoke",
+  "away": "Wrexham",
+  "kickoff": "2026-12-26T15:00:00Z",
+  "competition": "Championship",
+  "category": "England"
+ },
+ "xi": {
+  "official": true,
+  "source": "espn",
+  "home": {
+   "formation": "3-4-3",
+   "group": "ESPN starters",
+   "starters": [
+    {
+     "id": "espn:258902",
+     "name": "Viktor Johansson",
+     "number": "1",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:323201",
+     "name": "Bosun Lawal",
+     "number": "18",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:40299",
+     "name": "Luke Graham",
+     "number": "5",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:246945",
+     "name": "Ben Wilmot",
+     "number": "16",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:163274",
+     "name": "Ethan Galbraith",
+     "number": "8",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:303512",
+     "name": "Jack McGlynn",
+     "number": "7",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:381072",
+     "name": "Luca Bombino",
+     "number": "21",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:9426",
+     "name": "Ben Johnson",
+     "number": "2",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:241325",
+     "name": "George Hirst",
+     "number": "15",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:291468",
+     "name": "Justin Devenny",
+     "number": "13",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:305628",
+     "name": "Million Manhoef",
+     "number": "42",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "other_groups": []
+  },
+  "away": {
+   "formation": "3-4-2-1",
+   "group": "ESPN starters",
+   "starters": [
+    {
+     "id": "espn:281705",
+     "name": "Anthony Patterson",
+     "number": "22",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:232291",
+     "name": "Joe Worrall",
+     "number": "6",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:310598",
+     "name": "Callum Doyle",
+     "number": "2",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:295012",
+     "name": "Max Cleworth",
+     "number": "4",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:223590",
+     "name": "Benjamin Whiteman",
+     "number": "8",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:234449",
+     "name": "George Dobson",
+     "number": "15",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:333218",
+     "name": "Jacques Ekomie",
+     "number": "3",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:294427",
+     "name": "Issa Kaboré",
+     "number": "12",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:189605",
+     "name": "Kieffer Moore",
+     "number": "19",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:243334",
+     "name": "Nathan Broadhead",
+     "number": "33",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:301285",
+     "name": "George Thomason",
+     "number": "14",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "other_groups": []
+  },
+  "reason": "OFFICIAL_11_PLUS_11_ESPN"
+ },
+ "validation": {
+  "validated": false,
+  "reason": "NO_SECOND_SOURCE(fotmob:None)"
+ },
+ "previous": {
+  "home": {
+   "match_id": "espn:401880086",
+   "date": "2026-12-19T15:00:00+00:00",
+   "competition": "eng.2",
+   "opponent": "Burnley",
+   "starters": [
+    {
+     "id": "espn:258902",
+     "name": "Viktor Johansson",
+     "number": "1",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:40299",
+     "name": "Luke Graham",
+     "number": "5",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:246945",
+     "name": "Ben Wilmot",
+     "number": "16",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:381072",
+     "name": "Luca Bombino",
+     "number": "21",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:9426",
+     "name": "Ben Johnson",
+     "number": "2",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:303512",
+     "name": "Jack McGlynn",
+     "number": "7",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:163274",
+     "name": "Ethan Galbraith",
+     "number": "8",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:323201",
+     "name": "Bosun Lawal",
+     "number": "18",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:241325",
+     "name": "George Hirst",
+     "number": "15",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:362208",
+     "name": "Bae Jun-Ho",
+     "number": "10",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:311116",
+     "name": "Junior Tchamadeu",
+     "number": "22",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "formation": "4-2-3-1"
+  },
+  "away": {
+   "match_id": "espn:401880077",
+   "date": "2026-12-19T15:00:00+00:00",
+   "competition": "eng.2",
+   "opponent": "Queens Park Rangers",
+   "starters": [
+    {
+     "id": "espn:281705",
+     "name": "Anthony Patterson",
+     "number": "22",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:232291",
+     "name": "Joe Worrall",
+     "number": "6",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:310598",
+     "name": "Callum Doyle",
+     "number": "2",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:295012",
+     "name": "Max Cleworth",
+     "number": "4",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:223590",
+     "name": "Benjamin Whiteman",
+     "number": "8",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:234449",
+     "name": "George Dobson",
+     "number": "15",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:333218",
+     "name": "Jacques Ekomie",
+     "number": "3",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:294427",
+     "name": "Issa Kaboré",
+     "number": "12",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:189605",
+     "name": "Kieffer Moore",
+     "number": "19",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:243334",
+     "name": "Nathan Broadhead",
+     "number": "33",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:301285",
+     "name": "George Thomason",
+     "number": "14",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "formation": "3-4-2-1"
+  }
+ },
+ "changes": {
+  "home": {
+   "count": 2,
+   "out": [
+    "Bae Jun-Ho",
+    "Junior Tchamadeu"
+   ],
+   "in": [
+    "Justin Devenny",
+    "Million Manhoef"
+   ],
+   "goalkeeper_changed": false,
+   "goalkeeper": "Viktor Johansson",
+   "previous_goalkeeper": "Viktor Johansson"
+  },
+  "away": {
+   "count": 0,
+   "out": [],
+   "in": [],
+   "goalkeeper_changed": false,
+   "goalkeeper": "Anthony Patterson",
+   "previous_goalkeeper": "Anthony Patterson"
+  }
+ },
+ "player_impact": null,
+ "missing_players": {},
+ "market": {
+  "quote_count": 374,
+  "phases": [
+   "CURRENT"
+  ],
+  "1x2": {
+   "bookmakers": 20,
+   "consensus_fair": {
+    "HOME": 0.4283,
+    "DRAW": 0.3057,
+    "AWAY": 0.2661
+   },
+   "pinnacle_fair": null,
+   "best_price": {
+    "HOME": {
+     "odds": 2.25,
+     "bookmaker": "Ladbrokes",
+     "fair_odds_consensus": 2.335,
+     "ev_vs_consensus": -0.0363
+    },
+    "DRAW": {
+     "odds": 3.15,
+     "bookmaker": "10bet",
+     "fair_odds_consensus": 3.271,
+     "ev_vs_consensus": -0.037
+    },
+    "AWAY": {
+     "odds": 3.75,
+     "bookmaker": "Betfair",
+     "fair_odds_consensus": 3.758,
+     "ev_vs_consensus": -0.0021
+    }
+   },
+   "median_overround": 0.0683,
+   "devig_method": "power, median across bookmakers",
+   "opening_consensus_fair": null,
+   "movement_pp": null
+  },
+  "main_total_line": "2",
+  "totals": {
+   "1.5": {
+    "bookmakers": 20,
+    "consensus_fair": {
+     "OVER": 0.6585,
+     "UNDER": 0.3415
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 1.52,
+      "bookmaker": "Unibetuk",
+      "fair_odds_consensus": 1.519,
+      "ev_vs_consensus": 0.0009
+     },
+     "UNDER": {
+      "odds": 2.75,
+      "bookmaker": "William Hill",
+      "fair_odds_consensus": 2.928,
+      "ev_vs_consensus": -0.0609
+     }
+    },
+    "median_overround": 0.0745,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   },
+   "2": {
+    "bookmakers": 3,
+    "consensus_fair": {
+     "OVER": 0.5137,
+     "UNDER": 0.4863
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 1.88,
+      "bookmaker": "bet365",
+      "fair_odds_consensus": 1.947,
+      "ev_vs_consensus": -0.0342
+     },
+     "UNDER": {
+      "odds": 1.98,
+      "bookmaker": "bet365",
+      "fair_odds_consensus": 2.056,
+      "ev_vs_consensus": -0.0371
+     }
+    },
+    "median_overround": 0.0695,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   },
+   "2.5": {
+    "bookmakers": 20,
+    "consensus_fair": {
+     "OVER": 0.3657,
+     "UNDER": 0.6343
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 2.55,
+      "bookmaker": "10bet",
+      "fair_odds_consensus": 2.734,
+      "ev_vs_consensus": -0.0675
+     },
+     "UNDER": {
+      "odds": 1.57,
+      "bookmaker": "William Hill",
+      "fair_odds_consensus": 1.577,
+      "ev_vs_consensus": -0.0041
+     }
+    },
+    "median_overround": 0.0667,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   },
+   "3.5": {
+    "bookmakers": 20,
+    "consensus_fair": {
+     "OVER": 0.1685,
+     "UNDER": 0.8315
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 5.0,
+      "bookmaker": "bet365",
+      "fair_odds_consensus": 5.935,
+      "ev_vs_consensus": -0.1575
+     },
+     "UNDER": {
+      "odds": 1.2,
+      "bookmaker": "William Hill",
+      "fair_odds_consensus": 1.203,
+      "ev_vs_consensus": -0.0022
+     }
+    },
+    "median_overround": 0.0709,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   }
+  }
+ },
+ "movement_since_scan_pp": {
+  "HOME": -1.28,
+  "DRAW": -0.06,
+  "AWAY": 1.35
+ },
+ "gaps": [
+  "FOTMOB_UNRESOLVED:HTTPError: HTTP Error 403: Forbidden",
+  "XI_SINGLE_SOURCE:ESPN_ONLY",
+  "MISSING_PLAYERS_SOURCE_EMPTY",
+  "PLAYER_IMPACT_NO_FOTMOB_DETAILS"
+ ],
+ "decision_authority": "AI_REVIEWER_ONLY",
+ "production_decision": null
+}
