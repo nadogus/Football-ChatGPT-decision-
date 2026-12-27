@@ -1,0 +1,554 @@
+{
+ "event": "POST_XI_EVIDENCE",
+ "watch_version": "XI_WATCH_V1.0",
+ "observed_at": "2026-12-27T15:41:02.140865+00:00",
+ "minutes_before_kickoff": 48.96431891666667,
+ "match": {
+  "match_id": "hdJHLojR",
+  "home": "Manchester Utd",
+  "away": "Nottingham",
+  "kickoff": "2026-12-27T16:30:00Z",
+  "competition": "Premier League",
+  "category": "England"
+ },
+ "xi": {
+  "official": true,
+  "source": "espn",
+  "home": {
+   "formation": "4-2-3-1",
+   "group": "ESPN starters",
+   "starters": [
+    {
+     "id": "espn:301425",
+     "name": "Senne Lammens",
+     "number": "1",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:167127",
+     "name": "Luke Shaw",
+     "number": "23",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:239350",
+     "name": "Noussair Mazraoui",
+     "number": "3",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:157073",
+     "name": "Harry Maguire",
+     "number": "5",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:366781",
+     "name": "Patrick Dorgu",
+     "number": "13",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:271170",
+     "name": "Bryan Mbeumo",
+     "number": "19",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:193297",
+     "name": "Youri Tielemans",
+     "number": "18",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:124091",
+     "name": "Bruno Fernandes",
+     "number": "8",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:328466",
+     "name": "Kobbie Mainoo",
+     "number": "37",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:231167",
+     "name": "Mason Mount",
+     "number": "7",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:230945",
+     "name": "Marcus Rashford",
+     "number": "9",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "other_groups": []
+  },
+  "away": {
+   "formation": "3-4-2-1",
+   "group": "ESPN starters",
+   "starters": [
+    {
+     "id": "espn:179497",
+     "name": "Matz Sels",
+     "number": "26",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:338894",
+     "name": "Murillo",
+     "number": "5",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:338876",
+     "name": "Jair Cunha",
+     "number": "23",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:343964",
+     "name": "Ousmane Diomande",
+     "number": "2",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:146679",
+     "name": "Daniel Muñoz",
+     "number": "27",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:303765",
+     "name": "Luca Netz",
+     "number": "25",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:243396",
+     "name": "Morgan Gibbs-White",
+     "number": "10",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:213718",
+     "name": "Ibrahim Sangaré",
+     "number": "6",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:275842",
+     "name": "Dan Ndoye",
+     "number": "14",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:238886",
+     "name": "Xaver Schlager",
+     "number": "21",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:307114",
+     "name": "Liam Delap",
+     "number": "19",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "other_groups": []
+  },
+  "reason": "OFFICIAL_11_PLUS_11_ESPN"
+ },
+ "validation": {
+  "validated": false,
+  "reason": "NO_SECOND_SOURCE(fotmob:None)"
+ },
+ "previous": {
+  "home": {
+   "match_id": "espn:401879204",
+   "date": "2026-12-20T16:30:00+00:00",
+   "competition": "eng.1",
+   "opponent": "Arsenal",
+   "starters": [
+    {
+     "id": "espn:301425",
+     "name": "Senne Lammens",
+     "number": "1",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:167127",
+     "name": "Luke Shaw",
+     "number": "23",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:157073",
+     "name": "Harry Maguire",
+     "number": "5",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:238902",
+     "name": "Diogo Dalot",
+     "number": "2",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:239350",
+     "name": "Noussair Mazraoui",
+     "number": "3",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:124091",
+     "name": "Bruno Fernandes",
+     "number": "8",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:314858",
+     "name": "Andrey Santos",
+     "number": "17",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:328466",
+     "name": "Kobbie Mainoo",
+     "number": "37",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:230945",
+     "name": "Marcus Rashford",
+     "number": "9",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:231167",
+     "name": "Mason Mount",
+     "number": "7",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:271170",
+     "name": "Bryan Mbeumo",
+     "number": "19",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "formation": "4-2-3-1"
+  },
+  "away": {
+   "match_id": "espn:401879198",
+   "date": "2026-12-20T14:00:00+00:00",
+   "competition": "eng.1",
+   "opponent": "Everton",
+   "starters": [
+    {
+     "id": "espn:179497",
+     "name": "Matz Sels",
+     "number": "26",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:238990",
+     "name": "Nikola Milenkovic",
+     "number": "31",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:343964",
+     "name": "Ousmane Diomande",
+     "number": "2",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:338876",
+     "name": "Jair Cunha",
+     "number": "23",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:213718",
+     "name": "Ibrahim Sangaré",
+     "number": "6",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:238886",
+     "name": "Xaver Schlager",
+     "number": "21",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:303765",
+     "name": "Luca Netz",
+     "number": "25",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:146679",
+     "name": "Daniel Muñoz",
+     "number": "27",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:307114",
+     "name": "Liam Delap",
+     "number": "19",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:243396",
+     "name": "Morgan Gibbs-White",
+     "number": "10",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:275842",
+     "name": "Dan Ndoye",
+     "number": "14",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "formation": "3-4-2-1"
+  }
+ },
+ "changes": {
+  "home": {
+   "count": 2,
+   "out": [
+    "Diogo Dalot",
+    "Andrey Santos"
+   ],
+   "in": [
+    "Patrick Dorgu",
+    "Youri Tielemans"
+   ],
+   "goalkeeper_changed": false,
+   "goalkeeper": "Senne Lammens",
+   "previous_goalkeeper": "Senne Lammens"
+  },
+  "away": {
+   "count": 1,
+   "out": [
+    "Nikola Milenkovic"
+   ],
+   "in": [
+    "Murillo"
+   ],
+   "goalkeeper_changed": false,
+   "goalkeeper": "Matz Sels",
+   "previous_goalkeeper": "Matz Sels"
+  }
+ },
+ "player_impact": null,
+ "missing_players": {},
+ "market": {
+  "quote_count": 427,
+  "phases": [
+   "CURRENT"
+  ],
+  "1x2": {
+   "bookmakers": 20,
+   "consensus_fair": {
+    "HOME": 0.4732,
+    "DRAW": 0.2494,
+    "AWAY": 0.2774
+   },
+   "pinnacle_fair": null,
+   "best_price": {
+    "HOME": {
+     "odds": 2.1,
+     "bookmaker": "Coral",
+     "fair_odds_consensus": 2.113,
+     "ev_vs_consensus": -0.0063
+    },
+    "DRAW": {
+     "odds": 3.85,
+     "bookmaker": "10bet",
+     "fair_odds_consensus": 4.01,
+     "ev_vs_consensus": -0.0398
+    },
+    "AWAY": {
+     "odds": 3.55,
+     "bookmaker": "10bet",
+     "fair_odds_consensus": 3.605,
+     "ev_vs_consensus": -0.0152
+    }
+   },
+   "median_overround": 0.0693,
+   "devig_method": "power, median across bookmakers",
+   "opening_consensus_fair": null,
+   "movement_pp": null
+  },
+  "main_total_line": "3",
+  "totals": {
+   "1.5": {
+    "bookmakers": 20,
+    "consensus_fair": {
+     "OVER": 0.8347,
+     "UNDER": 0.1653
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 1.22,
+      "bookmaker": "Unibetuk",
+      "fair_odds_consensus": 1.198,
+      "ev_vs_consensus": 0.0183
+     },
+     "UNDER": {
+      "odds": 5.0,
+      "bookmaker": "Betfair",
+      "fair_odds_consensus": 6.05,
+      "ev_vs_consensus": -0.1735
+     }
+    },
+    "median_overround": 0.0711,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   },
+   "2.5": {
+    "bookmakers": 20,
+    "consensus_fair": {
+     "OVER": 0.6096,
+     "UNDER": 0.3904
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 1.65,
+      "bookmaker": "Unibetuk",
+      "fair_odds_consensus": 1.64,
+      "ev_vs_consensus": 0.0058
+     },
+     "UNDER": {
+      "odds": 2.4,
+      "bookmaker": "Betfair",
+      "fair_odds_consensus": 2.561,
+      "ev_vs_consensus": -0.063
+     }
+    },
+    "median_overround": 0.0705,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   },
+   "3": {
+    "bookmakers": 3,
+    "consensus_fair": {
+     "OVER": 0.4779,
+     "UNDER": 0.5221
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 2.0,
+      "bookmaker": "bet365",
+      "fair_odds_consensus": 2.092,
+      "ev_vs_consensus": -0.0442
+     },
+     "UNDER": {
+      "odds": 1.85,
+      "bookmaker": "bet365",
+      "fair_odds_consensus": 1.915,
+      "ev_vs_consensus": -0.0341
+     }
+    },
+    "median_overround": 0.0684,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   },
+   "3.5": {
+    "bookmakers": 20,
+    "consensus_fair": {
+     "OVER": 0.378,
+     "UNDER": 0.622
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 2.5,
+      "bookmaker": "10bet",
+      "fair_odds_consensus": 2.646,
+      "ev_vs_consensus": -0.055
+     },
+     "UNDER": {
+      "odds": 1.57,
+      "bookmaker": "BetUK",
+      "fair_odds_consensus": 1.608,
+      "ev_vs_consensus": -0.0235
+     }
+    },
+    "median_overround": 0.0723,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   }
+  }
+ },
+ "movement_since_scan_pp": {
+  "HOME": 0.54,
+  "DRAW": -0.31,
+  "AWAY": -0.23
+ },
+ "gaps": [
+  "FOTMOB_UNRESOLVED:HTTPError: HTTP Error 403: Forbidden",
+  "XI_SINGLE_SOURCE:ESPN_ONLY",
+  "MISSING_PLAYERS_SOURCE_EMPTY",
+  "PLAYER_IMPACT_NO_FOTMOB_DETAILS"
+ ],
+ "decision_authority": "AI_REVIEWER_ONLY",
+ "production_decision": null
+}
