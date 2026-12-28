@@ -1,0 +1,1198 @@
+{
+ "zJNuNjNa": {
+  "match_id": "zJNuNjNa",
+  "home": "Anderlecht",
+  "away": "St. Truiden",
+  "status": "finished",
+  "home_score": 2,
+  "away_score": 2,
+  "closing_basis": "flashscore post-match last pre-kickoff price",
+  "closing_summary": {
+   "quote_count": 406,
+   "phases": [
+    "CURRENT"
+   ],
+   "1x2": {
+    "bookmakers": 20,
+    "consensus_fair": {
+     "HOME": 0.4924,
+     "DRAW": 0.2446,
+     "AWAY": 0.2629
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "HOME": {
+      "odds": 2.0,
+      "bookmaker": "Coral",
+      "fair_odds_consensus": 2.031,
+      "ev_vs_consensus": -0.0152
+     },
+     "DRAW": {
+      "odds": 3.75,
+      "bookmaker": "10bet",
+      "fair_odds_consensus": 4.088,
+      "ev_vs_consensus": -0.0827
+     },
+     "AWAY": {
+      "odds": 3.6,
+      "bookmaker": "10bet",
+      "fair_odds_consensus": 3.804,
+      "ev_vs_consensus": -0.0536
+     }
+    },
+    "median_overround": 0.0847,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   },
+   "main_total_line": "3",
+   "totals": {
+    "1.5": {
+     "bookmakers": 20,
+     "consensus_fair": {
+      "OVER": 0.8592,
+      "UNDER": 0.1408
+     },
+     "pinnacle_fair": null,
+     "best_price": {
+      "OVER": {
+       "odds": 1.17,
+       "bookmaker": "10bet",
+       "fair_odds_consensus": 1.164,
+       "ev_vs_consensus": 0.0053
+      },
+      "UNDER": {
+       "odds": 6.0,
+       "bookmaker": "Skybet",
+       "fair_odds_consensus": 7.102,
+       "ev_vs_consensus": -0.1552
+      }
+     },
+     "median_overround": 0.0772,
+     "devig_method": "power, median across bookmakers",
+     "opening_consensus_fair": null,
+     "movement_pp": null
+    },
+    "2.5": {
+     "bookmakers": 20,
+     "consensus_fair": {
+      "OVER": 0.6361,
+      "UNDER": 0.3639
+     },
+     "pinnacle_fair": null,
+     "best_price": {
+      "OVER": {
+       "odds": 1.53,
+       "bookmaker": "bet365",
+       "fair_odds_consensus": 1.572,
+       "ev_vs_consensus": -0.0268
+      },
+      "UNDER": {
+       "odds": 2.6,
+       "bookmaker": "Paddy Power",
+       "fair_odds_consensus": 2.748,
+       "ev_vs_consensus": -0.0539
+      }
+     },
+     "median_overround": 0.0753,
+     "devig_method": "power, median across bookmakers",
+     "opening_consensus_fair": null,
+     "movement_pp": null
+    },
+    "3": {
+     "bookmakers": 3,
+     "consensus_fair": {
+      "OVER": 0.5221,
+      "UNDER": 0.4779
+     },
+     "pinnacle_fair": null,
+     "best_price": {
+      "OVER": {
+       "odds": 1.83,
+       "bookmaker": "bet365",
+       "fair_odds_consensus": 1.915,
+       "ev_vs_consensus": -0.0446
+      },
+      "UNDER": {
+       "odds": 1.98,
+       "bookmaker": "bet365",
+       "fair_odds_consensus": 2.092,
+       "ev_vs_consensus": -0.0538
+      }
+     },
+     "median_overround": 0.0684,
+     "devig_method": "power, median across bookmakers",
+     "opening_consensus_fair": null,
+     "movement_pp": null
+    },
+    "3.5": {
+     "bookmakers": 20,
+     "consensus_fair": {
+      "OVER": 0.4042,
+      "UNDER": 0.5958
+     },
+     "pinnacle_fair": null,
+     "best_price": {
+      "OVER": {
+       "odds": 2.3,
+       "bookmaker": "Parimatch.uk",
+       "fair_odds_consensus": 2.474,
+       "ev_vs_consensus": -0.0703
+      },
+      "UNDER": {
+       "odds": 1.65,
+       "bookmaker": "Unibetuk",
+       "fair_odds_consensus": 1.678,
+       "ev_vs_consensus": -0.0169
+      }
+     },
+     "median_overround": 0.0718,
+     "devig_method": "power, median across bookmakers",
+     "opening_consensus_fair": null,
+     "movement_pp": null
+    }
+   }
+  },
+  "closing_ok": true
+ },
+ "8lNUAUy9": {
+  "match_id": "8lNUAUy9",
+  "home": "Coventry",
+  "away": "Chelsea",
+  "status": "finished",
+  "home_score": 1,
+  "away_score": 3,
+  "closing_basis": "flashscore post-match last pre-kickoff price",
+  "closing_summary": {
+   "quote_count": 424,
+   "phases": [
+    "CURRENT"
+   ],
+   "1x2": {
+    "bookmakers": 20,
+    "consensus_fair": {
+     "HOME": 0.1622,
+     "DRAW": 0.2118,
+     "AWAY": 0.6259
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "HOME": {
+      "odds": 5.9,
+      "bookmaker": "10bet",
+      "fair_odds_consensus": 6.165,
+      "ev_vs_consensus": -0.043
+     },
+     "DRAW": {
+      "odds": 4.35,
+      "bookmaker": "10bet",
+      "fair_odds_consensus": 4.721,
+      "ev_vs_consensus": -0.0787
+     },
+     "AWAY": {
+      "odds": 1.62,
+      "bookmaker": "Betfred",
+      "fair_odds_consensus": 1.598,
+      "ev_vs_consensus": 0.014
+     }
+    },
+    "median_overround": 0.0735,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   },
+   "main_total_line": "3",
+   "totals": {
+    "1.5": {
+     "bookmakers": 20,
+     "consensus_fair": {
+      "OVER": 0.8271,
+      "UNDER": 0.1729
+     },
+     "pinnacle_fair": null,
+     "best_price": {
+      "OVER": {
+       "odds": 1.2,
+       "bookmaker": "10bet",
+       "fair_odds_consensus": 1.209,
+       "ev_vs_consensus": -0.0075
+      },
+      "UNDER": {
+       "odds": 5.0,
+       "bookmaker": "Paddy Power",
+       "fair_odds_consensus": 5.784,
+       "ev_vs_consensus": -0.1355
+      }
+     },
+     "median_overround": 0.0721,
+     "devig_method": "power, median across bookmakers",
+     "opening_consensus_fair": null,
+     "movement_pp": null
+    },
+    "2.5": {
+     "bookmakers": 20,
+     "consensus_fair": {
+      "OVER": 0.5958,
+      "UNDER": 0.4042
+     },
+     "pinnacle_fair": null,
+     "best_price": {
+      "OVER": {
+       "odds": 1.62,
+       "bookmaker": "10bet",
+       "fair_odds_consensus": 1.678,
+       "ev_vs_consensus": -0.0348
+      },
+      "UNDER": {
+       "odds": 2.5,
+       "bookmaker": "Midnite",
+       "fair_odds_consensus": 2.474,
+       "ev_vs_consensus": 0.0105
+      }
+     },
+     "median_overround": 0.0694,
+     "devig_method": "power, median across bookmakers",
+     "opening_consensus_fair": null,
+     "movement_pp": null
+    },
+    "3": {
+     "bookmakers": 3,
+     "consensus_fair": {
+      "OVER": 0.4654,
+      "UNDER": 0.5346
+     },
+     "pinnacle_fair": null,
+     "best_price": {
+      "OVER": {
+       "odds": 2.05,
+       "bookmaker": "bet365",
+       "fair_odds_consensus": 2.149,
+       "ev_vs_consensus": -0.0459
+      },
+      "UNDER": {
+       "odds": 1.8,
+       "bookmaker": "bet365",
+       "fair_odds_consensus": 1.871,
+       "ev_vs_consensus": -0.0377
+      }
+     },
+     "median_overround": 0.0714,
+     "devig_method": "power, median across bookmakers",
+     "opening_consensus_fair": null,
+     "movement_pp": null
+    },
+    "3.5": {
+     "bookmakers": 20,
+     "consensus_fair": {
+      "OVER": 0.3657,
+      "UNDER": 0.6343
+     },
+     "pinnacle_fair": null,
+     "best_price": {
+      "OVER": {
+       "odds": 2.63,
+       "bookmaker": "bet365",
+       "fair_odds_consensus": 2.734,
+       "ev_vs_consensus": -0.0382
+      },
+      "UNDER": {
+       "odds": 1.57,
+       "bookmaker": "Midnite",
+       "fair_odds_consensus": 1.577,
+       "ev_vs_consensus": -0.0041
+      }
+     },
+     "median_overround": 0.0713,
+     "devig_method": "power, median across bookmakers",
+     "opening_consensus_fair": null,
+     "movement_pp": null
+    }
+   }
+  },
+  "closing_ok": true
+ },
+ "rqRmLUiC": {
+  "match_id": "rqRmLUiC",
+  "home": "Genk",
+  "away": "Lommel SK",
+  "status": "finished",
+  "home_score": 0,
+  "away_score": 1,
+  "closing_basis": "flashscore post-match last pre-kickoff price",
+  "closing_summary": {
+   "quote_count": 411,
+   "phases": [
+    "CURRENT"
+   ],
+   "1x2": {
+    "bookmakers": 20,
+    "consensus_fair": {
+     "HOME": 0.7509,
+     "DRAW": 0.1533,
+     "AWAY": 0.0958
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "HOME": {
+      "odds": 1.33,
+      "bookmaker": "Coral",
+      "fair_odds_consensus": 1.332,
+      "ev_vs_consensus": -0.0013
+     },
+     "DRAW": {
+      "odds": 6.0,
+      "bookmaker": "Betway",
+      "fair_odds_consensus": 6.523,
+      "ev_vs_consensus": -0.0802
+     },
+     "AWAY": {
+      "odds": 9.6,
+      "bookmaker": "10bet",
+      "fair_odds_consensus": 10.438,
+      "ev_vs_consensus": -0.0803
+     }
+    },
+    "median_overround": 0.0852,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   },
+   "main_total_line": "3.5",
+   "totals": {
+    "1.5": {
+     "bookmakers": 20,
+     "consensus_fair": {
+      "OVER": 0.8981,
+      "UNDER": 0.1019
+     },
+     "pinnacle_fair": null,
+     "best_price": {
+      "OVER": {
+       "odds": 1.13,
+       "bookmaker": "10bet",
+       "fair_odds_consensus": 1.113,
+       "ev_vs_consensus": 0.0149
+      },
+      "UNDER": {
+       "odds": 7.5,
+       "bookmaker": "Betfair",
+       "fair_odds_consensus": 9.814,
+       "ev_vs_consensus": -0.2358
+      }
+     },
+     "median_overround": 0.0758,
+     "devig_method": "power, median across bookmakers",
+     "opening_consensus_fair": null,
+     "movement_pp": null
+    },
+    "2.5": {
+     "bookmakers": 20,
+     "consensus_fair": {
+      "OVER": 0.7122,
+      "UNDER": 0.2878
+     },
+     "pinnacle_fair": null,
+     "best_price": {
+      "OVER": {
+       "odds": 1.38,
+       "bookmaker": "10bet",
+       "fair_odds_consensus": 1.404,
+       "ev_vs_consensus": -0.0172
+      },
+      "UNDER": {
+       "odds": 3.25,
+       "bookmaker": "William Hill",
+       "fair_odds_consensus": 3.475,
+       "ev_vs_consensus": -0.0646
+      }
+     },
+     "median_overround": 0.0745,
+     "devig_method": "power, median across bookmakers",
+     "opening_consensus_fair": null,
+     "movement_pp": null
+    },
+    "3.5": {
+     "bookmakers": 20,
+     "consensus_fair": {
+      "OVER": 0.4833,
+      "UNDER": 0.5167
+     },
+     "pinnacle_fair": null,
+     "best_price": {
+      "OVER": {
+       "odds": 1.95,
+       "bookmaker": "10bet",
+       "fair_odds_consensus": 2.069,
+       "ev_vs_consensus": -0.0576
+      },
+      "UNDER": {
+       "odds": 1.91,
+       "bookmaker": "William Hill",
+       "fair_odds_consensus": 1.935,
+       "ev_vs_consensus": -0.0131
+      }
+     },
+     "median_overround": 0.0791,
+     "devig_method": "power, median across bookmakers",
+     "opening_consensus_fair": null,
+     "movement_pp": null
+    }
+   }
+  },
+  "closing_ok": true
+ },
+ "QomInc6c": {
+  "match_id": "QomInc6c",
+  "home": "Santa Clara",
+  "away": "Estrela",
+  "status": "finished",
+  "home_score": 4,
+  "away_score": 0,
+  "closing_basis": "flashscore post-match last pre-kickoff price",
+  "closing_summary": {
+   "quote_count": 396,
+   "phases": [
+    "CURRENT"
+   ],
+   "1x2": {
+    "bookmakers": 20,
+    "consensus_fair": {
+     "HOME": 0.5038,
+     "DRAW": 0.2707,
+     "AWAY": 0.2255
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "HOME": {
+      "odds": 1.95,
+      "bookmaker": "BetMGM.uk",
+      "fair_odds_consensus": 1.985,
+      "ev_vs_consensus": -0.0176
+     },
+     "DRAW": {
+      "odds": 3.5,
+      "bookmaker": "Midnite",
+      "fair_odds_consensus": 3.694,
+      "ev_vs_consensus": -0.0525
+     },
+     "AWAY": {
+      "odds": 4.2,
+      "bookmaker": "bet365",
+      "fair_odds_consensus": 4.435,
+      "ev_vs_consensus": -0.0529
+     }
+    },
+    "median_overround": 0.081,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   },
+   "main_total_line": "2.25",
+   "totals": {
+    "1.5": {
+     "bookmakers": 20,
+     "consensus_fair": {
+      "OVER": 0.7233,
+      "UNDER": 0.2767
+     },
+     "pinnacle_fair": null,
+     "best_price": {
+      "OVER": {
+       "odds": 1.37,
+       "bookmaker": "Unibetuk",
+       "fair_odds_consensus": 1.383,
+       "ev_vs_consensus": -0.0091
+      },
+      "UNDER": {
+       "odds": 3.5,
+       "bookmaker": "Midnite",
+       "fair_odds_consensus": 3.614,
+       "ev_vs_consensus": -0.0315
+      }
+     },
+     "median_overround": 0.0723,
+     "devig_method": "power, median across bookmakers",
+     "opening_consensus_fair": null,
+     "movement_pp": null
+    },
+    "2.25": {
+     "bookmakers": 3,
+     "consensus_fair": {
+      "OVER": 0.5119,
+      "UNDER": 0.4881
+     },
+     "pinnacle_fair": null,
+     "best_price": {
+      "OVER": {
+       "odds": 1.88,
+       "bookmaker": "bet365",
+       "fair_odds_consensus": 1.954,
+       "ev_vs_consensus": -0.0376
+      },
+      "UNDER": {
+       "odds": 1.98,
+       "bookmaker": "bet365",
+       "fair_odds_consensus": 2.049,
+       "ev_vs_consensus": -0.0336
+      }
+     },
+     "median_overround": 0.07,
+     "devig_method": "power, median across bookmakers",
+     "opening_consensus_fair": null,
+     "movement_pp": null
+    },
+    "2.5": {
+     "bookmakers": 20,
+     "consensus_fair": {
+      "OVER": 0.4507,
+      "UNDER": 0.5493
+     },
+     "pinnacle_fair": null,
+     "best_price": {
+      "OVER": {
+       "odds": 2.1,
+       "bookmaker": "bet365",
+       "fair_odds_consensus": 2.219,
+       "ev_vs_consensus": -0.0535
+      },
+      "UNDER": {
+       "odds": 1.83,
+       "bookmaker": "Midnite",
+       "fair_odds_consensus": 1.82,
+       "ev_vs_consensus": 0.0052
+      }
+     },
+     "median_overround": 0.076,
+     "devig_method": "power, median across bookmakers",
+     "opening_consensus_fair": null,
+     "movement_pp": null
+    },
+    "3.5": {
+     "bookmakers": 20,
+     "consensus_fair": {
+      "OVER": 0.2274,
+      "UNDER": 0.7726
+     },
+     "pinnacle_fair": null,
+     "best_price": {
+      "OVER": {
+       "odds": 3.8,
+       "bookmaker": "10bet",
+       "fair_odds_consensus": 4.398,
+       "ev_vs_consensus": -0.1359
+      },
+      "UNDER": {
+       "odds": 1.33,
+       "bookmaker": "Midnite",
+       "fair_odds_consensus": 1.294,
+       "ev_vs_consensus": 0.0276
+      }
+     },
+     "median_overround": 0.0778,
+     "devig_method": "power, median across bookmakers",
+     "opening_consensus_fair": null,
+     "movement_pp": null
+    }
+   }
+  },
+  "closing_ok": true
+ },
+ "hdJHLojR": {
+  "match_id": "hdJHLojR",
+  "home": "Manchester Utd",
+  "away": "Nottingham",
+  "status": "finished",
+  "home_score": 2,
+  "away_score": 0,
+  "closing_basis": "flashscore post-match last pre-kickoff price",
+  "closing_summary": {
+   "quote_count": 429,
+   "phases": [
+    "CURRENT"
+   ],
+   "1x2": {
+    "bookmakers": 20,
+    "consensus_fair": {
+     "HOME": 0.499,
+     "DRAW": 0.2444,
+     "AWAY": 0.2566
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "HOME": {
+      "odds": 2.1,
+      "bookmaker": "Betfred",
+      "fair_odds_consensus": 2.004,
+      "ev_vs_consensus": 0.0479
+     },
+     "DRAW": {
+      "odds": 3.9,
+      "bookmaker": "Unibetuk",
+      "fair_odds_consensus": 4.092,
+      "ev_vs_consensus": -0.0468
+     },
+     "AWAY": {
+      "odds": 3.75,
+      "bookmaker": "Unibetuk",
+      "fair_odds_consensus": 3.897,
+      "ev_vs_consensus": -0.0378
+     }
+    },
+    "median_overround": 0.07,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   },
+   "main_total_line": "3",
+   "totals": {
+    "1.5": {
+     "bookmakers": 20,
+     "consensus_fair": {
+      "OVER": 0.8322,
+      "UNDER": 0.1678
+     },
+     "pinnacle_fair": null,
+     "best_price": {
+      "OVER": {
+       "odds": 1.2,
+       "bookmaker": "Unibetuk",
+       "fair_odds_consensus": 1.202,
+       "ev_vs_consensus": -0.0014
+      },
+      "UNDER": {
+       "odds": 5.5,
+       "bookmaker": "Betfair",
+       "fair_odds_consensus": 5.959,
+       "ev_vs_consensus": -0.0771
+      }
+     },
+     "median_overround": 0.0721,
+     "devig_method": "power, median across bookmakers",
+     "opening_consensus_fair": null,
+     "movement_pp": null
+    },
+    "2.5": {
+     "bookmakers": 20,
+     "consensus_fair": {
+      "OVER": 0.6103,
+      "UNDER": 0.3897
+     },
+     "pinnacle_fair": null,
+     "best_price": {
+      "OVER": {
+       "odds": 1.63,
+       "bookmaker": "7BetUK",
+       "fair_odds_consensus": 1.639,
+       "ev_vs_consensus": -0.0052
+      },
+      "UNDER": {
+       "odds": 2.45,
+       "bookmaker": "Betfair",
+       "fair_odds_consensus": 2.566,
+       "ev_vs_consensus": -0.0452
+      }
+     },
+     "median_overround": 0.0717,
+     "devig_method": "power, median across bookmakers",
+     "opening_consensus_fair": null,
+     "movement_pp": null
+    },
+    "3": {
+     "bookmakers": 3,
+     "consensus_fair": {
+      "OVER": 0.4926,
+      "UNDER": 0.5074
+     },
+     "pinnacle_fair": null,
+     "best_price": {
+      "OVER": {
+       "odds": 1.95,
+       "bookmaker": "7BetUK",
+       "fair_odds_consensus": 2.03,
+       "ev_vs_consensus": -0.0394
+      },
+      "UNDER": {
+       "odds": 1.9,
+       "bookmaker": "bet365",
+       "fair_odds_consensus": 1.971,
+       "ev_vs_consensus": -0.0359
+      }
+     },
+     "median_overround": 0.0669,
+     "devig_method": "power, median across bookmakers",
+     "opening_consensus_fair": null,
+     "movement_pp": null
+    },
+    "3.5": {
+     "bookmakers": 20,
+     "consensus_fair": {
+      "OVER": 0.3792,
+      "UNDER": 0.6208
+     },
+     "pinnacle_fair": null,
+     "best_price": {
+      "OVER": {
+       "odds": 2.5,
+       "bookmaker": "7BetUK",
+       "fair_odds_consensus": 2.637,
+       "ev_vs_consensus": -0.052
+      },
+      "UNDER": {
+       "odds": 1.58,
+       "bookmaker": "Unibetuk",
+       "fair_odds_consensus": 1.611,
+       "ev_vs_consensus": -0.0191
+      }
+     },
+     "median_overround": 0.071,
+     "devig_method": "power, median across bookmakers",
+     "opening_consensus_fair": null,
+     "movement_pp": null
+    }
+   }
+  },
+  "closing_ok": true
+ },
+ "jBRhCZ8s": {
+  "match_id": "jBRhCZ8s",
+  "home": "Gent",
+  "away": "Antwerp",
+  "status": "finished",
+  "home_score": 3,
+  "away_score": 0,
+  "closing_basis": "flashscore post-match last pre-kickoff price",
+  "closing_summary": {
+   "quote_count": 410,
+   "phases": [
+    "CURRENT"
+   ],
+   "1x2": {
+    "bookmakers": 20,
+    "consensus_fair": {
+     "HOME": 0.6288,
+     "DRAW": 0.213,
+     "AWAY": 0.1583
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "HOME": {
+      "odds": 1.58,
+      "bookmaker": "7BetUK",
+      "fair_odds_consensus": 1.59,
+      "ev_vs_consensus": -0.0065
+     },
+     "DRAW": {
+      "odds": 4.25,
+      "bookmaker": "Unibetuk",
+      "fair_odds_consensus": 4.695,
+      "ev_vs_consensus": -0.0948
+     },
+     "AWAY": {
+      "odds": 5.5,
+      "bookmaker": "bet365",
+      "fair_odds_consensus": 6.317,
+      "ev_vs_consensus": -0.1294
+     }
+    },
+    "median_overround": 0.0832,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   },
+   "main_total_line": "2.75",
+   "totals": {
+    "1.5": {
+     "bookmakers": 20,
+     "consensus_fair": {
+      "OVER": 0.808,
+      "UNDER": 0.192
+     },
+     "pinnacle_fair": null,
+     "best_price": {
+      "OVER": {
+       "odds": 1.23,
+       "bookmaker": "Unibetuk",
+       "fair_odds_consensus": 1.238,
+       "ev_vs_consensus": -0.0062
+      },
+      "UNDER": {
+       "odds": 4.33,
+       "bookmaker": "bet365",
+       "fair_odds_consensus": 5.208,
+       "ev_vs_consensus": -0.1686
+      }
+     },
+     "median_overround": 0.0772,
+     "devig_method": "power, median across bookmakers",
+     "opening_consensus_fair": null,
+     "movement_pp": null
+    },
+    "2.5": {
+     "bookmakers": 20,
+     "consensus_fair": {
+      "OVER": 0.5637,
+      "UNDER": 0.4363
+     },
+     "pinnacle_fair": null,
+     "best_price": {
+      "OVER": {
+       "odds": 1.7,
+       "bookmaker": "bet365",
+       "fair_odds_consensus": 1.774,
+       "ev_vs_consensus": -0.0417
+      },
+      "UNDER": {
+       "odds": 2.1,
+       "bookmaker": "bet365",
+       "fair_odds_consensus": 2.292,
+       "ev_vs_consensus": -0.0838
+      }
+     },
+     "median_overround": 0.075,
+     "devig_method": "power, median across bookmakers",
+     "opening_consensus_fair": null,
+     "movement_pp": null
+    },
+    "2.75": {
+     "bookmakers": 3,
+     "consensus_fair": {
+      "OVER": 0.5,
+      "UNDER": 0.5
+     },
+     "pinnacle_fair": null,
+     "best_price": {
+      "OVER": {
+       "odds": 1.9,
+       "bookmaker": "10bet",
+       "fair_odds_consensus": 2.0,
+       "ev_vs_consensus": -0.05
+      },
+      "UNDER": {
+       "odds": 1.93,
+       "bookmaker": "bet365",
+       "fair_odds_consensus": 2.0,
+       "ev_vs_consensus": -0.035
+      }
+     },
+     "median_overround": 0.0669,
+     "devig_method": "power, median across bookmakers",
+     "opening_consensus_fair": null,
+     "movement_pp": null
+    },
+    "3.5": {
+     "bookmakers": 20,
+     "consensus_fair": {
+      "OVER": 0.3201,
+      "UNDER": 0.6799
+     },
+     "pinnacle_fair": null,
+     "best_price": {
+      "OVER": {
+       "odds": 2.8,
+       "bookmaker": "10bet",
+       "fair_odds_consensus": 3.124,
+       "ev_vs_consensus": -0.1037
+      },
+      "UNDER": {
+       "odds": 1.45,
+       "bookmaker": "Unibetuk",
+       "fair_odds_consensus": 1.471,
+       "ev_vs_consensus": -0.0141
+      }
+     },
+     "median_overround": 0.0779,
+     "devig_method": "power, median across bookmakers",
+     "opening_consensus_fair": null,
+     "movement_pp": null
+    }
+   }
+  },
+  "closing_ok": true
+ },
+ "vFWG6VxJ": {
+  "match_id": "vFWG6VxJ",
+  "home": "KV Mechelen",
+  "away": "Waregem",
+  "status": "finished",
+  "home_score": 2,
+  "away_score": 1,
+  "closing_basis": "flashscore post-match last pre-kickoff price",
+  "closing_summary": {
+   "quote_count": 412,
+   "phases": [
+    "CURRENT"
+   ],
+   "1x2": {
+    "bookmakers": 20,
+    "consensus_fair": {
+     "HOME": 0.3034,
+     "DRAW": 0.2738,
+     "AWAY": 0.4228
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "HOME": {
+      "odds": 3.1,
+      "bookmaker": "Coral",
+      "fair_odds_consensus": 3.296,
+      "ev_vs_consensus": -0.0595
+     },
+     "DRAW": {
+      "odds": 3.4,
+      "bookmaker": "Midnite",
+      "fair_odds_consensus": 3.652,
+      "ev_vs_consensus": -0.0691
+     },
+     "AWAY": {
+      "odds": 2.3,
+      "bookmaker": "Coral",
+      "fair_odds_consensus": 2.365,
+      "ev_vs_consensus": -0.0276
+     }
+    },
+    "median_overround": 0.0893,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   },
+   "main_total_line": "2.5",
+   "totals": {
+    "1.5": {
+     "bookmakers": 20,
+     "consensus_fair": {
+      "OVER": 0.7719,
+      "UNDER": 0.2281
+     },
+     "pinnacle_fair": null,
+     "best_price": {
+      "OVER": {
+       "odds": 1.3,
+       "bookmaker": "Unibetuk",
+       "fair_odds_consensus": 1.296,
+       "ev_vs_consensus": 0.0035
+      },
+      "UNDER": {
+       "odds": 4.0,
+       "bookmaker": "Midnite",
+       "fair_odds_consensus": 4.384,
+       "ev_vs_consensus": -0.0876
+      }
+     },
+     "median_overround": 0.0822,
+     "devig_method": "power, median across bookmakers",
+     "opening_consensus_fair": null,
+     "movement_pp": null
+    },
+    "2.5": {
+     "bookmakers": 20,
+     "consensus_fair": {
+      "OVER": 0.5121,
+      "UNDER": 0.4879
+     },
+     "pinnacle_fair": null,
+     "best_price": {
+      "OVER": {
+       "odds": 1.9,
+       "bookmaker": "bet365",
+       "fair_odds_consensus": 1.953,
+       "ev_vs_consensus": -0.027
+      },
+      "UNDER": {
+       "odds": 2.0,
+       "bookmaker": "Midnite",
+       "fair_odds_consensus": 2.05,
+       "ev_vs_consensus": -0.0242
+      }
+     },
+     "median_overround": 0.0753,
+     "devig_method": "power, median across bookmakers",
+     "opening_consensus_fair": null,
+     "movement_pp": null
+    },
+    "3.5": {
+     "bookmakers": 20,
+     "consensus_fair": {
+      "OVER": 0.2808,
+      "UNDER": 0.7192
+     },
+     "pinnacle_fair": null,
+     "best_price": {
+      "OVER": {
+       "odds": 3.3,
+       "bookmaker": "Talksportbet",
+       "fair_odds_consensus": 3.561,
+       "ev_vs_consensus": -0.0734
+      },
+      "UNDER": {
+       "odds": 1.4,
+       "bookmaker": "Midnite",
+       "fair_odds_consensus": 1.39,
+       "ev_vs_consensus": 0.0069
+      }
+     },
+     "median_overround": 0.0757,
+     "devig_method": "power, median across bookmakers",
+     "opening_consensus_fair": null,
+     "movement_pp": null
+    }
+   }
+  },
+  "closing_ok": true
+ },
+ "GEQx986L": {
+  "match_id": "GEQx986L",
+  "home": "Crystal Palace",
+  "away": "Arsenal",
+  "status": "finished",
+  "home_score": 1,
+  "away_score": 1,
+  "closing_basis": "flashscore post-match last pre-kickoff price",
+  "closing_summary": {
+   "quote_count": 412,
+   "phases": [
+    "CURRENT"
+   ],
+   "1x2": {
+    "bookmakers": 20,
+    "consensus_fair": {
+     "HOME": 0.1192,
+     "DRAW": 0.1886,
+     "AWAY": 0.6922
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "HOME": {
+      "odds": 7.5,
+      "bookmaker": "Paddy Power",
+      "fair_odds_consensus": 8.389,
+      "ev_vs_consensus": -0.106
+     },
+     "DRAW": {
+      "odds": 5.0,
+      "bookmaker": "Skybet",
+      "fair_odds_consensus": 5.302,
+      "ev_vs_consensus": -0.057
+     },
+     "AWAY": {
+      "odds": 1.45,
+      "bookmaker": "10bet",
+      "fair_odds_consensus": 1.445,
+      "ev_vs_consensus": 0.0037
+     }
+    },
+    "median_overround": 0.0737,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   },
+   "main_total_line": "3",
+   "totals": {
+    "1.5": {
+     "bookmakers": 20,
+     "consensus_fair": {
+      "OVER": 0.8272,
+      "UNDER": 0.1728
+     },
+     "pinnacle_fair": null,
+     "best_price": {
+      "OVER": {
+       "odds": 1.2,
+       "bookmaker": "10bet",
+       "fair_odds_consensus": 1.209,
+       "ev_vs_consensus": -0.0074
+      },
+      "UNDER": {
+       "odds": 5.0,
+       "bookmaker": "Betfair",
+       "fair_odds_consensus": 5.787,
+       "ev_vs_consensus": -0.136
+      }
+     },
+     "median_overround": 0.0721,
+     "devig_method": "power, median across bookmakers",
+     "opening_consensus_fair": null,
+     "movement_pp": null
+    },
+    "2.5": {
+     "bookmakers": 20,
+     "consensus_fair": {
+      "OVER": 0.5913,
+      "UNDER": 0.4087
+     },
+     "pinnacle_fair": null,
+     "best_price": {
+      "OVER": {
+       "odds": 1.65,
+       "bookmaker": "Unibetuk",
+       "fair_odds_consensus": 1.691,
+       "ev_vs_consensus": -0.0244
+      },
+      "UNDER": {
+       "odds": 2.3,
+       "bookmaker": "Betfair",
+       "fair_odds_consensus": 2.447,
+       "ev_vs_consensus": -0.06
+      }
+     },
+     "median_overround": 0.0717,
+     "devig_method": "power, median across bookmakers",
+     "opening_consensus_fair": null,
+     "movement_pp": null
+    },
+    "3": {
+     "bookmakers": 3,
+     "consensus_fair": {
+      "OVER": 0.4676,
+      "UNDER": 0.5324
+     },
+     "pinnacle_fair": null,
+     "best_price": {
+      "OVER": {
+       "odds": 2.03,
+       "bookmaker": "bet365",
+       "fair_odds_consensus": 2.139,
+       "ev_vs_consensus": -0.0508
+      },
+      "UNDER": {
+       "odds": 1.83,
+       "bookmaker": "10bet",
+       "fair_odds_consensus": 1.878,
+       "ev_vs_consensus": -0.0257
+      }
+     },
+     "median_overround": 0.07,
+     "devig_method": "power, median across bookmakers",
+     "opening_consensus_fair": null,
+     "movement_pp": null
+    },
+    "3.5": {
+     "bookmakers": 20,
+     "consensus_fair": {
+      "OVER": 0.3594,
+      "UNDER": 0.6406
+     },
+     "pinnacle_fair": null,
+     "best_price": {
+      "OVER": {
+       "odds": 2.63,
+       "bookmaker": "bet365",
+       "fair_odds_consensus": 2.782,
+       "ev_vs_consensus": -0.0548
+      },
+      "UNDER": {
+       "odds": 1.53,
+       "bookmaker": "William Hill",
+       "fair_odds_consensus": 1.561,
+       "ev_vs_consensus": -0.0199
+      }
+     },
+     "median_overround": 0.0667,
+     "devig_method": "power, median across bookmakers",
+     "opening_consensus_fair": null,
+     "movement_pp": null
+    }
+   }
+  },
+  "closing_ok": true
+ }
+}
