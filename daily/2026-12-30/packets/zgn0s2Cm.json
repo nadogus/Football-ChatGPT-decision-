@@ -1,0 +1,411 @@
+{
+ "schema_version": "1.0",
+ "engine_version": "evidence-v1.2",
+ "generated_at": "2026-12-30T13:06:02.549242+00:00",
+ "match": {
+  "match_id": "zgn0s2Cm",
+  "home": "Manchester Utd",
+  "away": "Sunderland",
+  "kickoff": "2026-12-30T19:30:00Z",
+  "competition": "Premier League",
+  "category": "England"
+ },
+ "stage": "PRE",
+ "integrity": {
+  "sources": [
+   "flashscore",
+   "flashscore:odds",
+   "open-meteo"
+  ],
+  "stale_sources": [],
+  "league_coverage": 1.0,
+  "flags": []
+ },
+ "source_evidence": [
+  {
+   "source": "flashscore",
+   "observed_at": "2026-12-30T13:05:56.827334+00:00",
+   "fresh": true
+  },
+  {
+   "source": "open-meteo",
+   "observed_at": "2026-12-30T13:06:02.547462+00:00",
+   "fresh": true
+  },
+  {
+   "source": "flashscore:odds",
+   "observed_at": "2026-12-30T13:05:56.827334+00:00",
+   "fresh": true
+  }
+ ],
+ "models": {
+  "individual": {
+   "dixon_coles_xg": {
+    "HOME": 0.4722117052474788,
+    "DRAW": 0.2443258821796805,
+    "AWAY": 0.2834624125728407,
+    "BTTS_YES": 0.6365576043755917,
+    "OVER_2.5": 0.6219541039122755,
+    "UNDER_2.5": 0.37804589608772454,
+    "HOME_DNB": 0.6248880226433254,
+    "AWAY_DNB": 0.37511197735667456,
+    "1X": 0.7165375874271593,
+    "X2": 0.5277882947525212
+   },
+   "elo_season": {
+    "HOME": 0.3842011752007118,
+    "DRAW": 0.2479145799618197,
+    "AWAY": 0.36788424483746857
+   }
+  },
+  "ensemble": {
+   "X2": 0.5277882947525212,
+   "HOME": 0.42820644022409526,
+   "UNDER_2.5": 0.37804589608772454,
+   "BTTS_YES": 0.6365576043755917,
+   "AWAY_DNB": 0.37511197735667456,
+   "HOME_DNB": 0.6248880226433254,
+   "DRAW": 0.2461202310707501,
+   "AWAY": 0.32567332870515464,
+   "OVER_2.5": 0.6219541039122755,
+   "1X": 0.7165375874271593
+  },
+  "model_agreement": 0.837
+ },
+ "market": {
+  "consensus_1x2": {
+   "HOME": 0.63,
+   "DRAW": 0.2116,
+   "AWAY": 0.1584
+  },
+  "summary": {
+   "quote_count": 840,
+   "phases": [
+    "CURRENT",
+    "OPENING"
+   ],
+   "1x2": {
+    "bookmakers": 20,
+    "consensus_fair": {
+     "HOME": 0.63,
+     "DRAW": 0.2116,
+     "AWAY": 0.1584
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "HOME": {
+      "odds": 1.62,
+      "bookmaker": "Betfred",
+      "fair_odds_consensus": 1.587,
+      "ev_vs_consensus": 0.0206
+     },
+     "DRAW": {
+      "odds": 4.4,
+      "bookmaker": "SpreadEX",
+      "fair_odds_consensus": 4.726,
+      "ev_vs_consensus": -0.069
+     },
+     "AWAY": {
+      "odds": 6.0,
+      "bookmaker": "10bet",
+      "fair_odds_consensus": 6.313,
+      "ev_vs_consensus": -0.0496
+     }
+    },
+    "median_overround": 0.0658,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": {
+     "HOME": 0.577,
+     "DRAW": 0.2355,
+     "AWAY": 0.1875
+    },
+    "movement_pp": {
+     "HOME": 5.3,
+     "DRAW": -2.39,
+     "AWAY": -2.91
+    }
+   },
+   "main_total_line": "2.75",
+   "totals": {
+    "1.5": {
+     "bookmakers": 20,
+     "consensus_fair": {
+      "OVER": 0.8027,
+      "UNDER": 0.1973
+     },
+     "pinnacle_fair": null,
+     "best_price": {
+      "OVER": {
+       "odds": 1.25,
+       "bookmaker": "Unibetuk",
+       "fair_odds_consensus": 1.246,
+       "ev_vs_consensus": 0.0034
+      },
+      "UNDER": {
+       "odds": 4.5,
+       "bookmaker": "Skybet",
+       "fair_odds_consensus": 5.068,
+       "ev_vs_consensus": -0.1121
+      }
+     },
+     "median_overround": 0.0697,
+     "devig_method": "power, median across bookmakers",
+     "opening_consensus_fair": {
+      "OVER": 0.7939,
+      "UNDER": 0.2061
+     },
+     "movement_pp": {
+      "OVER": 0.88,
+      "UNDER": -0.88
+     }
+    },
+    "2.5": {
+     "bookmakers": 20,
+     "consensus_fair": {
+      "OVER": 0.5637,
+      "UNDER": 0.4363
+     },
+     "pinnacle_fair": null,
+     "best_price": {
+      "OVER": {
+       "odds": 1.73,
+       "bookmaker": "bet365",
+       "fair_odds_consensus": 1.774,
+       "ev_vs_consensus": -0.0248
+      },
+      "UNDER": {
+       "odds": 2.15,
+       "bookmaker": "Betway",
+       "fair_odds_consensus": 2.292,
+       "ev_vs_consensus": -0.062
+      }
+     },
+     "median_overround": 0.075,
+     "devig_method": "power, median across bookmakers",
+     "opening_consensus_fair": {
+      "OVER": 0.5406,
+      "UNDER": 0.4594
+     },
+     "movement_pp": {
+      "OVER": 2.31,
+      "UNDER": -2.31
+     }
+    },
+    "2.75": {
+     "bookmakers": 3,
+     "consensus_fair": {
+      "OVER": 0.5,
+      "UNDER": 0.5
+     },
+     "pinnacle_fair": null,
+     "best_price": {
+      "OVER": {
+       "odds": 1.95,
+       "bookmaker": "bet365",
+       "fair_odds_consensus": 2.0,
+       "ev_vs_consensus": -0.025
+      },
+      "UNDER": {
+       "odds": 1.9,
+       "bookmaker": "bet365",
+       "fair_odds_consensus": 2.0,
+       "ev_vs_consensus": -0.05
+      }
+     },
+     "median_overround": 0.0695,
+     "devig_method": "power, median across bookmakers",
+     "opening_consensus_fair": {
+      "OVER": 0.4793,
+      "UNDER": 0.5207
+     },
+     "movement_pp": {
+      "OVER": 2.07,
+      "UNDER": -2.07
+     }
+    },
+    "3.5": {
+     "bookmakers": 20,
+     "consensus_fair": {
+      "OVER": 0.3205,
+      "UNDER": 0.6795
+     },
+     "pinnacle_fair": null,
+     "best_price": {
+      "OVER": {
+       "odds": 2.8,
+       "bookmaker": "10bet",
+       "fair_odds_consensus": 3.12,
+       "ev_vs_consensus": -0.1026
+      },
+      "UNDER": {
+       "odds": 1.45,
+       "bookmaker": "Unibetuk",
+       "fair_odds_consensus": 1.472,
+       "ev_vs_consensus": -0.0147
+      }
+     },
+     "median_overround": 0.0754,
+     "devig_method": "power, median across bookmakers",
+     "opening_consensus_fair": {
+      "OVER": 0.309,
+      "UNDER": 0.691
+     },
+     "movement_pp": {
+      "OVER": 1.15,
+      "UNDER": -1.15
+     }
+    }
+   }
+  },
+  "model_vs_market": [
+   {
+    "market": "moneyline",
+    "selection": "HOME",
+    "model_probability": 0.4282,
+    "market_fair_probability": 0.63,
+    "model_minus_market_pp": -20.18,
+    "best_odds": 1.62,
+    "bookmaker": "Betfred",
+    "correlation_family": "HOME_SIDE"
+   },
+   {
+    "market": "moneyline",
+    "selection": "DRAW",
+    "model_probability": 0.2461,
+    "market_fair_probability": 0.2116,
+    "model_minus_market_pp": 3.45,
+    "best_odds": 4.4,
+    "bookmaker": "SpreadEX",
+    "correlation_family": "DRAW"
+   },
+   {
+    "market": "moneyline",
+    "selection": "AWAY",
+    "model_probability": 0.3257,
+    "market_fair_probability": 0.1584,
+    "model_minus_market_pp": 16.73,
+    "best_odds": 6.0,
+    "bookmaker": "10bet",
+    "correlation_family": "AWAY_SIDE"
+   },
+   {
+    "market": "total",
+    "selection": "OVER_2.5",
+    "model_probability": 0.622,
+    "market_fair_probability": 0.5637,
+    "model_minus_market_pp": 5.83,
+    "best_odds": 1.73,
+    "bookmaker": "bet365",
+    "correlation_family": "TOTAL_OVER"
+   },
+   {
+    "market": "total",
+    "selection": "UNDER_2.5",
+    "model_probability": 0.378,
+    "market_fair_probability": 0.4363,
+    "model_minus_market_pp": -5.83,
+    "best_odds": 2.15,
+    "bookmaker": "Betway",
+    "correlation_family": "TOTAL_UNDER"
+   }
+  ]
+ },
+ "xi": {
+  "official_verified": false
+ },
+ "context": {
+  "pipeline_version": "DAILY_PIPELINE_V1.0",
+  "odds_geo": "GB",
+  "bookmakers": [
+   "10bet",
+   "7BetUK",
+   "BetMGM.uk",
+   "BetUK",
+   "BetVictor",
+   "Betano.co.uk",
+   "Betfair",
+   "Betfred",
+   "Betway",
+   "Coral",
+   "Ladbrokes",
+   "Midnite",
+   "Paddy Power",
+   "Parimatch.uk",
+   "Skybet",
+   "SpreadEX",
+   "Talksportbet",
+   "Unibetuk",
+   "William Hill",
+   "bet365"
+  ],
+  "missing_players": null,
+  "missing_players_source": null,
+  "xg": {
+   "home": {
+    "xg_for": 2.0383333333333336,
+    "xg_against": 1.6049999999999998,
+    "matches": 6,
+    "match_ids": [
+     "hdJHLojR",
+     "byL7b0nn",
+     "hKo3V1Ia",
+     "4tOrwgK8",
+     "McCuQoPM",
+     "tMZ44Ddn"
+    ],
+    "source": "flashscore_match_statistics"
+   },
+   "away": {
+    "xg_for": 1.1583333333333334,
+    "xg_against": 1.6166666666666665,
+    "matches": 6,
+    "match_ids": [
+     "CpC83nUr",
+     "8UWzkmFk",
+     "jHSjtJWH",
+     "zs0FKp4s",
+     "2TFPTTPc",
+     "MayL0VeB"
+    ],
+    "source": "flashscore_match_statistics"
+   }
+  },
+  "elo": {
+   "home": 1443.544,
+   "away": 1501.005,
+   "method": "season-only results, start 1500"
+  },
+  "weather": {
+   "ok": true,
+   "source": "open-meteo",
+   "scope": "city-level forecast at kickoff hour",
+   "city": "Manchester",
+   "country": "United Kingdom",
+   "lat": 53.48095,
+   "lon": -2.23743,
+   "temperature_c": 4.4,
+   "precipitation_mm": 0.0,
+   "precipitation_probability_pct": 93,
+   "wind_kmh": 13.0,
+   "observed_at": "2026-12-30T13:06:02.547462+00:00"
+  },
+  "data_gaps": [
+   "FOTMOB_UNRESOLVED:HTTPError: HTTP Error 403: Forbidden",
+   "MISSING_PLAYERS_SOURCE_EMPTY"
+  ],
+  "data_present": {
+   "odds": true,
+   "opening_odds": true,
+   "absences": false,
+   "xg": true,
+   "elo": true,
+   "weather": true
+  },
+  "model_note": "Kaba modeller (xG ortalaması, sezon içi Elo). Bu model ailesi 2019-2026 geriye dönük testinde kapanış oranını yenemedi; model-piyasa farkı tek başına bahis gerekçesi değildir."
+ },
+ "decision_authority": "AI_REVIEWER_ONLY",
+ "production_decision": null,
+ "warnings": [],
+ "event": "PRE_EVIDENCE_READY",
+ "ledger_sha256": "03bce17e6cc7158a92a54d6c0ca441d852a1815276fa55461c0be3051bb20e0c"
+}
