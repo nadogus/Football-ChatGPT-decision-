@@ -1,0 +1,560 @@
+{
+ "event": "POST_XI_EVIDENCE",
+ "watch_version": "XI_WATCH_V1.0",
+ "observed_at": "2027-01-02T16:33:36.453303+00:00",
+ "minutes_before_kickoff": 56.392444950000005,
+ "match": {
+  "match_id": "QkTmCcAc",
+  "home": "Real Sociedad",
+  "away": "Osasuna",
+  "kickoff": "2027-01-02T17:30:00Z",
+  "competition": "LaLiga",
+  "category": "Spain"
+ },
+ "xi": {
+  "official": true,
+  "source": "espn",
+  "home": {
+   "formation": "4-2-3-1",
+   "group": "ESPN starters",
+   "starters": [
+    {
+     "id": "espn:217319",
+     "name": "Álex Remiro",
+     "number": "1",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:318063",
+     "name": "Jon Aramburu",
+     "number": "2",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:366885",
+     "name": "Jon Martín",
+     "number": "6",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:265993",
+     "name": "Sergio Gómez",
+     "number": "17",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:235693",
+     "name": "Igor Zubeldia",
+     "number": "5",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:229018",
+     "name": "Mikel Oyarzabal",
+     "number": "10",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:306263",
+     "name": "Luka Sucic",
+     "number": "24",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:236185",
+     "name": "Yangel Herrera",
+     "number": "21",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:256587",
+     "name": "Takefusa Kubo",
+     "number": "14",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:388601",
+     "name": "Jon Gorrotxategi",
+     "number": "4",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:341367",
+     "name": "Orri Óskarsson",
+     "number": "9",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "other_groups": []
+  },
+  "away": {
+   "formation": "4-2-3-1",
+   "group": "ESPN starters",
+   "starters": [
+    {
+     "id": "espn:191360",
+     "name": "Sergio Herrera",
+     "number": "1",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:238252",
+     "name": "Valentin Rosier",
+     "number": "19",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:264175",
+     "name": "Alejandro Catena",
+     "number": "24",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:193943",
+     "name": "Diego Rico",
+     "number": "15",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:307019",
+     "name": "Jorge Herrando",
+     "number": "5",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:169089",
+     "name": "Moi Gómez",
+     "number": "16",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:170154",
+     "name": "Lucas Torró",
+     "number": "6",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:178328",
+     "name": "Rubén García",
+     "number": "14",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:303906",
+     "name": "Raúl Moro",
+     "number": "18",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:288760",
+     "name": "Aimar Oroz",
+     "number": "10",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:207288",
+     "name": "Ante Budimir",
+     "number": "17",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "other_groups": []
+  },
+  "reason": "OFFICIAL_11_PLUS_11_ESPN"
+ },
+ "validation": {
+  "validated": false,
+  "reason": "NO_SECOND_SOURCE(fotmob:None)"
+ },
+ "previous": {
+  "home": {
+   "match_id": "espn:401882762",
+   "date": "2026-12-19T20:00:00+00:00",
+   "competition": "esp.1",
+   "opponent": "Barcelona",
+   "starters": [
+    {
+     "id": "espn:217319",
+     "name": "Álex Remiro",
+     "number": "1",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:355433",
+     "name": "Mamadou Sarr",
+     "number": "19",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:366885",
+     "name": "Jon Martín",
+     "number": "6",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:265993",
+     "name": "Sergio Gómez",
+     "number": "17",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:363039",
+     "name": "Héctor Fort",
+     "number": "22",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:297371",
+     "name": "Beñat Turrientes",
+     "number": "8",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:388601",
+     "name": "Jon Gorrotxategi",
+     "number": "4",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:213141",
+     "name": "Gonçalo Guedes",
+     "number": "11",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:256587",
+     "name": "Takefusa Kubo",
+     "number": "14",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:229018",
+     "name": "Mikel Oyarzabal",
+     "number": "10",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:306263",
+     "name": "Luka Sucic",
+     "number": "24",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "formation": "4-4-2"
+  },
+  "away": {
+   "match_id": "espn:401882760",
+   "date": "2026-12-19T17:30:00+00:00",
+   "competition": "esp.1",
+   "opponent": "Villarreal",
+   "starters": [
+    {
+     "id": "espn:191360",
+     "name": "Sergio Herrera",
+     "number": "1",
+     "gk": true,
+     "captain": false
+    },
+    {
+     "id": "espn:307905",
+     "name": "Enzo Boyomo",
+     "number": "22",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:264175",
+     "name": "Alejandro Catena",
+     "number": "24",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:193943",
+     "name": "Diego Rico",
+     "number": "15",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:238252",
+     "name": "Valentin Rosier",
+     "number": "19",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:288760",
+     "name": "Aimar Oroz",
+     "number": "10",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:169089",
+     "name": "Moi Gómez",
+     "number": "16",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:286176",
+     "name": "Jon Moncayola",
+     "number": "7",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:207288",
+     "name": "Ante Budimir",
+     "number": "17",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:303906",
+     "name": "Raúl Moro",
+     "number": "18",
+     "gk": false,
+     "captain": false
+    },
+    {
+     "id": "espn:178328",
+     "name": "Rubén García",
+     "number": "14",
+     "gk": false,
+     "captain": false
+    }
+   ],
+   "formation": "4-2-3-1"
+  }
+ },
+ "changes": {
+  "home": {
+   "count": 4,
+   "out": [
+    "Mamadou Sarr",
+    "Héctor Fort",
+    "Beñat Turrientes",
+    "Gonçalo Guedes"
+   ],
+   "in": [
+    "Jon Aramburu",
+    "Igor Zubeldia",
+    "Yangel Herrera",
+    "Orri Óskarsson"
+   ],
+   "goalkeeper_changed": false,
+   "goalkeeper": "Álex Remiro",
+   "previous_goalkeeper": "Álex Remiro"
+  },
+  "away": {
+   "count": 2,
+   "out": [
+    "Enzo Boyomo",
+    "Jon Moncayola"
+   ],
+   "in": [
+    "Jorge Herrando",
+    "Lucas Torró"
+   ],
+   "goalkeeper_changed": false,
+   "goalkeeper": "Sergio Herrera",
+   "previous_goalkeeper": "Sergio Herrera"
+  }
+ },
+ "player_impact": null,
+ "missing_players": {},
+ "market": {
+  "quote_count": 402,
+  "phases": [
+   "CURRENT"
+  ],
+  "1x2": {
+   "bookmakers": 20,
+   "consensus_fair": {
+    "HOME": 0.5857,
+    "DRAW": 0.2255,
+    "AWAY": 0.1888
+   },
+   "pinnacle_fair": null,
+   "best_price": {
+    "HOME": {
+     "odds": 1.7,
+     "bookmaker": "bet365",
+     "fair_odds_consensus": 1.707,
+     "ev_vs_consensus": -0.0043
+    },
+    "DRAW": {
+     "odds": 4.2,
+     "bookmaker": "10bet",
+     "fair_odds_consensus": 4.435,
+     "ev_vs_consensus": -0.0529
+    },
+    "AWAY": {
+     "odds": 5.0,
+     "bookmaker": "Betfred",
+     "fair_odds_consensus": 5.297,
+     "ev_vs_consensus": -0.056
+    }
+   },
+   "median_overround": 0.0664,
+   "devig_method": "power, median across bookmakers",
+   "opening_consensus_fair": null,
+   "movement_pp": null
+  },
+  "main_total_line": "2.75",
+  "totals": {
+   "1.5": {
+    "bookmakers": 20,
+    "consensus_fair": {
+     "OVER": 0.8237,
+     "UNDER": 0.1763
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 1.2,
+      "bookmaker": "10bet",
+      "fair_odds_consensus": 1.214,
+      "ev_vs_consensus": -0.0116
+     },
+     "UNDER": {
+      "odds": 5.0,
+      "bookmaker": "Skybet",
+      "fair_odds_consensus": 5.672,
+      "ev_vs_consensus": -0.1185
+     }
+    },
+    "median_overround": 0.0747,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   },
+   "2.5": {
+    "bookmakers": 20,
+    "consensus_fair": {
+     "OVER": 0.5891,
+     "UNDER": 0.4109
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 1.67,
+      "bookmaker": "SpreadEX",
+      "fair_odds_consensus": 1.698,
+      "ev_vs_consensus": -0.0162
+     },
+     "UNDER": {
+      "odds": 2.38,
+      "bookmaker": "Skybet",
+      "fair_odds_consensus": 2.434,
+      "ev_vs_consensus": -0.0221
+     }
+    },
+    "median_overround": 0.0718,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   },
+   "2.75": {
+    "bookmakers": 3,
+    "consensus_fair": {
+     "OVER": 0.5336,
+     "UNDER": 0.4664
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 1.8,
+      "bookmaker": "bet365",
+      "fair_odds_consensus": 1.874,
+      "ev_vs_consensus": -0.0395
+     },
+     "UNDER": {
+      "odds": 2.05,
+      "bookmaker": "bet365",
+      "fair_odds_consensus": 2.144,
+      "ev_vs_consensus": -0.0439
+     }
+    },
+    "median_overround": 0.065,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   },
+   "3.5": {
+    "bookmakers": 20,
+    "consensus_fair": {
+     "OVER": 0.3621,
+     "UNDER": 0.6379
+    },
+    "pinnacle_fair": null,
+    "best_price": {
+     "OVER": {
+      "odds": 2.63,
+      "bookmaker": "bet365",
+      "fair_odds_consensus": 2.762,
+      "ev_vs_consensus": -0.0477
+     },
+     "UNDER": {
+      "odds": 1.54,
+      "bookmaker": "Unibetuk",
+      "fair_odds_consensus": 1.568,
+      "ev_vs_consensus": -0.0176
+     }
+    },
+    "median_overround": 0.0703,
+    "devig_method": "power, median across bookmakers",
+    "opening_consensus_fair": null,
+    "movement_pp": null
+   }
+  }
+ },
+ "movement_since_scan_pp": {
+  "HOME": -0.55,
+  "DRAW": 0.48,
+  "AWAY": 0.07
+ },
+ "gaps": [
+  "FOTMOB_UNRESOLVED:HTTPError: HTTP Error 403: Forbidden",
+  "XI_SINGLE_SOURCE:ESPN_ONLY",
+  "MISSING_PLAYERS_SOURCE_EMPTY",
+  "PLAYER_IMPACT_NO_FOTMOB_DETAILS"
+ ],
+ "decision_authority": "AI_REVIEWER_ONLY",
+ "production_decision": null
+}
